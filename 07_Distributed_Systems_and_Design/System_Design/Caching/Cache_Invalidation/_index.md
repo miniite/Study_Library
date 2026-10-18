@@ -18,6 +18,7 @@ tools: ["Redis"]
 
 - [Cache Failover and Resilience](<Cache_Failover_and_Resilience.md>)
 - [Caching and Service Independence](<Caching_and_Service_Independence.md>)
+- [Delete Propagation Across Caches](<../../High_Level_Design/Delete_Propagation_Across_Caches.md>) — deleted post still visible
 
 ## Implementations (tools)
 

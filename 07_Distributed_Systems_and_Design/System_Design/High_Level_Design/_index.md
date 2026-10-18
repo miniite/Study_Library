@@ -6,7 +6,7 @@ type: "topic"
 
 # High Level Design
 
-**L3 Topic** · 13 concepts · [↑ System Design](<../_index.md>)
+**L3 Topic** · 14 concepts · [↑ System Design](<../_index.md>)
 
 <!-- explainer:start -->
 > _Lesson pending._
@@ -29,4 +29,5 @@ type: "topic"
 | 11 | [Backpressure and Load Shedding](<Backpressure_and_Load_Shedding.md>) | L5 |  |
 | 12 | [Audit and Compliance Platforms](<Audit_and_Compliance_Platforms.md>) | L5 |  |
 | 13 | [Service Mesh Adoption](<Service_Mesh_Adoption.md>) | L5 |  |
+| 14 | [Delete Propagation Across Caches](<Delete_Propagation_Across_Caches.md>) | L5 |  |
 
