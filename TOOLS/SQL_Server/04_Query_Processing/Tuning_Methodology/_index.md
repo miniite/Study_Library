@@ -176,3 +176,13 @@ EXEC dbo.GetCustomerOrders @AccountNumber = '10-4030-018749';
 - *SQL Server 2025 Query Performance Tuning (7th ed.)* — Grant Fritchey — FULL_BOOK_NEEDS_MANUAL_SPLIT (cont.) › Chapter 3 Methods For Capturing Query Performance Metrics
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 8: Query Optimization and Performance Tuning › Impact of Outdated Statistics
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Post-migration validation and optimization guide](<post_migration_validation_and_optimization_gu/_index.md>) (6 sections)
+- [Considerations for Using Test Servers](<considerations_for_using_test_servers.md>)
+- [Establish a Performance Baseline](<establish_a_performance_baseline.md>)
+- [Identify Bottlenecks](<identify_bottlenecks.md>)
+- [Isolate Performance Problems](<isolate_performance_problems.md>)
+- [Upgrade databases using the Query Tuning Assistant](<upgrade_dbcompat_using_qta/_index.md>) (4 sections)

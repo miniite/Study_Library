@@ -152,3 +152,11 @@ What to notice:
 - *Analytics Optimization with Columnstore Indexes in Microsoft SQL Server* — Edward Pollack — Columnstore Index arChIteCture R HTE TURE › Physical Data on Pages
 - *SQL Server Integration Services Design Patterns* — Tim Mitchell et al. — SQL Server Integration Services Design Patterns › Contents
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Ghost cleanup process guide](<ghost_row_cleanup_process_guide.md>)
+- [Page and extent architecture guide](<pages_and_extents_architecture_guide/_index.md>) (4 sections)
+- [Read data pages in the Database Engine](<reading_pages.md>)
+- [Write pages in the Database Engine](<writing_pages.md>)

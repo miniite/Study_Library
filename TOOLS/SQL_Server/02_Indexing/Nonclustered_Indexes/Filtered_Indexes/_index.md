@@ -154,3 +154,8 @@ What to observe: the filtered index has about 50,000 rows instead of 10M, a few 
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 3: SELECT Statements and Filtering Logic › Predicates in the WHERE Clause
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Grouping and Summarizing Data › The WHERE Clause
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Create filtered indexes](<create_filtered_indexes/_index.md>) (4 sections)

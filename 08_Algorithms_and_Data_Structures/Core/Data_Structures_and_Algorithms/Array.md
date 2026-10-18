@@ -27,10 +27,10 @@ tools: []
 
 ## Related concepts
 
-- [Membership and Collection Complexity](<../../../TOOLS/Python/Python_Language/Membership_and_Collection_Complexity.md>) *(Python Language)*
+- [NumPy Indexing](<../../../TOOLS/Python/Python_Language/NumPy_Indexing.md>) *(Python Language)*
 - [Top-k Complexity](<../Complexity_Analysis/Top-k_Complexity.md>) *(Complexity Analysis)*
+- [Membership and Collection Complexity](<../../../TOOLS/Python/Python_Language/Membership_and_Collection_Complexity.md>) *(Python Language)*
 - [Set Operation Complexity](<../Complexity_Analysis/Set_Operation_Complexity.md>) *(Complexity Analysis)*
-- [Idempotent Consumer Design](<../../../07_Distributed_Systems_and_Design/System_Design/Low_Level_Design/Idempotent_Consumer_Design/_index.md>) *(Low Level Design)*
-- [Sorting Cost in Services](<../Complexity_Analysis/Sorting_Cost_in_Services.md>) *(Complexity Analysis)*
-- [Time-based Windows](<../../../01_Databases_and_SQL/SQL_Language/Window_Functions/Time-based_Windows.md>) *(Window Functions)*
+- [Stack-based Complexity](<../Complexity_Analysis/Stack-based_Complexity.md>) *(Complexity Analysis)*
+- [Classic SQL Query Problems](<../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Classic_SQL_Query_Problems.md>) *(DBMS Concepts)*
 

@@ -186,3 +186,7 @@ ORDER BY r.total_elapsed_time DESC;
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 11: Automation with SSIS, SQL Agent, and PowerShell › Job Monitoring and Logging
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 12: Azure SQL and Synapse Integration › Monitoring and Alerts for Security and Cost
 
+## Microsoft Learn sub-topics
+
+- [Performance Monitoring](<Performance_Monitoring/_index.md>) - 14 Microsoft Learn pages
+- [System Objects Reference](<System_Objects_Reference/_index.md>) - 19 Microsoft Learn pages

@@ -189,3 +189,28 @@ GROUP BY d.name, d.recovery_model_desc;
 - *100 SQL Server Mistakes and How to Avoid Them* — Peter A. Carter — Backups › 12.4 #81 Not testing backups
 - *100 SQL Server Mistakes and How to Avoid Them* — Peter A. Carter — Backups › 12.11 #88 Forgetting that backups are part of our security posture
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Back up and restore SQL Server databases](<back_up_and_restore_of_sql_server_databases/_index.md>) (11 sections)
+- [SQL Server backup and restore with Azure Blob Storage](<sql_server_backup_and_restore_with_microsoft.md>)
+- [SQL Server backup to URL for Azure Blob Storage](<sql_server_backup_to_url/_index.md>) (8 sections)
+- [Restoring From Backups Stored in Microsoft Azure](<restoring_from_backups_stored_in_microsoft_az.md>)
+- [SQL Server back up to URL for S3-compatible object storage](<sql_server_backup_to_url_s3_compatible_object/_index.md>) (5 sections)
+- [SQL Server managed backup to Microsoft Azure](<sql_server_managed_backup_to_microsoft_azure/_index.md>) (6 sections)
+- [File-snapshot backups for database files in Azure](<file_snapshot_backups_for_database_files_in_a/_index.md>) (5 sections)
+- [Copy-only backups](<copy_only_backups_sql_server.md>)
+- [Backup Devices (SQL Server)](<backup_devices_sql_server/_index.md>) (9 sections)
+- [Quickstart: SQL backup and restore to Azure Blob Storage](<tutorial_sql_server_backup_and_restore_to_azu/_index.md>) (7 sections)
+- [Back up Multiple Databases to Azure Blob Storage - PowerShell](<back_up_multiple_databases_to_azure_blob_stor.md>)
+- [Delete backup blob files with active leases](<deleting_backup_blob_files_with_active_leases.md>)
+- [Enable SQL Server managed backup to Azure](<enable_sql_server_managed_backup_to_microsoft/_index.md>) (2 sections)
+- [SQL Server back up to URL for S3-compatible object storage best practices and troubleshooting](<sql_server_backup_to_url_s3_compatible_2ecf27/_index.md>) (4 sections)
+- [Create a full database backup](<create_a_full_database_backup_sql_server/_index.md>) (6 sections)
+- [Restore a Database Backup Using SSMS](<restore_a_database_backup_using_ssms/_index.md>) (9 sections)
+- [SQL Server backup to URL for Microsoft Azure Blob Storage best practices and troubleshooting](<sql_server_backup_to_url_best_practices_and_t/_index.md>) (4 sections)
+- [Back up and restore SQL Server databases on Linux](<database_backup_restore.md>)
+- [Back up to URL with managed identity - SQL Server enabled by Azure Arc](<backup_to_url.md>)
+- [BACKUP (Transact-SQL)](<backup_transact_sql/_index.md>) (23 sections)
+- [RESTORE Statements (Transact-SQL)](<restore_statements_transact_sql/_index.md>) (16 sections)

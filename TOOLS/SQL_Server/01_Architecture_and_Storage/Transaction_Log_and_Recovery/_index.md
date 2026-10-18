@@ -172,3 +172,8 @@ Interpretation:
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 10: Transactions, Concurrency, and Isolation Levels › SAVE TRANSACTION
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 11: Automation with SSIS, SQL Agent, and PowerShell › Logging and Reporting
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [SQL Server transaction log architecture and management guide](<sql_server_transaction_log_architecture_and_m/_index.md>) (10 sections)

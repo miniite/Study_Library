@@ -154,9 +154,9 @@ Reading the result: use S3 Storage Lens / inventory to confirm bytes per storage
 ## Related concepts
 
 - [Retention Costs and Compliance](<../../../06_Cloud_Computing/Cloud_Cost/FinOps/Serverless_Cost_Visibility/Retention_Costs_and_Compliance.md>) *(FinOps)*
+- [Small Files and Compaction](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Data_Architecture/Tiered_Lake_Storage/Small_Files_and_Compaction.md>) *(Data Architecture)*
 - [Tiered Lake Storage](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Data_Architecture/Tiered_Lake_Storage/_index.md>) *(Data Architecture)*
 - [Table Format Internals](<../Table_Formats/Table_Format_Internals.md>) *(Table Formats)*
-- [Small Files and Compaction](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Data_Architecture/Tiered_Lake_Storage/Small_Files_and_Compaction.md>) *(Data Architecture)*
 - [Lakehouse Fundamentals](<../Lakehouse/Lakehouse_Fundamentals.md>) *(Lakehouse)*
 - [Data Warehouse Fundamentals](<../../Modeling_and_Warehousing/Data_Warehousing/Data_Warehouse_Fundamentals.md>) *(Data Warehousing)*
 

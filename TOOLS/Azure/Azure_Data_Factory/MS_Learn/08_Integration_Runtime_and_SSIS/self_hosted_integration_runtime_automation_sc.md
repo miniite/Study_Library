@@ -1,0 +1,84 @@
+---
+id: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/08_Integration_Runtime_and_SSIS/self_hosted_integration_runtime_automation_sc"
+level: 4
+type: "note"
+topic: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/08_Integration_Runtime_and_SSIS"
+tools: ["Azure_Data_Factory"]
+source: "https://learn.microsoft.com/en-us/azure/data-factory/self-hosted-integration-runtime-automation-scripts"
+license: "Microsoft Learn docs (MicrosoftDocs/azure-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Automating self-hosted integration runtime installation using local PowerShell scripts
+
+**Learn page** · `how-to` · [↑ topic](<_index.md>) · [source](https://learn.microsoft.com/en-us/azure/data-factory/self-hosted-integration-runtime-automation-scripts)
+
+<!-- explainer:start -->
+> **From Microsoft Learn** - To automate installation of Self-hosted Integration Runtime on local machines.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/azure/data-factory/self-hosted-integration-runtime-automation-scripts](https://learn.microsoft.com/en-us/azure/data-factory/self-hosted-integration-runtime-automation-scripts); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+To automate installation of Self-hosted Integration Runtime on local machines (other than Azure VMs where we can leverage the Resource Manager template instead), you can use local PowerShell scripts. This article introduces two scripts you can use.
+
+## Prerequisites
+
+* Launch PowerShell on your local machine. To run the scripts, you need to choose **Run as Administrator**.
+* [Download](https://www.microsoft.com/download/details.aspx?id=39717) the self-hosted integration runtime software. Copy the path where the downloaded file is.
+* You also need an **authentication key** to register the self-hosted integration runtime.
+* For automating manual updates, you need to have a pre-configured self-hosted integration runtime.
+
+## Scripts introduction
+
+> **Note**
+> These scripts are created using the [documented command line utility](<create_self_hosted_integration_runtime/04_Set_up_a_self_hosted_integration_r.md#set-up-an-existing-self-hosted-ir-via-local-powershell>) in the self-hosted integration runtime. If needed one can customize these scripts accordingly to cater to their automation needs.
+> The scripts need to be applied per node, so make sure to run it across all nodes in case of high availability setup (2 or more nodes).
+
+* For automating setup:
+Install and register a new self-hosted integration runtime node using **[InstallGatewayOnLocalMachine.ps1](https://github.com/Azure/Azure-DataFactory/blob/main/SamplesV2/SelfHostedIntegrationRuntime/AutomationScripts/InstallGatewayOnLocalMachine.ps1)** -  The script can be used to install self-hosted integration runtime node and register it with an authentication key. The script accepts two arguments, **first** specifying the location of the [self-hosted integration runtime](https://www.microsoft.com/download/details.aspx?id=39717) on a local disk, **second** specifying the **authentication key** (for registering self-hosted IR node).
+
+* For automating manual updates:
+Update the self-hosted IR node with a specific version or to the latest version **[script-update-gateway.ps1](https://github.com/Azure/Azure-DataFactory/blob/main/SamplesV2/SelfHostedIntegrationRuntime/AutomationScripts/script-update-gateway.ps1)** - This is also supported in case you have turned off the auto-update, or want to have more control over updates. The script can be used to update the self-hosted integration runtime node to the latest version or to a specified higher version (downgrade doesn’t work). It accepts an argument for specifying version number (example: -version 3.13.6942.1). When no version is specified, it always updates the self-hosted IR to the latest version found in the [downloads](https://www.microsoft.com/download/details.aspx?id=39717).
+    > **Note**
+    > Only last 3 versions can be specified. Ideally this is used to update an existing node to the latest version. **IT ASSUMES THAT YOU HAVE A REGISTERED SELF HOSTED IR**.
+
+## Usage examples
+
+### For automating setup
+1. Download the [self-hosted IR](https://www.microsoft.com/download/details.aspx?id=39717).
+1. Specify the path where the above downloaded SHIR MSI (installation file) is. For example, if the path is *C:\Users\username\Downloads\IntegrationRuntime_4.7.7368.1.msi*, then you can use the following PowerShell command-line example for this task:
+
+   ```powershell
+   PS C:\windows\system32> C:\Users\username\Desktop\InstallGatewayOnLocalMachine.ps1 -path "C:\Users\username\Downloads\IntegrationRuntime_4.7.7368.1.msi" -authKey "[key]"
+   ```
+
+    > **Note**
+    > Replace [key] with the authentication key to register your IR.
+    > Replace "username" with your user name.
+    > Specify the location of the "InstallGatewayOnLocalMachine.ps1" file when running the script. In this example we stored it on Desktop.
+
+1. If there is one pre-installed self-hosted IR on your machine, the script automatically uninstalls it and then configures a new one. You'll see following window popped out:
+        ![configure integration runtime](<../_media/integration_runtime_configure_471192.png>)
+
+1. When the installation and key registration completes, you'll see *Succeed to install gateway* and *Succeed to register gateway* results in your local PowerShell.
+        ![script 1 run result](<../_media/script_1_run_result_10078c.png>)
+
+### For automating manual updates
+This script is used to update/install + register latest self-hosted integration runtime. The script run performs the following steps:
+1. Check current self-hosted IR version
+2. Get latest version or specified version from argument
+3. If there is newer version than current version:
+    * download self-hosted IR msi
+    * upgrade it
+
+You can follow below command-line example to use this script:
+* Download and install latest gateway:
+
+   ```powershell
+   PS C:\windows\system32> C:\Users\username\Desktop\script-update-gateway.ps1
+   ```
+* Download and install gateway of specified version:
+   ```powershell
+   PS C:\windows\system32> C:\Users\username\Desktop\script-update-gateway.ps1 -version 3.13.6942.1
+   ```
+   If your current version is already the latest one, you'll see following result, suggesting no update is required.
+    [![script 2 run result](<../_media/script_2_run_result_44ba44.png>)](<../_media/script_2_run_result_44ba44.png>)

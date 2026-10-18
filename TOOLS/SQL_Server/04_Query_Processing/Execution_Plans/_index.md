@@ -162,3 +162,21 @@ With an index on `OrderDate`, you now see an **Index Seek** with a *Seek Predica
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 8: Query Optimization and Performance Tuning › Estimated vs. Actual Execution Plans
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 8: Query Optimization and Performance Tuning › Understanding Estimated vs. Actual Execution Plans
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Execution plan overview](<execution_plans.md>)
+- [Query Profiling Infrastructure](<query_profiling_infrastructure/_index.md>) (5 sections)
+- [Logical and physical showplan operator reference](<showplan_logical_and_physical_operators_refer/_index.md>) (3 sections)
+- [Compare and Analyze Execution Plans](<compare_and_analyze_execution_plans.md>)
+- [Joins (SQL Server)](<joins/_index.md>) (6 sections)
+- [Live query statistics](<live_query_statistics.md>)
+- [Save Showplan XML events separately (SQL Server Profiler)](<save_showplan_xml_events_separately_sql_serve.md>)
+- [Save Showplan XML Statistics Profile events separately (SQL Server Profiler)](<save_showplan_xml_statistics_profile_events_s.md>)
+- [Display and save execution plans](<display_and_save_execution_plans.md>)
+- [Display the Estimated Execution Plan](<display_the_estimated_execution_plan.md>)
+- [Display an actual execution plan](<display_an_actual_execution_plan.md>)
+- [Save an Execution Plan in XML Format](<save_an_execution_plan_in_xml_format.md>)
+- [Compare execution plans](<compare_execution_plans.md>)
+- [Analyze an actual execution plan](<analyze_an_actual_execution_plan.md>)

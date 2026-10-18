@@ -165,11 +165,11 @@ Re-running either command only loads files not seen before. Look at the stream's
 
 ## Related concepts
 
-- [Lakehouse Fundamentals](<../../../02_Data_Engineering/Storage_and_Lakehouse/Lakehouse/Lakehouse_Fundamentals.md>) *(Lakehouse)*
-- [Choosing Processing Engines](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Batch_vs_Streaming_Features/Choosing_Processing_Engines.md>) *(Pipeline Orchestration)*
-- [Warehouse Vendor Exit Strategy](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Data_Architecture/Layered_Pipelines_Bronze_Silver_Gold/Warehouse_Vendor_Exit_Strategy.md>) *(Data Architecture)*
 - [Profiling Spark Stages](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Profiling_Spark_Stages.md>) *(Pipeline Orchestration)*
 - [Distributed Joins in MPP Systems](<../../../07_Distributed_Systems_and_Design/Distributed_Systems/Distributed_Systems_Core/Distributed_Joins_in_MPP_Systems/_index.md>) *(Distributed Systems Core)*
+- [Choosing Processing Engines](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Batch_vs_Streaming_Features/Choosing_Processing_Engines.md>) *(Pipeline Orchestration)*
+- [Lakehouse Fundamentals](<../../../02_Data_Engineering/Storage_and_Lakehouse/Lakehouse/Lakehouse_Fundamentals.md>) *(Lakehouse)*
+- [Warehouse Vendor Exit Strategy](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Data_Architecture/Layered_Pipelines_Bronze_Silver_Gold/Warehouse_Vendor_Exit_Strategy.md>) *(Data Architecture)*
 
 ## References
 

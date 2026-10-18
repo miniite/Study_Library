@@ -174,3 +174,8 @@ If most small OLTP queries cost between 5 and 30 and they go parallel needlessly
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 12: Azure SQL and Synapse Integration › Cost Model
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Expanding on Data Type Concepts › Creating a Hierarchy
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Query processing architecture guide](<query_processing_architecture_guide/_index.md>) (37 sections)

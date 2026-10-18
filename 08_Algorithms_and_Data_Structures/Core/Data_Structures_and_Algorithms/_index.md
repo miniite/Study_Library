@@ -133,6 +133,7 @@ type: "topic"
 | 115 | [Interval Overlap](<Interval_Overlap.md>) | L4 |  |
 | 116 | [Hashing and Collisions](<Hashing_and_Collisions.md>) | L4 |  |
 | 117 | [Concurrent Counters and CAS](<Concurrent_Counters_and_CAS.md>) | L4 |  |
+| 118 | [**Series:** Implementations — algorithms in C# and Python](<Implementations/_index.md>) | L4–L5 | invariants · trace tables · sorting · searching · linked lists · number theory · language differences |
 
 ## Further reading (references)
 

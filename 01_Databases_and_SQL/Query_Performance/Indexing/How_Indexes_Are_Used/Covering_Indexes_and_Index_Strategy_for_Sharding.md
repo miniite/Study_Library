@@ -144,11 +144,11 @@ Read it like this: `ContactID` was already available because it is the clustered
 
 ## Related concepts
 
-- [Index Strategy and Governance at Scale](<../Index_Tuning_in_Practice/Index_Strategy_and_Governance_at_Scale.md>) *(Indexing)*
-- [Index Tuning in Practice](<../Index_Tuning_in_Practice/_index.md>) *(Indexing)*
 - [Query Rewrites and Plan Stability](<../../Execution_Plans/Query_Rewrites_and_Plan_Stability.md>) *(Execution Plans)*
 - [Leftmost Prefix Rule](<../../../SQL_Language/SQL_Fundamentals/Leftmost_Prefix_Rule.md>) *(SQL Fundamentals)*
 - [Index Access Paths](<../../../Database_Internals/DBMS_Concepts/Index_Access_Paths.md>) *(DBMS Concepts)*
+- [Index Strategy and Governance at Scale](<../Index_Tuning_in_Practice/Index_Strategy_and_Governance_at_Scale.md>) *(Indexing)*
+- [Index Tuning in Practice](<../Index_Tuning_in_Practice/_index.md>) *(Indexing)*
 - [Composite Indexes and Column Order](<../Composite_Indexes_and_Column_Order.md>) *(Indexing)*
 
 ## References

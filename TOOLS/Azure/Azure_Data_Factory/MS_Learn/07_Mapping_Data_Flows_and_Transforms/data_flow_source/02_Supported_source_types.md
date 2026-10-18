@@ -1,0 +1,56 @@
+---
+id: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/07_Mapping_Data_Flows_and_Transforms/data_flow_source/02_Supported_source_types"
+level: 4
+type: "note"
+topic: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/07_Mapping_Data_Flows_and_Transforms"
+tools: ["Azure_Data_Factory"]
+source: "https://learn.microsoft.com/en-us/azure/data-factory/data-flow-source"
+license: "Microsoft Learn docs (MicrosoftDocs/azure-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Source transformation in mapping data flows - Supported source types
+
+[← Inline datasets](<01_Inline_datasets.md>) · [Source settings →](<03_Source_settings.md>) · section 2/4 of [Source transformation in mapping data flows](<_index.md>)
+
+<!-- explainer:start -->
+> **From Microsoft Learn (part 2/4)** - Learn how to set up a source transformation in a mapping data flow in Azure Data Factory or Azure Synapse Analytics pipelines.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/azure/data-factory/data-flow-source](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-source); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+Mapping data flow follows an extract, load, and transform (ELT) approach and works with *staging* datasets that are all in Azure. Currently, the following datasets can be used in a source transformation.
+
+| Connector | Format | Dataset/inline |
+| --------- | ------ | -------------- |
+|[Amazon S3](<../../05_Connectors_and_Data_Movement/connector_amazon_simple_storage_service/07_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | [Avro](<../../05_Connectors_and_Data_Movement/format_avro/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Delimited text](<../../05_Connectors_and_Data_Movement/format_delimited_text/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Delta](<../../05_Connectors_and_Data_Movement/format_delta.md>)<br>[Excel](<../../05_Connectors_and_Data_Movement/format_excel/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[JSON](<../../05_Connectors_and_Data_Movement/format_json/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>) <br>[ORC](<../../05_Connectors_and_Data_Movement/format_orc/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br/>[Parquet](<../../05_Connectors_and_Data_Movement/format_parquet/04_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[XML](<../../05_Connectors_and_Data_Movement/format_xml/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | ✓/✓<br>✓/✓<br>✓/✓<br>✓/✓<br/>✓/✓<br>✓/✓<br/>✓/✓<br>✓/✓ |
+|[Appfigures (Preview)](<../../05_Connectors_and_Data_Movement/connector_appfigures.md#mapping-data-flow-properties>) |  | -/✓ |
+|[Asana (Preview)](<../../05_Connectors_and_Data_Movement/connector_asana.md#mapping-data-flow-properties>) | | -/✓ |
+|[Azure Blob Storage](<../../05_Connectors_and_Data_Movement/connector_azure_blob_storage/18_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | [Avro](<../../05_Connectors_and_Data_Movement/format_avro/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Delimited text](<../../05_Connectors_and_Data_Movement/format_delimited_text/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Delta](<../../05_Connectors_and_Data_Movement/format_delta.md>)<br>[Excel](<../../05_Connectors_and_Data_Movement/format_excel/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[JSON](<../../05_Connectors_and_Data_Movement/format_json/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>) <br>[ORC](<../../05_Connectors_and_Data_Movement/format_orc/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br/>[Parquet](<../../05_Connectors_and_Data_Movement/format_parquet/04_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[XML](<../../05_Connectors_and_Data_Movement/format_xml/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | ✓/✓<br>✓/✓<br>✓/✓<br>✓/✓<br/>✓/✓<br>✓/✓<br/>✓/✓<br>✓/✓ |
+| [Azure Cosmos DB for NoSQL](<../../05_Connectors_and_Data_Movement/connector_azure_cosmos_db/06_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | ✓/- |
+| [Azure Data Lake Storage Gen1](<../../05_Connectors_and_Data_Movement/connector_azure_data_lake_store/13_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | [Avro](<../../05_Connectors_and_Data_Movement/format_avro/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Delimited text](<../../05_Connectors_and_Data_Movement/format_delimited_text/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Excel](<../../05_Connectors_and_Data_Movement/format_excel/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[JSON](<../../05_Connectors_and_Data_Movement/format_json/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[ORC](<../../05_Connectors_and_Data_Movement/format_orc/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br/>[Parquet](<../../05_Connectors_and_Data_Movement/format_parquet/04_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[XML](<../../05_Connectors_and_Data_Movement/format_xml/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | ✓/✓<br>✓/✓<br>✓/✓<br/>✓/✓<br>✓/✓<br/>✓/✓<br>✓/✓ |
+| [Azure Data Lake Storage Gen2](<../../05_Connectors_and_Data_Movement/connector_azure_data_lake_storage/17_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | [Avro](<../../05_Connectors_and_Data_Movement/format_avro/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Common Data Model](<../../05_Connectors_and_Data_Movement/format_common_data_model.md#source-properties>)<br>[Delimited text](<../../05_Connectors_and_Data_Movement/format_delimited_text/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Delta](<../../05_Connectors_and_Data_Movement/format_delta.md>)<br>[Excel](<../../05_Connectors_and_Data_Movement/format_excel/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[JSON](<../../05_Connectors_and_Data_Movement/format_json/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[ORC](<../../05_Connectors_and_Data_Movement/format_orc/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br/>[Parquet](<../../05_Connectors_and_Data_Movement/format_parquet/04_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[XML](<../../05_Connectors_and_Data_Movement/format_xml/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | ✓/✓<br/>-/✓<br>✓/✓<br>✓/✓<br>✓/✓<br>✓/✓<br/>✓/✓<br/>✓/✓<br>✓/✓ |
+| [Azure Database for MySQL](<../../05_Connectors_and_Data_Movement/connector_azure_database_for_mysql/_index.md>) |  | ✓/✓ |
+| [Azure Database for PostgreSQL](<../../05_Connectors_and_Data_Movement/connector_azure_database_for_postgresql/_index.md>) |  | ✓/✓ |
+| [Azure Data Explorer](<../../05_Connectors_and_Data_Movement/connector_azure_data_explorer/_index.md>) |  | ✓/✓ |
+| [Azure SQL Database](<../../05_Connectors_and_Data_Movement/connector_azure_sql_database/09_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | ✓/✓ |
+| [Azure SQL Managed Instance](<../../05_Connectors_and_Data_Movement/connector_azure_sql_managed_instance/10_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | ✓/✓ |
+| [Azure Synapse Analytics](<../../05_Connectors_and_Data_Movement/connector_azure_sql_data_warehouse/13_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | ✓/✓ |
+| [data.world (Preview)](<../../05_Connectors_and_Data_Movement/connector_dataworld.md#mapping-data-flow-properties>) | | -/✓ |
+| [Dataverse](<../../05_Connectors_and_Data_Movement/connector_dynamics_crm_office_365/11_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | ✓/✓ |
+| [Dynamics 365](<../../05_Connectors_and_Data_Movement/connector_dynamics_crm_office_365/11_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | ✓/✓ |
+| [Dynamics CRM](<../../05_Connectors_and_Data_Movement/connector_dynamics_crm_office_365/11_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | ✓/✓ |
+| [Google Sheets (Preview)](<../../05_Connectors_and_Data_Movement/connector_google_sheets.md#mapping-data-flow-properties>) | | -/✓ |
+| [Hive](<../../05_Connectors_and_Data_Movement/connector_hive/07_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | -/✓ |
+| [Quickbase (Preview)](<../../05_Connectors_and_Data_Movement/connector_quickbase.md#mapping-data-flow-properties>) | | -/✓ |
+| [SFTP](<../../05_Connectors_and_Data_Movement/connector_sftp/11_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | [Avro](<../../05_Connectors_and_Data_Movement/format_avro/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Delimited text](<../../05_Connectors_and_Data_Movement/format_delimited_text/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[Excel](<../../05_Connectors_and_Data_Movement/format_excel/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[JSON](<../../05_Connectors_and_Data_Movement/format_json/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>) <br>[ORC](<../../05_Connectors_and_Data_Movement/format_orc/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br/>[Parquet](<../../05_Connectors_and_Data_Movement/format_parquet/04_Mapping_data_flow_properties.md#mapping-data-flow-properties>)<br>[XML](<../../05_Connectors_and_Data_Movement/format_xml/03_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | ✓/✓<br>✓/✓<br>✓/✓<br>✓/✓<br/>✓/✓<br>✓/✓<br/>✓/✓ |
+| [Smartsheet (Preview)](<../../05_Connectors_and_Data_Movement/connector_smartsheet.md#mapping-data-flow-properties>) | | -/✓ |
+| [Snowflake](<../../05_Connectors_and_Data_Movement/connector_snowflake/_index.md>) | | ✓/✓ |
+| [SQL Server](<../../05_Connectors_and_Data_Movement/connector_sql_server/_index.md>) | | ✓/✓ |
+| [REST](<../../05_Connectors_and_Data_Movement/connector_rest/07_Mapping_data_flow_properties.md#mapping-data-flow-properties>) | | ✓/✓ |
+| [TeamDesk (Preview)](<../../05_Connectors_and_Data_Movement/connector_teamdesk.md#mapping-data-flow-properties>) | | -/✓ |
+| [Twilio (Preview)](<../../05_Connectors_and_Data_Movement/connector_twilio.md#mapping-data-flow-properties>) | | -/✓ |
+| [Zendesk (Preview)](<../../05_Connectors_and_Data_Movement/connector_zendesk.md#mapping-data-flow-properties>) | | -/✓ |
+
+Settings specific to these connectors are located on the **Source options** tab. Information and data flow script examples on these settings are located in the connector documentation.
+
+Azure Data Factory and Synapse pipelines have access to more than [90 native connectors](<../../05_Connectors_and_Data_Movement/connector_overview/_index.md>). To include data from those other sources in your data flow, use the Copy Activity to load that data into one of the supported staging areas.

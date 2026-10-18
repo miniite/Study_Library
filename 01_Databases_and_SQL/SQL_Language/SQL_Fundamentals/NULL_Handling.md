@@ -173,11 +173,11 @@ Why #5 fails: `x NOT IN (1, 2, NULL)` expands to `x<>1 AND x<>2 AND x<>NULL`; th
 
 ## Related concepts
 
-- [MySQL Query Basics](<../../../TOOLS/MySQL/MySQL_Platform/MySQL_Query_Basics.md>) *(MySQL Platform)*
-- [WHERE vs HAVING](<../../Database_Internals/DBMS_Concepts/WHERE_vs_HAVING.md>) *(DBMS Concepts)*
 - [NULL vs Zero in Aggregates](<../SQL_Functions/NULL_vs_Zero_in_Aggregates.md>) *(SQL Functions)*
 - [CTEs in SQL Server](<../../../TOOLS/SQL_Server/SQL_Server_Platform/CTEs_in_SQL_Server.md>) *(SQL Server Platform)*
 - [COUNT Semantics](<../Aggregation/COUNT_Semantics.md>) *(Aggregation)*
+- [MySQL Query Basics](<../../../TOOLS/MySQL/MySQL_Platform/MySQL_Query_Basics.md>) *(MySQL Platform)*
+- [WHERE vs HAVING](<../../Database_Internals/DBMS_Concepts/WHERE_vs_HAVING.md>) *(DBMS Concepts)*
 
 ## References
 

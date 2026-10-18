@@ -157,3 +157,6 @@ Reading the output:
 - *Practical Graph Structures in SQL Server and Azure SQL* — Louis Davidson — Data Structures and Algorithms › 2. Data Structures and Algorithms
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 12: Azure SQL and Synapse Integration › Advantages of PolyBase and External Tables
 
+## Microsoft Learn sub-topics
+
+- [In-Memory OLTP](<In-Memory_OLTP/_index.md>) - 69 Microsoft Learn pages

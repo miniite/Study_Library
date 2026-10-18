@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 432" width="1000" height="432" role="img" aria-label="The agent compute stack: a client calls the invocation API. Agent Runtime on Databricks Apps runs the agent server, such as DurableAgentServer, which wraps your framework or harness code and its agent loop.">
+  <defs>
+    <pattern id="cs-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#efebe6" stroke-width="1"/>
+    </pattern>
+    <filter id="cs-shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#2b3540" flood-opacity="0.08"/>
+    </filter>
+    <marker id="cs-step" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <polygon points="0 0, 7 3, 0 6" fill="#8a96a0"/>
+    </marker>
+    <style>
+      .t { font-family: system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; }
+      .title { font-size: 18px; font-weight: 700; fill: #1f2a33; }
+      .sub { font-size: 13px; fill: #8b939b; }
+      .desc { font-size: 12px; fill: #6b7680; }
+      .chip { font-size: 12px; fill: #1f2a33; }
+      .small { font-size: 10.5px; fill: #36424d; }
+      .label { font-size: 12px; font-weight: 700; fill: #36424d; letter-spacing: 1.8px; }
+      .label2 { font-size: 10.5px; font-weight: 700; fill: #5b6772; letter-spacing: 1.6px; }
+      .caps { font-size: 9.5px; font-weight: 700; fill: #e8553f; letter-spacing: 1.6px; }
+      .card { fill: #ffffff; stroke: #ebe6e0; stroke-width: 1; }
+      .tile { fill: #f6f3ef; stroke: #ebe6e0; stroke-width: 1; }
+      .pill { fill: #ffffff; stroke: #e6e1db; stroke-width: 1; }
+      .wire { stroke: #8a96a0; stroke-width: 1.5; fill: none; }
+      .node { fill: #e8553f; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1000" height="432" rx="16" fill="#f8f6f3"/>
+  <rect width="1000" height="432" rx="16" fill="url(#cs-grid)"/>
+
+  <!-- Agent runtime -->
+  <rect x="320" y="40" width="656" height="372" rx="16" fill="#f0eeeb" stroke="#36424d" stroke-width="2"/>
+  <text x="342" y="70" class="t label">AGENT RUNTIME</text>
+  <text x="342" y="90" class="t desc">Managed compute for the agent server: hosting, identity, scaling</text>
+  <rect x="748" y="54" width="214" height="26" rx="13" class="pill"/>
+  <circle cx="762" cy="67" r="3.5" class="node"/>
+  <text x="772" y="71" class="t small">Agent Runtime on Databricks Apps</text>
+
+  <!-- Agent server -->
+  <rect x="342" y="108" width="612" height="284" rx="12" fill="#f8f7f5" stroke="#9aa4ad" stroke-width="1.2"/>
+  <text x="362" y="134" class="t label2">AGENT SERVER</text>
+  <text x="362" y="153" class="t desc">Serves the invocation API, manages client connections, handles durability</text>
+  <rect x="362" y="166" width="232" height="26" rx="13" class="pill"/>
+  <circle cx="377" cy="179" r="3.5" class="node"/>
+  <text x="387" y="183" class="t small">DurableAgentServer (recommended)</text>
+  <rect x="602" y="166" width="142" height="26" rx="13" class="pill"/>
+  <circle cx="617" cy="179" r="3.5" fill="#2f3e4b"/>
+  <text x="627" y="183" class="t small">MLflow AgentServer</text>
+  <rect x="752" y="166" width="118" height="26" rx="13" class="pill"/>
+  <circle cx="767" cy="179" r="3.5" fill="#b8bfc6"/>
+  <text x="777" y="183" class="t small">Your own server</text>
+
+  <!-- Framework or harness -->
+  <rect x="362" y="206" width="572" height="166" rx="14" class="card" filter="url(#cs-shadow)"/>
+  <rect x="380" y="222" width="48" height="48" rx="10" class="tile"/>
+  <text x="404" y="251" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="700" fill="#e8553f">&lt;/&gt;</text>
+  <rect x="397" y="257" width="14" height="2.5" rx="1.2" fill="#e8553f"/>
+  <text x="440" y="243" class="t title">Framework or harness</text>
+  <text x="440" y="264" class="t sub">Your agent code: prompts, tools, and model choice</text>
+
+  <rect x="380" y="282" width="102" height="26" rx="9" class="pill"/>
+  <circle cx="395" cy="295" r="3.5" class="node"/>
+  <text x="405" y="299" class="t chip">LangGraph</text>
+  <rect x="490" y="282" width="158" height="26" rx="9" class="pill"/>
+  <circle cx="505" cy="295" r="3.5" class="node"/>
+  <text x="515" y="299" class="t chip">OpenAI Agents SDK</text>
+  <rect x="656" y="282" width="136" height="26" rx="9" class="pill"/>
+  <circle cx="671" cy="295" r="3.5" fill="#b8bfc6"/>
+  <text x="681" y="299" class="t chip">Any framework</text>
+
+  <!-- Agent loop -->
+  <rect x="380" y="320" width="536" height="40" rx="10" fill="#f6f3ef" stroke="#ebe6e0" stroke-width="1"/>
+  <text x="396" y="344" class="t caps">AGENT LOOP</text>
+  <rect x="486" y="328" width="70" height="24" rx="12" class="pill"/>
+  <text x="521" y="344" text-anchor="middle" class="t small">Reason</text>
+  <line x1="560" y1="340" x2="582" y2="340" class="wire" marker-end="url(#cs-step)"/>
+  <rect x="588" y="328" width="84" height="24" rx="12" class="pill"/>
+  <text x="630" y="344" text-anchor="middle" class="t small">Call tools</text>
+  <line x1="676" y1="340" x2="698" y2="340" class="wire" marker-end="url(#cs-step)"/>
+  <rect x="704" y="328" width="78" height="24" rx="12" class="pill"/>
+  <text x="743" y="344" text-anchor="middle" class="t small">Observe</text>
+  <line x1="786" y1="340" x2="808" y2="340" class="wire" marker-end="url(#cs-step)"/>
+  <rect x="814" y="328" width="80" height="24" rx="12" class="pill"/>
+  <text x="854" y="344" text-anchor="middle" class="t small">Respond</text>
+
+  <!-- Client and invocation API (drawn last so the wire sits on top) -->
+  <rect x="14" y="170" width="212" height="72" rx="14" class="card" filter="url(#cs-shadow)"/>
+  <rect x="26" y="182" width="48" height="48" rx="10" class="tile"/>
+  <circle cx="50" cy="200" r="6.5" fill="#2f3e4b"/>
+  <path d="M 37 222 C 37 213 43 209 50 209 C 57 209 63 213 63 222 Z" fill="#4b5966"/>
+  <text x="86" y="203" class="t title">Client</text>
+  <text x="86" y="225" class="t sub">Apps, users, agents</text>
+  <line x1="226" y1="206" x2="342" y2="206" class="wire"/>
+  <circle cx="331" cy="206" r="3.5" class="node"/>
+  <rect x="234" y="195" width="88" height="22" rx="11" class="pill"/>
+  <text x="278" y="210" text-anchor="middle" class="t small">Invocation API</text>
+</svg>

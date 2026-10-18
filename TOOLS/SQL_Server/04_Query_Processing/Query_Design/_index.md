@@ -174,3 +174,9 @@ IF EXISTS (SELECT 1 FROM Sales.SalesOrderHeader WHERE CustomerID = 29825) …   
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 16: Best Practices for T-SQL Development and Database Design › Data Modeling for Performance
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 3: SELECT Statements and Filtering Logic › Performance Considerations
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Implementing UPDATE with FROM or Subqueries](<implementing_update_with_from_or_subqueries.md>)
+- [Subqueries (SQL Server)](<subqueries/_index.md>) (16 sections)

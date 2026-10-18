@@ -217,12 +217,12 @@ FROM (
 
 ## Related concepts
 
-- [Partitioning and Partition Pruning](<../../Database_Internals/DBMS_Concepts/Partitioning_and_Partition_Pruning.md>) *(DBMS Concepts)*
-- [Statistics and Sargability](<../../Query_Performance/Execution_Plans/Statistics_and_Sargability.md>) *(Execution Plans)*
-- [Large Values and TOAST](<../SQL_Fundamentals/Large_Values_and_TOAST.md>) *(SQL Fundamentals)*
 - [Aggregation Query Practice](<../SQL_Fundamentals/Aggregation_Query_Practice.md>) *(SQL Fundamentals)*
 - [Clickstream Counting Pipeline](<../../../07_Distributed_Systems_and_Design/System_Design/System_Design_Core/Clickstream_Counting_Pipeline/_index.md>) *(System Design Core)*
 - [Conditional Aggregation](<../SQL_Fundamentals/Conditional_Aggregation.md>) *(SQL Fundamentals)*
+- [Partitioning and Partition Pruning](<../../Database_Internals/DBMS_Concepts/Partitioning_and_Partition_Pruning.md>) *(DBMS Concepts)*
+- [Statistics and Sargability](<../../Query_Performance/Execution_Plans/Statistics_and_Sargability.md>) *(Execution Plans)*
+- [Large Values and TOAST](<../SQL_Fundamentals/Large_Values_and_TOAST.md>) *(SQL Fundamentals)*
 
 ## References
 

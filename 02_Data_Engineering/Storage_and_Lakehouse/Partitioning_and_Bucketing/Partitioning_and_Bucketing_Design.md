@@ -158,12 +158,12 @@ Verify: `EXPLAIN` should show only matching partitions scanned (e.g., "Partition
 
 ## Related concepts
 
-- [Ordering and Partition Keys](<../../../07_Distributed_Systems_and_Design/Distributed_Systems/Distributed_Systems_Core/Ordering_and_Partition_Keys.md>) *(Distributed Systems Core)*
+- [Partition Pruning](<../../../01_Databases_and_SQL/Database_Operations/Partitioning/Partition_Pruning/_index.md>) *(Partitioning)*
 - [Partitioning and Data Skipping in Lakes](<../../../01_Databases_and_SQL/Query_Performance/Indexing/Partitioning_and_Data_Skipping_in_Lakes.md>) *(Indexing)*
-- [Lakehouse Fundamentals](<../Lakehouse/Lakehouse_Fundamentals.md>) *(Lakehouse)*
 - [Partitioning Strategy](<../../../01_Databases_and_SQL/Database_Operations/Partitioning/Partition_Pruning/Partitioning_Strategy.md>) *(Partitioning)*
 - [Partitioning and Partition Pruning](<../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Partitioning_and_Partition_Pruning.md>) *(DBMS Concepts)*
-- [Bucketed Joins in Spark](<../../Pipelines_and_Integration/Pipeline_Orchestration/Bucketed_Joins_in_Spark.md>) *(Pipeline Orchestration)*
+- [Ordering and Partition Keys](<../../../07_Distributed_Systems_and_Design/Distributed_Systems/Distributed_Systems_Core/Ordering_and_Partition_Keys.md>) *(Distributed Systems Core)*
+- [Lakehouse Fundamentals](<../Lakehouse/Lakehouse_Fundamentals.md>) *(Lakehouse)*
 
 ## References
 

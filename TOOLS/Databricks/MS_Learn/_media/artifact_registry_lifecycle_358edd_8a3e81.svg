@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 720" width="940" height="720" role="img" aria-labelledby="artifact-registry-lifecycle-title artifact-registry-lifecycle-description">
+  <title id="artifact-registry-lifecycle-title">Artifact Registry image lifecycle</title>
+  <desc id="artifact-registry-lifecycle-description">A publisher builds and pushes an image to Artifact Registry. Unity Catalog governs the image. A user discovers the image and uses it in a supported Databricks workload.</desc>
+  <defs>
+    <marker id="artifact-registry-arrow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#5A6F77" />
+    </marker>
+  </defs>
+
+  <rect width="940" height="720" fill="#FFFFFF" />
+  <text x="470" y="42" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="30" font-weight="600" fill="#1B3139">Artifact Registry image lifecycle</text>
+  <text x="470" y="72" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="17" fill="#5A6F77">Publish, govern, discover, and use container images</text>
+
+  <line x1="445" y1="225" x2="490" y2="225" stroke="#5A6F77" stroke-width="3" marker-end="url(#artifact-registry-arrow)" />
+  <path d="M 705 350 V 390 H 235 V 410" fill="none" stroke="#5A6F77" stroke-width="3" marker-end="url(#artifact-registry-arrow)" />
+  <line x1="445" y1="555" x2="490" y2="555" stroke="#5A6F77" stroke-width="3" marker-end="url(#artifact-registry-arrow)" />
+
+  <g transform="translate(20 105)">
+    <rect width="425" height="245" rx="12" fill="#F9F7F4" stroke="#7E9199" stroke-width="2" />
+    <circle cx="34" cy="34" r="19" fill="#BD2B26" />
+    <text x="34" y="41" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">1</text>
+    <text x="62" y="40" font-family="'DM Sans', system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="1" fill="#5A6F77">PUBLISHER</text>
+    <circle cx="85" cy="102" r="24" fill="#DCEEFB" stroke="#1B3139" stroke-width="2" />
+    <path d="M 42 166 C 42 135, 62 127, 85 127 C 108 127, 128 135, 128 166" fill="#DCEEFB" stroke="#1B3139" stroke-width="2" />
+    <text x="268" y="98" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="24" font-weight="600" fill="#1B3139">Build and push</text>
+    <text x="268" y="127" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="17" fill="#5A6F77">Tag the container image with its</text>
+    <rect x="152" y="148" width="232" height="38" rx="6" fill="#FFFFFF" stroke="#7E9199" />
+    <text x="268" y="173" text-anchor="middle" font-family="'DM Mono', ui-monospace, monospace" font-size="14" fill="#1B3139">catalog.schema.artifact:tag</text>
+  </g>
+
+  <g transform="translate(495 105)">
+    <rect width="425" height="245" rx="12" fill="#FFFFFF" stroke="#7E9199" stroke-width="2" />
+    <circle cx="34" cy="34" r="19" fill="#BD2B26" />
+    <text x="34" y="41" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">2</text>
+    <text x="62" y="40" font-family="'DM Sans', system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="1" fill="#5A6F77">UNITY CATALOG</text>
+    <path d="M 91 78 L 133 93 V 125 C 133 151, 117 168, 91 179 C 65 168, 49 151, 49 125 V 93 Z" fill="#DCEEFB" stroke="#1B3139" stroke-width="2" />
+    <path d="M 71 127 L 86 142 L 112 111" fill="none" stroke="#1B3139" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="275" y="105" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="24" font-weight="600" fill="#1B3139">Govern</text>
+    <text x="275" y="136" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="17" fill="#5A6F77">Control publishing, discovery,</text>
+    <text x="275" y="160" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="17" fill="#5A6F77">and read access with privileges</text>
+  </g>
+
+  <g transform="translate(20 420)">
+    <rect width="425" height="245" rx="12" fill="#F9F7F4" stroke="#7E9199" stroke-width="2" />
+    <circle cx="34" cy="34" r="19" fill="#BD2B26" />
+    <text x="34" y="41" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">3</text>
+    <text x="62" y="40" font-family="'DM Sans', system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="1" fill="#5A6F77">USER</text>
+    <circle cx="85" cy="102" r="24" fill="#DCEEFB" stroke="#1B3139" stroke-width="2" />
+    <path d="M 42 166 C 42 135, 62 127, 85 127 C 108 127, 128 135, 128 166" fill="#DCEEFB" stroke="#1B3139" stroke-width="2" />
+    <circle cx="117" cy="159" r="19" fill="#FFFFFF" stroke="#1B3139" stroke-width="3" />
+    <line x1="131" y1="173" x2="146" y2="188" stroke="#1B3139" stroke-width="4" stroke-linecap="round" />
+    <text x="280" y="105" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="24" font-weight="600" fill="#1B3139">Discover</text>
+    <text x="280" y="136" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="17" fill="#5A6F77">Find images, versions, tags,</text>
+    <text x="280" y="160" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="17" fill="#5A6F77">and image acceleration status</text>
+  </g>
+
+  <g transform="translate(495 420)">
+    <rect width="425" height="245" rx="12" fill="#FFFFFF" stroke="#7E9199" stroke-width="2" />
+    <circle cx="34" cy="34" r="19" fill="#BD2B26" />
+    <text x="34" y="41" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">4</text>
+    <text x="62" y="40" font-family="'DM Sans', system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="1" fill="#5A6F77">DATABRICKS WORKLOADS</text>
+    <text x="212" y="105" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="24" font-weight="600" fill="#1B3139">Use the image</text>
+    <rect x="42" y="132" width="341" height="47" rx="8" fill="#DCEEFB" stroke="#1B3139" stroke-width="2" />
+    <path d="M 63 145 L 83 156 L 63 167 Z" fill="#FF3621" />
+    <text x="101" y="163" font-family="'DM Sans', system-ui, sans-serif" font-size="17" font-weight="600" fill="#1B3139">Supported Databricks jobs</text>
+  </g>
+
+  <text x="470" y="700" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="16" fill="#5A6F77">Artifact Registry stores each image in a catalog and schema in Unity Catalog.</text>
+</svg>

@@ -1,0 +1,48 @@
+---
+id: "TOOLS/Databricks/MS_Learn/21_Tables/foreign"
+level: 4
+type: "note"
+topic: "TOOLS/Databricks/MS_Learn/21_Tables"
+tools: ["Databricks"]
+source: "https://learn.microsoft.com/en-us/azure/databricks/tables/foreign"
+license: "Microsoft Learn docs (learn.microsoft.com/azure/databricks (scraped, no public source repo)), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Work with foreign tables
+
+**Learn page** · `feature-guide` · [↑ topic](<_index.md>) · [source](https://learn.microsoft.com/en-us/azure/databricks/tables/foreign)
+
+<!-- explainer:start -->
+> **From Microsoft Learn** - Foreign tables in Unity Catalog reference data managed by external systems via query federation or catalog federation. Use for PostgreSQL, MySQL, or a Hive Metastore or Snowflake Horizon Catalog-backed data with Unity Catalog governance.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/azure/databricks/tables/foreign](https://learn.microsoft.com/en-us/azure/databricks/tables/foreign); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+**Foreign tables**, sometimes referred to as *federated tables*, are tables registered using Unity Catalog as part of a foreign catalog. Foreign tables contain data and metadata managed by external systems, with Unity Catalog adding data governance to query these tables.
+
+Azure Databricks supports the following methods for registering foreign tables:
+
+- [Query federation](<../06_Data_guides/database_federation/_index.md>) uses secure JDBC connections to federate to external data systems such as PostgreSQL and MySQL.
+- [Catalog federation](<../06_Data_guides/catalog_federation.md>) connects external catalogs, such as a Hive Metastore or Snowflake Horizon Catalog, to query data directly in file storage.
+
+Important
+
+For backwards compatibility with legacy Apache Spark and Azure Databricks workloads, foreign tables in a federated Hive metastore return metadata from Hive metastore including whether the table is a Hive managed table or Hive external table.
+
+## When to use foreign tables
+
+Foreign tables provide flexibility when integrating Azure Databricks with existing data systems or migrating from legacy systems.
+
+Many foreign tables serve as a temporary solution for direct access to data not managed by Azure Databricks, without requiring data migration or code refactoring for upstream ETL workflows. Databricks recommends migrating datasets that drive production workloads or are queried frequently to Unity Catalog managed tables. Managed tables provide the best performance and have many built-in optimizations. See [Foreign tables using SQL](<convert_to_managed/_index.md>).
+
+Query federation is a complementary solution for loading data from external data systems not supported by Lakeflow Connect. Databricks recommends using materialized views to replicate foreign tables to Unity Catalog. See  [Load data from foreign tables with materialized views](<../06_Data_guides/database_federation/_index.md>).
+
+## Create or write to foreign tables
+
+If you have sufficient privileges and your workspace is configured with an internal federated Hive metastore, you can create or write to foreign tables backed by that internal federated Hive metastore. External federated Hive metastore and all foreign tables accessed through Lakehouse Federation are read-only.
+
+Although foreign tables are read-only, the *Updated by* field shows the user who triggered the most recent metadata refresh. Azure Databricks automatically refreshes foreign table metadata during queries when it detects that the metadata is stale. As a result, the *Updated by* field displays the [`session_user`](https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/session_user) who ran the query, even though that user didn't modify the underlying data.
+
+Azure Databricks does not manage the metadata, data, or semantics for writes to foreign tables. Foreign tables might be backed by an ACID-compliant format such as Delta Lake or Apache Iceberg, but they do not provide the transactional guarantees of Unity Catalog managed tables.
+
+Most Azure Databricks optimizations for query performance, enhanced write speed, data skipping, and metadata-only queries require Unity Catalog. Databricks recommends comparing read and write query performance between foreign tables and Unity Catalog managed tables using the latest Databricks Runtime version to evaluate latency and cost differences. See [Unity Catalog managed tables for Delta Lake and Apache Iceberg](<managed/_index.md>).

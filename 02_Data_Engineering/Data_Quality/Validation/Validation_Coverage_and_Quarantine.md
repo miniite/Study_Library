@@ -152,10 +152,10 @@ In Airflow terms, hard-fail checks raise an exception (task state `failed`), sof
 ## Related concepts
 
 - [Quality SLAs and Rule Testing](<../Quality_Frameworks_and_SLAs/Quality_SLAs_and_Rule_Testing.md>) *(Quality Frameworks and SLAs)*
-- [Data Contract Practice](<../../Pipelines_and_Integration/Data_Contracts/Data_Contract_Practice.md>) *(Data Contracts)*
-- [Governing Real-time Features](<../../../05_Data_Governance_and_Security/Governance/Stewardship/Governing_Real-time_Features.md>) *(Stewardship)*
 - [Pipeline Design Patterns](<../../Pipelines_and_Integration/Pipeline_Design/Pipeline_Design_Patterns.md>) *(Pipeline Design)*
 - [Data Quality Monitoring](<../Data_Observability/Data_Quality_Monitoring.md>) *(Data Observability)*
+- [Data Contract Practice](<../../Pipelines_and_Integration/Data_Contracts/Data_Contract_Practice.md>) *(Data Contracts)*
+- [Governing Real-time Features](<../../../05_Data_Governance_and_Security/Governance/Stewardship/Governing_Real-time_Features.md>) *(Stewardship)*
 
 ## References
 

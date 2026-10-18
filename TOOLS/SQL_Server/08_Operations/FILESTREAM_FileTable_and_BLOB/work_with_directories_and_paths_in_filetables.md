@@ -1,0 +1,123 @@
+---
+id: "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/work_with_directories_and_paths_in_filetables"
+level: 4
+type: "note"
+topic: "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB"
+tools: ["SQL_Server"]
+source: "https://learn.microsoft.com/en-us/sql/relational-databases/blob/work-with-directories-and-paths-in-filetables"
+license: "Microsoft Learn docs (MicrosoftDocs/sql-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Work with directories and paths in FileTables
+
+**Learn page** · `how-to` · [↑ topic](<_index.md>) · [source](https://learn.microsoft.com/en-us/sql/relational-databases/blob/work-with-directories-and-paths-in-filetables)
+
+<!-- explainer:start -->
+> **From Microsoft Learn** - The FileTables feature uses a directory structure to store files. Learn how to work with its directories, paths, restrictions, and semantics.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/sql/relational-databases/blob/work-with-directories-and-paths-in-filetables](https://learn.microsoft.com/en-us/sql/relational-databases/blob/work-with-directories-and-paths-in-filetables); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+**Applies to:** ![](<../../_media/yes_icon_81c697.svg>) [SQL Server](https://learn.microsoft.com/en-us/sql/sql-server/sql-docs-navigation-guide#applies-to)
+
+Describes the directory structure in which the files are stored in FileTables.
+
+## <a id="HowToDirectories"></a> How To: Work with Directories and Paths in FileTables
+
+You can use the following three functions to work with FileTable directories in Transact-SQL:
+
+| To get this result | Use this function |
+| --- | --- |
+| Get the root-level UNC path for a specific FileTable or for the current database. | [FileTableRootPath (Transact-SQL)](<../../07_Monitoring_and_Troubleshooting/System_Objects_Reference/filetablerootpath_transact_sql.md>) |
+| Get an absolute or relative UNC path for a file or directory in a FileTable. | [GetFileNamespacePath (Transact-SQL)](https://learn.microsoft.com/en-us/sql/relational-databases/system-functions/getfilenamespacepath-transact-sql) |
+| Get the path locator ID value for the specified file or directory in a FileTable, by providing the path. | [GetPathLocator (Transact-SQL)](https://learn.microsoft.com/en-us/sql/relational-databases/system-functions/getpathlocator-transact-sql) |
+
+## <a id="BestPracticeRelativePaths"></a> Use relative paths for portable code
+
+To keep code and applications independent of the current computer and database, avoid writing code that relies on absolute file paths. Instead, get the complete path for a file at run time by using the [FileTableRootPath (Transact-SQL)](<../../07_Monitoring_and_Troubleshooting/System_Objects_Reference/filetablerootpath_transact_sql.md>) and [GetFileNamespacePath (Transact-SQL)](https://learn.microsoft.com/en-us/sql/relational-databases/system-functions/getfilenamespacepath-transact-sql)) functions together, as shown in the following example. By default, the `GetFileNamespacePath` function returns the relative path of the file under the root path for the database.
+
+```sql
+USE database_name;
+
+DECLARE @root NVARCHAR(100);
+DECLARE @fullpath NVARCHAR(1000);
+
+SELECT @root = FileTableRootPath();
+
+SELECT @fullpath = @root + file_stream.GetFileNamespacePath()
+FROM filetable_name
+WHERE name = N'document_name';
+
+PRINT @fullpath;
+GO
+```
+
+## <a id="restrictions"></a> Limitations
+
+### <a id="nesting"></a> Nest level
+
+> **Important**
+> You cannot store more than 15 levels of subdirectories in the FileTable directory. When you store 15 levels of subdirectories, then the lowest level cannot contain files, since these files would represent an additional level.
+
+### <a id="fqnlength"></a> Length of full path name
+
+> **Important**
+> The NTFS file system supports path names that are much longer than the 260-character limit of the Windows shell and most Windows APIs. Therefore it is possible to create files in the file hierarchy of a FileTable by using Transact-SQL that you cannot view or open with Windows Explorer or many other Windows applications, because the full path name exceeds 260 characters. However you can continue to access these files by using Transact-SQL.
+
+## <a id="fullpath"></a> The full path to an item stored in a FileTable
+
+The full path to a file or directory stored in a FileTable begins with the following elements:
+
+1. The share enabled for FILESTREAM file I/O access at the SQL Server instance level.
+
+1. The `DIRECTORY_NAME` specified at the database level.
+
+1. The `FILETABLE_DIRECTORY` specified at the FileTable level.
+
+The resulting hierarchy looks like this:
+
+`\\<machine>\<instance-level FILESTREAM share>\<database-level directory>\<FileTable directory>\`
+
+This directory hierarchy forms the root of the FileTable's file namespace. Under this directory hierarchy, the FILESTREAM data for the FileTable is stored as files, and as subdirectories that can also contain files and subdirectories.
+
+It is important to keep in mind that the directory hierarchy created under the instance-level FILESTREAM share is a virtual directory hierarchy. This hierarchy is stored in the SQL Server database and isn't represented physically in the NTFS file system. All operations that access files and directories under the FILESTREAM share and in the FileTables that it contains are intercepted and handled by a SQL Server component embedded in the file system.
+
+## <a id="roots"></a> The semantics of the root directories at the instance, database, and FileTable levels
+
+This directory hierarchy observes the following semantics:
+
+- The instance-level FILESTREAM share is configured by an administrator and stored as a property of the server. You can rename this share by using SQL Server Configuration Manager. A renaming operation doesn't take effect until the server is restarted.
+
+- The database-level `DIRECTORY_NAME` is null by default when you create a new database. An administrator can set or change this name by using the `ALTER DATABASE` statement. The name must be unique (in a case-insensitive comparison) in that instance.
+
+- You typically provide the `FILETABLE_DIRECTORY` name as part of the `CREATE TABLE` statement when you create a FileTable. You can change this name by using the `ALTER TABLE` command.
+
+- You can't rename these root directories through file I/O operations.
+
+- You can't open these root directories with exclusive file handles.
+
+## <a id="is_directory"></a> The is_directory column in the FileTable schema
+
+The following table describes the interaction between the `is_directory` column and the `file_stream` column that contains the FILESTREAM data in a FileTable.
+
+| is_directory value | file_stream value | Behavior |
+| --- | --- | --- |
+| `FALSE` | `NULL` | This is an invalid combination that is caught by a system-defined constraint. |
+| `FALSE` | `<value>` | The item represents a file. |
+| `TRUE` | `NULL` | The item represents a directory. |
+| `TRUE` | `<value>` | This is an invalid combination that is caught by a system-defined constraint. |
+
+## <a id="alwayson"></a> Use Virtual Network Names (VNNs) with Always On availability groups
+
+When the database that contains FILESTREAM or FileTable data belongs to an availability group:
+
+- The FILESTREAM and FileTable functions accept or return virtual network names (VNNs) instead of computer names. For more information about these functions, see [FILESTREAM and FileTable Functions (Transact-SQL)](<../../07_Monitoring_and_Troubleshooting/System_Objects_Reference/filestream_and_filetable_functions_transact_s.md>).
+
+- All access to FILESTREAM or FileTable data through the file system APIs should use VNNs instead of computer names. For more information, see [FILESTREAM and FileTable with Always On Availability Groups (SQL Server)](<../High_Availability/filestream_and_filetable_with_always_on_avail.md>).
+
+## Related content
+
+- [Enable the prerequisites for FileTable](<enable_the_prerequisites_for_filetable/_index.md>)
+- [Create, alter, or drop a FileTable](<create_alter_and_drop_filetables/_index.md>)
+- [Access FileTables with Transact-SQL](<access_filetables_with_transact_sql.md>)
+- [Access FileTables with File Input-Output APIs](<access_filetables_with_file_input_output_apis.md>)

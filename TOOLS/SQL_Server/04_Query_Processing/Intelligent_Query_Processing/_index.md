@@ -170,3 +170,12 @@ On large tables the approximate version uses far less memory and avoids spills.
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 3: SELECT Statements and Filtering Logic › Performance Considerations
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 15: Case Studies and the Future of T-SQL › Query Refactoring
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Intelligent query processing in SQL databases](<intelligent_query_processing/_index.md>) (7 sections)
+- [Intelligent query processing features in detail](<intelligent_query_processing_details/_index.md>) (8 sections)
+- [Memory grant feedback](<intelligent_query_processing_memory_grant_fee/_index.md>) (5 sections)
+- [Degree of parallelism (DOP) feedback](<intelligent_query_processing_degree_paralleli.md>)
+- [Cardinality estimation (CE) feedback for expressions](<intelligent_query_processing_ce_feedback_for/_index.md>) (3 sections)

@@ -191,3 +191,11 @@ EXEC sp_updatestats;
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 8: Query Optimization and Performance Tuning › Advanced Best Practices Recap
 - *SQL Server 2025 Query Performance Tuning (7th ed.)* — Grant Fritchey — FULL_BOOK_NEEDS_MANUAL_SPLIT (cont.) › Chapter 5 Statistics, Data Distribution, And Cardinality
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Modify Statistics](<modify_statistics.md>)
+- [Delete Statistics](<delete_statistics.md>)
+- [Rename Statistics](<rename_statistics.md>)
+- [Update statistics](<update_statistics.md>)

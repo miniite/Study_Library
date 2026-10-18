@@ -161,3 +161,14 @@ Reading `encoding_type`: **1** = numeric, value-based, no dictionary. **2** = nu
 - *Analytics Optimization with Columnstore Indexes in Microsoft SQL Server* — Edward Pollack — Columnstore Index arChIteCture R HTE TURE
 - *Analytics Optimization with Columnstore Indexes in Microsoft SQL Server* — Edward Pollack — What are Columnstore Indexes RE COLUMNSTORE INDEXES › The Delta Store
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Columnstore indexes: overview](<columnstore_indexes_overview/_index.md>) (7 sections)
+- [Columnstore indexes in data warehousing](<columnstore_indexes_data_warehouse.md>)
+- [Performance tuning with ordered columnstore indexes](<ordered_columnstore_indexes/_index.md>) (5 sections)
+- [Get started with columnstore indexes for real-time operational analytics](<get_started_with_columnstore_for_real_time_op/_index.md>) (6 sections)
+- [What's new in columnstore indexes](<columnstore_indexes_what_s_new/_index.md>) (7 sections)
+- [Columnstore indexes - design guidance](<columnstore_indexes_design_guidance/_index.md>) (9 sections)
+- [CREATE COLUMNSTORE INDEX (Transact-SQL)](<create_columnstore_index_transact_sql/_index.md>) (12 sections)

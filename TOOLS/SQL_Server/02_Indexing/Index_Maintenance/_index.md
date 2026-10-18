@@ -194,3 +194,24 @@ ALTER INDEX CCI_SalesFact ON dbo.SalesFact REORGANIZE WITH (COMPRESS_ALL_ROW_GRO
 - *100 SQL Server Mistakes and How to Avoid Them* — Peter A. Carter — Indexes › 11.4 #70 Misinterpreting fragmentation statistics
 - *SQL Server 2025 Query Performance Tuning (7th ed.)* — Grant Fritchey — FULL_BOOK_NEEDS_MANUAL_SPLIT (cont.) › Chapter 10 Index Behaviors
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [SORT_IN_TEMPDB Option For Indexes](<sort_in_tempdb_option_for_indexes/_index.md>) (3 sections)
+- [Disk space requirements for index DDL operations](<disk_space_requirements_for_index_ddl_operati.md>)
+- [Automatic index compaction](<automatic_index_compaction/_index.md>) (8 sections)
+- [How online index operations work](<how_online_index_operations_work/_index.md>) (3 sections)
+- [Delete an index](<delete_an_index.md>)
+- [Modify an Index](<modify_an_index.md>)
+- [Move an existing index to a different filegroup](<move_an_existing_index_to_a_different_filegro.md>)
+- [Disable indexes and constraints](<disable_indexes_and_constraints.md>)
+- [Enable indexes and constraints](<enable_indexes_and_constraints.md>)
+- [Rename Indexes](<rename_indexes.md>)
+- [Set Index Options](<set_index_options.md>)
+- [Transaction log disk space for index operations](<transaction_log_disk_space_for_index_operatio.md>)
+- [Index disk space example](<index_disk_space_example.md>)
+- [Optimize index maintenance to improve query performance and reduce resource consumption](<reorganize_and_rebuild_indexes/_index.md>) (13 sections)
+- [Perform index operations online](<perform_index_operations_online.md>)
+- [Guidelines for online index operations](<guidelines_for_online_index_operations/_index.md>) (5 sections)
+- [Configure parallel index operations](<configure_parallel_index_operations.md>)

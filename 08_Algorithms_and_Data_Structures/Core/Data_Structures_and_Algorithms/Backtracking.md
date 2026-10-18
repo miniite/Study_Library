@@ -27,10 +27,10 @@ tools: []
 
 ## Related concepts
 
-- [Storing Money](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Storing_Money.md>) *(SQL Fundamentals)*
 - [String Immutability and Performance](<../../../TOOLS/Python/Python_Language/String_Immutability_and_Performance.md>) *(Python Language)*
-- [Numeric Functions](<../../../01_Databases_and_SQL/SQL_Language/SQL_Functions/Numeric_Functions.md>) *(SQL Functions)*
+- [Stack-based Complexity](<../Complexity_Analysis/Stack-based_Complexity.md>) *(Complexity Analysis)*
+- [Membership and Collection Complexity](<../../../TOOLS/Python/Python_Language/Membership_and_Collection_Complexity.md>) *(Python Language)*
+- [Token Budgeting for RAG](<../../../TOOLS/Python/Python_Language/Token_Budgeting_for_RAG.md>) *(Python Language)*
 - [Set Operation Complexity](<../Complexity_Analysis/Set_Operation_Complexity.md>) *(Complexity Analysis)*
-- [Advanced Aggregation](<../../../01_Databases_and_SQL/SQL_Language/Aggregation/Advanced_Aggregation.md>) *(Aggregation)*
-- [Late Arriving Dimensions](<../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Late_Arriving_Dimensions.md>) *(DBMS Concepts)*
+- [State Pattern](<../../../07_Distributed_Systems_and_Design/System_Design/Low_Level_Design/State_Pattern.md>) *(Low Level Design)*
 

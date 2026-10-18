@@ -1,0 +1,170 @@
+---
+id: "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/back_up_multiple_databases_to_azure_blob_stor"
+level: 4
+type: "note"
+topic: "TOOLS/SQL_Server/08_Operations/Backup_and_Restore"
+tools: ["SQL_Server"]
+source: "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-multiple-databases-to-azure-blob-storage-powershell"
+license: "Microsoft Learn docs (MicrosoftDocs/sql-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Back up Multiple Databases to Azure Blob Storage - PowerShell
+
+**Learn page** · `how-to` · [↑ topic](<_index.md>) · [source](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-multiple-databases-to-azure-blob-storage-powershell)
+
+<!-- explainer:start -->
+> **From Microsoft Learn** - This article provides sample scripts that can be used to automate backups in SQL Server to Azure Blob Storage using PowerShell cmdlets.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-multiple-databases-to-azure-blob-storage-powershell](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-multiple-databases-to-azure-blob-storage-powershell); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+**Applies to:** ![](<../../_media/yes_icon_81c697.svg>) [SQL Server](https://learn.microsoft.com/en-us/sql/sql-server/sql-docs-navigation-guide#applies-to)
+
+This topic provides sample scripts that can be used to automate backups to Azure Blob Storage using PowerShell cmdlets.  
+  
+## Overview of PowerShell cmdlets for Backup and Restore
+
+The **Backup-SqlDatabase** and **Restore-SqlDatabase** are the two main cmdlets available to do backup and restore operations.
+
+In addition, there are other cmdlets that may be required to automate backups to Windows Azure Blob storage, like the set of **SqlCredential** cmdlets.
+
+For a list of all available cmdlets, see [SqlServer cmdlets](https://learn.microsoft.com/en-us/powershell/module/sqlserver).
+  
+> **Tip**
+> The **SqlCredential** cmdlets are used in Backup and Restore to Azure Blob storage scenarios. For more information on credentials and their use, see [SQL Server Backup and Restore with Microsoft Azure Blob Storage](<sql_server_backup_and_restore_with_microsoft.md>).
+  
+### PowerShell for Multi-Database, Multi-Instance Backup Operations
+
+The following sections include scripts for various operations like creating a SQL credential on multiple instance of SQL Server, backing up all user databases in an instance of SQL Server, and such. You can use these scripts to automate or schedule backup operations according to the requirements of your environment. The scripts provided here are examples, and may be modified or extended for your environment.  
+  
+The following are considerations for the sample scripts:  
+  
+- SQL Server PowerShell implements cmdlets to navigate the path structure that represents the hierarchy of objects supported by a PowerShell provider. When you have navigated to a node in the path, you can use other cmdlets to perform basic operations on the current object.
+
+  For more information, see [Navigate SQL Server PowerShell Paths](https://learn.microsoft.com/en-us/powershell/sql-server/navigate-sql-server-powershell-paths).
+
+- **Get-ChildItem** cmdlet: The information returned by the **Get-ChildItem** depends on the location in a SQL Server PowerShell path. For example, if the location is at the computer level, this cmdlet returns all the SQL Server database engine instances installed on the computer. Or, if the location is at the object level such as databases, then it returns a list of database objects. By default the **Get-ChildItem** cmdlet does not return system objects. Use the `-Force` parameter to see the system objects.
+
+- An Azure storage account and SQL credential are required prerequisites and for all backup and restore operations to Azure Blob Storage.
+  
+### Create a SQL credential on all instances of SQL Server
+
+The following script can be used to create a generic SQL credential on all the instances of SQL Server on a computer. If there's already an existing credential with the same name on one of the instances of the computer, the script shows the error and continues.  
+  
+```powershell
+# load the sqlps module
+import-module sqlps  
+  
+# set parameters
+$sqlPath = "sqlserver:\sql\$($env:COMPUTERNAME)"
+$storageAccount = "<myStorageAccount>"  
+$storageKey = "<myStorageAccessKey>"  
+$secureString = ConvertTo-SecureString $storageKey -AsPlainText -Force  
+$credentialName = "myCredential-$(Get-Random)"
+
+Write-Host "Generate credential: " $credentialName
+  
+#cd to sql server and get instances  
+cd $sqlPath
+$instances = Get-ChildItem
+
+#loop through instances and create a SQL credential, output any errors
+foreach ($instance in $instances)  {
+    try {
+        $path = "$($sqlPath)\$($instance.DisplayName)\credentials"
+        New-SqlCredential -Name $credentialName -Identity $storageAccount -Secret $secureString -Path $path -ea Stop | Out-Null
+        Write-Host "...generated credential $($path)\$($credentialName)."  }
+    catch { Write-Host $_.Exception.Message } }
+```
+
+> **Note**
+> The statement `-ea Stop | Out-Null` is used for user-defined exception output. If you prefer default PowerShell error messages, this statement can be removed. 
+
+### Remove a SQL credential from all instances of SQL Server
+
+The following script can be used to remove a specific credential from all the instances of SQL Server installed on the computer. If the credential does not exist on a specific instance, an error message is displayed, and the script continues until all instances are checked.  
+  
+```powershell
+import-module sqlps
+
+$sqlPath = "sqlserver:\sql\$($env:COMPUTERNAME)"
+$credentialName = "<myCredential>"
+
+Write-Host "Delete credential: " $credentialName
+
+cd $sqlPath
+$instances = Get-ChildItem
+
+#loop through instances and delete a SQL credential
+foreach ($instance in $instances)  {
+    try {
+        $path = "$($sqlPath)\$($instance.DisplayName)\credentials\$($credentialName)"
+        Remove-SqlCredential -Path $path -ea Stop | Out-Null
+        Write-Host "...deleted credential $($path)."  }
+    catch { Write-Host $_.Exception.Message } }
+```  
+  
+### Full backup for all databases
+
+The following script creates backups of all databases on the computer. This includes both user databases and **msdb** system database. The script filters out **tempdb** and **model** system databases.  
+  
+```powershell
+import-module sqlps  
+
+$sqlPath = "sqlserver:\sql\$($env:COMPUTERNAME)"
+$storageAccount = "<myStorageAccount>"  
+$blobContainer = "<myBlobContainer>"  
+$backupUrlContainer = "https://$storageAccount.blob.core.windows.net/$blobContainer/"  
+$credentialName = "<myCredential>"
+
+Write-Host "Backup database: " $backupUrlContainer
+  
+cd $sqlPath
+$instances = Get-ChildItem
+
+#loop through instances and backup all databases (excluding tempdb and model)
+foreach ($instance in $instances)  {
+    $path = "$($sqlPath)\$($instance.DisplayName)\databases"
+    $databases = Get-ChildItem -Force -Path $path | Where-object {$_.name -ne "tempdb" -and $_.name -ne "model"}
+
+    foreach ($database in $databases) {
+        try {
+            $databasePath = "$($path)\$($database.Name)"
+            Write-Host "...starting backup: " $databasePath
+            Backup-SqlDatabase -Database $database.Name -Path $path -BackupContainer $backupUrlContainer -SqlCredential $credentialName -Compression On
+            Write-Host "...backup complete."  }
+        catch { Write-Host $_.Exception.Message } } }
+```  
+  
+### Full backup for system databases only on a specific instance of SQL Server
+
+The full script can be used to back up the **master** and the **msdb** databases on a named instance of SQL Server. The same script can be used for any instance by changing the instance parameter value. SQL Server's default instance is named `DEFAULT`.
+  
+```powershell
+import-module sqlps  
+
+$sqlPath = "sqlserver:\sql\$($env:COMPUTERNAME)"
+$instanceName = "DEFAULT"
+$storageAccount = "<myStorageAccount>"  
+$blobContainer = "<myBlobContainer>"  
+$backupUrlContainer = "https://$storageAccount.blob.core.windows.net/$blobContainer/"  
+$credentialName = "<myCredential>"
+
+Write-Host "Backup database: " $instanceName " to " $backupUrlContainer
+  
+cd "$($sqlPath)\$($instanceName)"
+
+#loop through instance and backup specific databases
+$databases = "master", "msdb"  
+foreach ($database in $databases) {
+    try {
+        Write-Host "...starting backup: " $database
+        Backup-SqlDatabase -Database $database -BackupContainer $backupUrlContainer -SqlCredential $credentialName -Compression On
+        Write-Host "...backup complete." }
+    catch { Write-Host $_.Exception.Message } }
+```  
+  
+## Related content
+
+- [SQL Server backup and restore with Azure Blob Storage](<sql_server_backup_and_restore_with_microsoft.md>)
+- [SQL Server backup to URL for Microsoft Azure Blob Storage best practices and troubleshooting](<sql_server_backup_to_url_best_practices_and_t/_index.md>)

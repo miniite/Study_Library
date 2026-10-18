@@ -167,3 +167,10 @@ END;
 - *T-SQL Fundamentals (4th ed.)* — Itzik Ben-Gan — Transactions and concurrency
 - *T-SQL Fundamentals (4th ed.)* — Itzik Ben-Gan — SQL Graph (cont.)
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Deadlocks guide](<sql_server_deadlocks_guide/_index.md>) (12 sections)
+- [Save deadlock graphs (SQL Server Profiler)](<save_deadlock_graphs_sql_server_profiler.md>)
+- [Open, view, and print a deadlock file in SQL Server Management Studio (SSMS)](<open_view_and_print_a_deadlock_file_sql_serve.md>)

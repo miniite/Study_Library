@@ -1,0 +1,21 @@
+---
+id: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/05_Connectors_and_Data_Movement/connector_azure_data_lake_store/05_Copy_activity_properties"
+level: 4
+type: "note"
+topic: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/05_Connectors_and_Data_Movement"
+tools: ["Azure_Data_Factory"]
+source: "https://learn.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-store"
+license: "Microsoft Learn docs (MicrosoftDocs/azure-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Copy data to or from Azure Data Lake Storage Gen1 using Azure Data Factory or Azure Synapse Analytics - Copy activity properties
+
+[← Dataset properties](<04_Dataset_properties.md>) · [Copy activity properties - Azure Data Lake Store as source →](<06_Copy_activity_properties_Azure_Dat.md>) · section 5/15 of [Copy data to or from Azure Data Lake Storage Gen1 using Azure Data Factory or Azure Synapse Analytics](<_index.md>)
+
+<!-- explainer:start -->
+> **From Microsoft Learn (part 5/15)** - Learn how to copy data from supported source data stores to Azure Data Lake Store, or from Data Lake Store to supported sink stores, using Azure Data Factory or Azure Synapse Analytics pipelines.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-store](https://learn.microsoft.com/en-us/azure/data-factory/connector-azure-data-lake-store); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+For a full list of sections and properties available for defining activities, see [Pipelines](<../../04_Core_Concepts/concepts_pipelines_activities/_index.md>). This section provides a list of properties supported by Azure Data Lake Store source and sink.

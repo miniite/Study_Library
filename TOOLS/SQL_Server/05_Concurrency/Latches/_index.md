@@ -149,3 +149,9 @@ Interpretation guide:
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Page Latch
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — CXPACKET › IOCOMPLETION
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Diagnose and resolve latch contention on SQL Server](<diagnose_resolve_latch_contention/_index.md>) (16 sections)
+- [Diagnose and resolve spinlock contention on SQL Server](<diagnose_resolve_spinlock_contention/_index.md>) (10 sections)

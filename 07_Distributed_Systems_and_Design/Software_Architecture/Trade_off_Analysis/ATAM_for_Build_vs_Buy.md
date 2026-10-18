@@ -27,10 +27,10 @@ tools: []
 
 ## Related concepts
 
-- [Org-wide Lineage and PII Tracking](<../../System_Design/System_Design_Core/Read-through_and_Write-behind_Caching/Org-wide_Lineage_and_PII_Tracking.md>) *(System Design Core)*
 - [Service Mesh Adoption](<../../System_Design/High_Level_Design/Service_Mesh_Adoption.md>) *(High Level Design)*
-- [Design Pattern Governance](<../../System_Design/Low_Level_Design/Over-engineering_vs_Simplicity/Design_Pattern_Governance.md>) *(Low Level Design)*
+- [Org-wide Lineage and PII Tracking](<../../System_Design/System_Design_Core/Read-through_and_Write-behind_Caching/Org-wide_Lineage_and_PII_Tracking.md>) *(System Design Core)*
 - [Choosing an Event Backbone](<../../Distributed_Systems/Distributed_Systems_Core/Mixed_Version_Fleets/Choosing_an_Event_Backbone.md>) *(Distributed Systems Core)*
+- [Design Pattern Governance](<../../System_Design/Low_Level_Design/Over-engineering_vs_Simplicity/Design_Pattern_Governance.md>) *(Low Level Design)*
 
 ## References
 

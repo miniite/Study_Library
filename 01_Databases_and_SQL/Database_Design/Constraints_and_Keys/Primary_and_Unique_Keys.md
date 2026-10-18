@@ -150,10 +150,10 @@ SELECT email, COUNT(*) FROM dbo.Customers GROUP BY email HAVING COUNT(*) > 1;
 
 ## Related concepts
 
-- [Composite vs Surrogate Keys](<../../Database_Internals/DBMS_Concepts/Composite_vs_Surrogate_Keys.md>) *(DBMS Concepts)*
-- [Random Keys and Index Locality](<../../Query_Performance/Indexing/Random_Keys_and_Index_Locality.md>) *(Indexing)*
 - [Surrogate vs Natural Keys for Lookups](<../Schema_Design/Surrogate_vs_Natural_Keys_for_Lookups.md>) *(Schema Design)*
 - [Surrogate Keys in Normalization](<../Normalization/Surrogate_Keys_in_Normalization.md>) *(Normalization)*
+- [Composite vs Surrogate Keys](<../../Database_Internals/DBMS_Concepts/Composite_vs_Surrogate_Keys.md>) *(DBMS Concepts)*
+- [Random Keys and Index Locality](<../../Query_Performance/Indexing/Random_Keys_and_Index_Locality.md>) *(Indexing)*
 
 ## References
 

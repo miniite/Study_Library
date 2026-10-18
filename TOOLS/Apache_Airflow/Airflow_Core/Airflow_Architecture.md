@@ -165,8 +165,8 @@ What happens: the scheduler parses the file, sees `@daily`, and at each midnight
 ## Related concepts
 
 - [Airflow DAGs and Backfills](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Airflow_DAGs_and_Backfills.md>) *(Pipeline Orchestration)*
-- [Idempotent Airflow Tasks](<../../Python/Python_Language/Idempotent_Airflow_Tasks.md>) *(Python Language)*
 - [Orchestration vs Processing](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Orchestration_vs_Processing/_index.md>) *(Pipeline Orchestration)*
+- [Idempotent Airflow Tasks](<../../Python/Python_Language/Idempotent_Airflow_Tasks.md>) *(Python Language)*
 
 ## References
 

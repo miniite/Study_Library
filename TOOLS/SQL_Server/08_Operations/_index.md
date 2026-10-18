@@ -150,3 +150,11 @@ The details live in the child lessons, but three engine facts underpin everythin
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 1: Getting Started with T-SQL › CRUD Operations
 - *T-SQL Fundamentals (4th ed.)* — Itzik Ben-Gan — Programmable objects
 
+## Microsoft Learn sub-topics
+
+- [Azure and Hybrid](<Azure_and_Hybrid/_index.md>) - 6 Microsoft Learn pages
+- [Bulk Load and Import Export](<Bulk_Load_and_Import_Export/_index.md>) - 8 Microsoft Learn pages
+- [Data Virtualization PolyBase](<Data_Virtualization_PolyBase/_index.md>) - 37 Microsoft Learn pages
+- [FILESTREAM FileTable and BLOB](<FILESTREAM_FileTable_and_BLOB/_index.md>) - 43 Microsoft Learn pages
+- [Native Client Drivers](<Native_Client_Drivers/_index.md>) - 2 Microsoft Learn pages
+- [Resource Governor](<Resource_Governor/_index.md>) - 18 Microsoft Learn pages

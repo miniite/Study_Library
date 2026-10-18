@@ -167,3 +167,12 @@ What to observe: in the actual plan, the seek or scan properties show **Actual P
 - *Expert T-SQL Window Functions in SQL Server* — Kathi Kellenberger, Clayton Groom, Ed Pollack — Using Window Aggregates to Solve Common Queries › The Partitioned Table Problem
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Using the DTA Utility
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Partitioned tables and indexes](<partitioned_tables_and_indexes/_index.md>) (5 sections)
+- [Create partitioned tables and indexes](<create_partitioned_tables_and_indexes/_index.md>) (6 sections)
+- [Modify a partition function](<modify_a_partition_function.md>)
+- [Modify a partition scheme](<modify_a_partition_scheme.md>)
+- [Manage Partition Wizard](<manage_partition_wizard_f1_help/_index.md>) (7 sections)

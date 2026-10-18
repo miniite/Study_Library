@@ -183,3 +183,16 @@ What happens: the user can read the `Sales` schema and insert/update orders but 
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 13: Security, Permissions, and Auditing › Introduction to Row-Level Security
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 13: Security, Permissions, and Auditing › Role Membership Management
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Enable automatic digest storage](<ledger_how_to_enable_automatic_digest_storage.md>)
+- [Digest management](<ledger_digest_management/_index.md>) (2 sections)
+- [BACKUP MASTER KEY (Transact-SQL)](<backup_master_key_transact_sql.md>)
+- [BACKUP SYMMETRIC KEY (Transact-SQL)](<backup_symmetric_key_transact_sql.md>)
+- [RESTORE MASTER KEY (Transact-SQL)](<restore_master_key_transact_sql.md>)
+- [RESTORE SYMMETRIC KEY (Transact-SQL)](<restore_symmetric_key_transact_sql.md>)
+- [CREATE CREDENTIAL (Transact-SQL)](<create_credential_transact_sql/_index.md>) (4 sections)
+- [CREATE DATABASE SCOPED CREDENTIAL (Transact-SQL)](<create_database_scoped_credential_transact_sq/_index.md>) (3 sections)
+- [ADD SIGNATURE (Transact-SQL)](<add_signature_transact_sql/_index.md>) (4 sections)

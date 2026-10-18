@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="A memory store named support-agent-memory contains many memory entries. One example entry has actor_id user-8921, path /preferences/communication.md, content 'Prefers email. Timezone: PST.', and description 'Communication preferences'.">
+  <style>
+    .title{font-size:17px;font-weight:600;fill:#0f2942}
+    .sub{font-size:12.5px;fill:#8a6f66}
+    .ct{font-size:15px;font-weight:600;fill:#0f2942}
+    .k{font-size:12.5px;fill:#5b6b7b}
+    .v{font-size:12.5px;fill:#0f2942;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .many{font-size:11px;fill:#94a3b8}
+    .cap{font-size:12px;fill:#64748b}
+  </style>
+
+  <!-- Memory store (outer container) -->
+  <rect x="20" y="16" width="640" height="300" rx="12" fill="#fff9f7" stroke="#ff5f46" stroke-width="2"/>
+  <text x="40" y="50" class="title">Memory store</text>
+  <text x="40" y="72" class="sub">support-agent-memory</text>
+  <text x="644" y="50" text-anchor="end" class="many">many entries per store</text>
+
+  <!-- Memory-entry deck: two cards behind imply many -->
+  <rect x="88" y="114" width="506" height="188" rx="10" fill="#e6ebf1" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="76" y="102" width="506" height="188" rx="10" fill="#eef2f7" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="64" y="90" width="506" height="188" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="86" y="120" class="ct">Memory entry</text>
+  <text x="86" y="150"><tspan class="k">actor_id: </tspan><tspan class="v">user-8921</tspan></text>
+  <text x="86" y="176"><tspan class="k">path: </tspan><tspan class="v">/preferences/communication.md</tspan></text>
+  <text x="86" y="202"><tspan class="k">content: </tspan><tspan class="v">"Prefers email. Timezone: PST."</tspan></text>
+  <text x="86" y="228"><tspan class="k">description: </tspan><tspan class="v">"Communication preferences"</tspan></text>
+
+  <!-- caption (two lines, kept within the canvas) -->
+  <text x="20" y="342" class="cap">Example: per-user memory for a support agent.</text>
+  <text x="20" y="362" class="cap">actor_id is the end user's ID; path organizes topics within that user.</text>
+</svg>

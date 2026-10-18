@@ -160,3 +160,8 @@ In the scenario above, an administrator starts updating a customer's delivery ad
 - *100 SQL Server Mistakes and How to Avoid Them* — Peter A. Carter — SSIS development › 6.2 #23 Not optimizing data loads
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 12: Azure SQL and Synapse Integration › Future Enhancements and Trends
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Optimized locking](<optimized_locking/_index.md>) (9 sections)

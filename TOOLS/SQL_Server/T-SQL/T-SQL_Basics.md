@@ -163,9 +163,9 @@ END CATCH;
 - [MERGE and Upserts](<../SQL_Server_Platform/MERGE_and_Upserts.md>) *(SQL Server Platform)*
 - [CTEs in SQL Server](<../SQL_Server_Platform/CTEs_in_SQL_Server.md>) *(SQL Server Platform)*
 - [Dynamic SQL](<../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Dynamic_SQL.md>) *(DBMS Concepts)*
-- [Scalar Subqueries](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Scalar_Subqueries.md>) *(SQL Fundamentals)*
-- [UDF Performance](<../../../01_Databases_and_SQL/SQL_Language/SQL_Functions/UDF_Performance.md>) *(SQL Functions)*
 - [Date and Time Types](<../SQL_Server_Platform/Date_and_Time_Types.md>) *(SQL Server Platform)*
+- [WHERE vs HAVING](<../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/WHERE_vs_HAVING.md>) *(DBMS Concepts)*
+- [Scalar Subqueries](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Scalar_Subqueries.md>) *(SQL Fundamentals)*
 
 ## References
 

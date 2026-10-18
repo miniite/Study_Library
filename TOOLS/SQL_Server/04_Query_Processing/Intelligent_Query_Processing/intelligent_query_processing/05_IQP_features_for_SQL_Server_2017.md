@@ -1,0 +1,26 @@
+---
+id: "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/intelligent_query_processing/05_IQP_features_for_SQL_Server_2017"
+level: 4
+type: "note"
+topic: "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing"
+tools: ["SQL_Server"]
+source: "https://learn.microsoft.com/en-us/sql/relational-databases/performance/intelligent-query-processing"
+license: "Microsoft Learn docs (MicrosoftDocs/sql-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Intelligent query processing in SQL databases - IQP features for SQL Server 2017
+
+[← IQP features for SQL Server 2019](<04_IQP_features_for_SQL_Server_2019.md>) · [Query Store requirement →](<06_Query_Store_requirement.md>) · section 5/7 of [Intelligent query processing in SQL databases](<_index.md>)
+
+<!-- explainer:start -->
+> **From Microsoft Learn (part 5/7)** - Intelligent query processing features to improve query performance in SQL Server, Azure SQL Managed Instance, and Azure SQL Database.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/sql/relational-databases/performance/intelligent-query-processing](https://learn.microsoft.com/en-us/sql/relational-databases/performance/intelligent-query-processing); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+| IQP feature | Supported in SQL Server 2017 (14.x) | Description |
+| --- | --- | --- |
+| [Adaptive Joins (Batch Mode)](<../intelligent_query_processing_details/01_Batch_mode_Adaptive_Joins_Interlea.md#batch-mode-adaptive-joins>) | Yes, starting in SQL Server 2017 (14.x) with database compatibility level 140 | Adaptive joins dynamically select a join type during runtime based on actual input rows. |
+| [Approximate Count Distinct](<../intelligent_query_processing_details/05_Approximate_query_processing.md#approximate-query-processing>) | Yes | Provide approximate `COUNT DISTINCT` for big data scenarios with the benefit of high performance and a low memory footprint. |
+| [Interleaved Execution](<../intelligent_query_processing_details/_index.md>) | Yes, starting with database compatibility level 140 | Use the actual cardinality of the multi-statement table valued function encountered on first compilation instead of a fixed guess. |
+| [Memory grant feedback (Batch Mode)](<../intelligent_query_processing_memory_grant_fee/01_Batch_mode_memory_grant_feedback.md#batch-mode-memory-grant-feedback>) | Yes, starting with database compatibility level 140 | If a batch mode query has operations that spill to disk, add more memory for consecutive executions. If a query wastes > 50% of the memory allocated to it, reduce the memory grant size for consecutive executions. |

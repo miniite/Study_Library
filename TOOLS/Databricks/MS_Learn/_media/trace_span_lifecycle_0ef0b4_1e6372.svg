@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 90" width="650" height="90" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" role="img">
+<defs>
+<marker id="aslate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+<marker id="aindigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6366F1"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="649" height="89" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="16" y="16" width="132" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="13" fill="#0F172A"><tspan x="82.0" y="49.0">start_trace</tspan></text>
+<rect x="178" y="16" width="132" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="13" fill="#0F172A"><tspan x="244.0" y="49.0">start_span</tspan></text>
+<rect x="340" y="16" width="132" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="13" fill="#0F172A"><tspan x="406.0" y="49.0">end_span</tspan></text>
+<rect x="502" y="16" width="132" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="13" fill="#0F172A"><tspan x="568.0" y="49.0">end_trace</tspan></text>
+<line x1="151" y1="45.0" x2="175" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+<line x1="313" y1="45.0" x2="337" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+<line x1="475" y1="45.0" x2="499" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+</svg>

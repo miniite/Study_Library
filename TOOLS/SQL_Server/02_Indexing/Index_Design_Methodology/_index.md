@@ -164,3 +164,12 @@ WITH (DROP_EXISTING = ON, ONLINE = ON);
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — � D › � I, J, K
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 5: Views, Functions, and Stored Procedures › Indexed Views
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Indexes](<indexes.md>)
+- [Indexes on computed columns](<indexes_on_computed_columns.md>)
+- [Index architecture and design guide](<sql_server_index_design_guide/_index.md>) (16 sections)
+- [Tune nonclustered indexes with missing index suggestions](<tune_nonclustered_missing_index_suggestions/_index.md>) (4 sections)
+- [Index Properties F1 Help](<index_properties_f1_help/_index.md>) (4 sections)

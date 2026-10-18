@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 90 1240 370" width="1240" height="370">
+<defs>
+<clipPath id="bar-clip"><rect x="48" y="110" width="1084" height="104" rx="10" ry="10"></rect></clipPath>
+</defs>
+
+<rect x="0" y="90" width="1240" height="370" fill="#FFFFFF"></rect>
+
+<g clip-path="url(#bar-clip)">
+  <rect x="48" y="110" width="433.6" height="104" fill="#EEEDE9"></rect>
+  <rect x="481.6" y="110" width="195.1" height="104" fill="#FFAB00"></rect>
+  <rect x="676.7" y="110" width="260.2" height="104" fill="#DCEEFB"></rect>
+  <rect x="936.9" y="110" width="195.1" height="104" fill="#FF3621"></rect>
+</g>
+<rect x="48" y="110" width="1084" height="104" rx="10" ry="10" fill="none" stroke="#DCE0E2" stroke-width="1"></rect>
+
+<text x="264.8" y="160" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="17" font-weight="500" fill="#1B3139">Expiration period</text>
+<rect x="234.8" y="172" width="60" height="22" rx="11" ry="11" fill="rgba(27,49,57,0.08)"></rect>
+<text x="264.8" y="188" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#1B3139"><tspan font-style="italic">X</tspan> days</text>
+
+<text x="579.15" y="160" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="17" font-weight="500" fill="#1B3139">DELETE buffer</text>
+<rect x="545.15" y="172" width="68" height="22" rx="11" ry="11" fill="rgba(27,49,57,0.08)"></rect>
+<text x="579.15" y="188" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#1B3139">≤ 3 days</text>
+
+<text x="806.8" y="160" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="17" font-weight="500" fill="#1B3139">Deleted file retention duration</text>
+<rect x="776.8" y="172" width="60" height="22" rx="11" ry="11" fill="rgba(27,49,57,0.08)"></rect>
+<text x="806.8" y="188" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#1B3139"><tspan font-style="italic">R</tspan> days</text>
+
+<text x="1034.45" y="160" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF">VACUUM buffer</text>
+<rect x="1000.45" y="172" width="68" height="22" rx="11" ry="11" fill="rgba(255,255,255,0.18)"></rect>
+<text x="1034.45" y="188" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#FFFFFF">≤ 3 days</text>
+
+<line x1="48" y1="232" x2="1132" y2="232" stroke="#143D4A" stroke-width="1" opacity="0.45"></line>
+<line x1="48" y1="232" x2="48" y2="276" stroke="#1B3139" stroke-width="1.5"></line>
+<line x1="481.6" y1="232" x2="481.6" y2="276" stroke="#1B3139" stroke-width="1.5"></line>
+<line x1="676.7" y1="226" x2="676.7" y2="282" stroke="#FF3621" stroke-width="2"></line>
+<line x1="936.9" y1="232" x2="936.9" y2="276" stroke="#1B3139" stroke-width="1.5"></line>
+<line x1="1132" y1="226" x2="1132" y2="282" stroke="#FF3621" stroke-width="2"></line>
+
+<text x="48" y="298" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#1B3139"><tspan font-style="italic">t</tspan></text>
+<text x="481.6" y="298" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#1B3139"><tspan font-style="italic">t</tspan>+<tspan font-style="italic">X</tspan></text>
+<text x="676.7" y="298" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#BD2B26"><tspan font-style="italic">t</tspan>+<tspan font-style="italic">X</tspan>+3</text>
+<text x="936.9" y="298" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#1B3139"><tspan font-style="italic">t</tspan>+<tspan font-style="italic">X</tspan>+3+<tspan font-style="italic">R</tspan></text>
+<text x="1132" y="298" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#BD2B26"><tspan font-style="italic">t</tspan>+<tspan font-style="italic">X</tspan>+3+<tspan font-style="italic">R</tspan>+3</text>
+
+<g>
+<circle cx="48" cy="332" r="11" fill="#1B3139"></circle>
+<text x="48" y="336" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F9F7F4">1</text>
+<circle cx="481.6" cy="332" r="11" fill="#1B3139"></circle>
+<text x="481.6" y="336" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F9F7F4">2</text>
+<circle cx="676.7" cy="332" r="11" fill="#FF3621"></circle>
+<text x="676.7" y="336" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#FFFFFF">3</text>
+<circle cx="936.9" cy="332" r="11" fill="#1B3139"></circle>
+<text x="936.9" y="336" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F9F7F4">4</text>
+<circle cx="1132" cy="332" r="11" fill="#FF3621"></circle>
+<text x="1132" y="336" text-anchor="middle" font-family="&#39;DM Mono&#39;, ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#FFFFFF">5</text>
+</g>
+
+<text x="48" y="362" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" font-weight="500" fill="#1B3139">Time column</text>
+<text x="48" y="380" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#1B3139">value <tspan font-style="italic">t</tspan></text>
+
+<text x="481.6" y="362" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" font-weight="500" fill="#1B3139">Row expires</text>
+<text x="481.6" y="380" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#1B3139">after <tspan font-style="italic">X</tspan> days</text>
+
+<text x="676.7" y="362" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" font-weight="500" fill="#1B3139">DELETE removes row</text>
+<text x="676.7" y="380" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#1B3139">by <tspan font-style="italic">X</tspan>+3 days</text>
+
+<text x="936.9" y="362" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" font-weight="500" fill="#1B3139">File retention expires</text>
+<text x="936.9" y="380" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#1B3139">by <tspan font-style="italic">X</tspan>+3+<tspan font-style="italic">R</tspan> days</text>
+
+<text x="1132" y="362" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" font-weight="500" fill="#1B3139">VACUUM removes data</text>
+<text x="1132" y="380" text-anchor="middle" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#1B3139">by <tspan font-style="italic">X</tspan>+3+<tspan font-style="italic">R</tspan>+3 days</text>
+
+<g transform="translate(620 432)">
+  <g transform="translate(-415 0)"><rect x="0" y="-6" width="12" height="12" rx="3" fill="#EEEDE9" stroke="#DCE0E2"></rect><text x="20" y="4" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#5A6F77">Active &amp; queryable</text></g>
+  <g transform="translate(-220 0)"><rect x="0" y="-6" width="12" height="12" rx="3" fill="#FFAB00"></rect><text x="20" y="4" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#5A6F77">Soft-delete window</text></g>
+  <g transform="translate(-30 0)"><rect x="0" y="-6" width="12" height="12" rx="3" fill="#DCEEFB"></rect><text x="20" y="4" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#5A6F77">Time-travel queryable</text></g>
+  <g transform="translate(180 0)"><rect x="0" y="-6" width="12" height="12" rx="3" fill="#FF3621"></rect><text x="20" y="4" font-family="&#39;DM Sans&#39;, system-ui, sans-serif" font-size="13" fill="#5A6F77">Physical purge window</text></g>
+</g>
+</svg>

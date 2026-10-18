@@ -200,3 +200,28 @@ It groups parallelism waits by the T-SQL call stack, so the output is a small ta
 - *SQL Server 2025 Query Performance Tuning (7th ed.)* — Grant Fritchey — FULL_BOOK_NEEDS_MANUAL_SPLIT (cont.) › Chapter 21 Intelligent Query Processing
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 11: Automation with SSIS, SQL Agent, and PowerShell › Event Handling
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Extended Events overview](<extended_events/_index.md>) (8 sections)
+- [Extended Events packages](<sql_server_extended_events_packages.md>)
+- [Extended Events targets](<targets_for_extended_events_in_sql_server/_index.md>) (10 sections)
+- [Event Tracing for Windows target](<event_tracing_for_windows_target.md>)
+- [Extended Events engine](<sql_server_extended_events_engine.md>)
+- [Extended Events sessions](<sql_server_extended_events_sessions.md>)
+- [View the Extended Events Equivalents to SQL Trace Event Classes](<view_the_extended_events_equivalents_to_sql_t.md>)
+- [Extended Events Tools](<extended_events_tools.md>)
+- [Quickstart: Extended Events](<quick_start_extended_events_in_sql_server/_index.md>) (8 sections)
+- [View event data in SQL Server Management Studio](<advanced_viewing_of_target_data_from_extended/_index.md>) (2 sections)
+- [Convert an Existing SQL Trace Script to an Extended Events Session](<convert_an_existing_sql_trace_script_to_an_ex/_index.md>) (4 sections)
+- [Manage Event Sessions in the Object Explorer](<manage_event_sessions_in_the_object_explorer.md>)
+- [Alter an Extended Events Session](<alter_an_extended_events_session.md>)
+- [SELECTs and JOINs From System Views for Extended Events](<selects_and_joins_from_system_views_for_exten/_index.md>) (9 sections)
+- [Determine Which Queries Are Holding Locks](<determine_which_queries_are_holding_locks.md>)
+- [Find the Objects That Have the Most Locks Taken on Them](<find_the_objects_that_have_the_most_locks_tak.md>)
+- [Monitor System Activity Using Extended Events](<monitor_system_activity_using_extended_events.md>)
+- [Use the SSMS XEvent Profiler](<use_the_ssms_xe_profiler.md>)
+- [Use the system_health session](<use_the_system_health_session.md>)
+- [Use the PowerShell Provider for Extended Events](<use_the_powershell_provider_for_extended_even.md>)
+- [System objects that support Extended Events](<xevents_references_system_objects.md>)

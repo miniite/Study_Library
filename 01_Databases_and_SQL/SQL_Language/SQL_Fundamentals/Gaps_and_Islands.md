@@ -105,6 +105,107 @@ GROUP BY alert_id;
 ```
 Why (A) differs from a plain consecutive-day streak: days below threshold must *break* the run even though the calendar days are consecutive; the two-row-number method makes `rn_all − rn_hot` constant only across uninterrupted `hot = 1` rows.
 
+### 4b. More patterns (PostgreSQL syntax)
+**Keyword → technique cheat sheet** — read the problem statement for the trigger word:
+
+| The problem says… | Technique | Group key |
+|---|---|---|
+| "consecutive" days / ids / months / years | `ROW_NUMBER` delta | `value − rn × interval` |
+| "within X minutes", "inactivity", "session" | `LAG` flag + running `SUM` | `SUM(is_new)` |
+| "same status / same value in a row" | two row numbers | `rn_all − rn_per_value` |
+| "increasing / decreasing for N periods" | `LAG` compare flag + running `SUM` | `SUM(is_break)` |
+| "overlapping ranges", "merge intervals" | running `MAX(end)` of earlier rows + `SUM` | `SUM(new_island)` |
+| "weekdays only", "skip weekends" | business-day index instead of the date | `bday_idx − rn` |
+| "missing dates / ids" | `LAG`/`LEAD`, or `generate_series` anti-join | none (gap = prev_end+1 … start−1) |
+
+```sql
+-- F) Strictly INCREASING streak: monthly spend up for 3+ consecutive months
+WITH m AS (
+    SELECT customer_id, date_trunc('month', order_date)::date AS month, SUM(amount) AS total
+    FROM   orders GROUP BY 1, 2
+), f AS (
+    SELECT *,
+           CASE WHEN total > LAG(total) OVER w                                   -- went up …
+                 AND month = (LAG(month) OVER w + interval '1 month')::date      -- … and no month skipped
+                THEN 0 ELSE 1 END AS streak_break                                 -- 1 = a new streak starts here
+    FROM   m
+    WINDOW w AS (PARTITION BY customer_id ORDER BY month)
+), g AS (
+    SELECT *, SUM(streak_break) OVER (PARTITION BY customer_id ORDER BY month ROWS UNBOUNDED PRECEDING) AS streak_id
+    FROM   f
+)
+SELECT customer_id, MIN(month) AS start_month, MAX(month) AS end_month, COUNT(*) AS streak_len
+FROM   g GROUP BY customer_id, streak_id
+HAVING COUNT(*) >= 3;                     -- the first month is the base, so 3 rows = 2 increases
+-- Swap > for < for decreasing; use >= for non-decreasing.
+
+-- G) Islands of a repeating STATUS: Active x3, Inactive x2, Active x1  (not 4 Actives!)
+SELECT emp, status, MIN(d) AS from_d, MAX(d) AS to_d, COUNT(*) AS days
+FROM (SELECT emp, status, d,
+             ROW_NUMBER() OVER (PARTITION BY emp ORDER BY d)
+           - ROW_NUMBER() OVER (PARTITION BY emp, status ORDER BY d) AS grp
+      FROM   emp_status) t
+GROUP BY emp, status, grp ORDER BY emp, from_d;
+
+-- H) Consecutive WEEKDAYS only (Mon–Fri; a Friday → Monday hop is NOT a break)
+WITH d AS (
+    SELECT DISTINCT user_id, activity_date AS d,
+           (activity_date - DATE '1970-01-05') / 7 * 5          -- 1970-01-05 is a Monday
+         + (activity_date - DATE '1970-01-05') % 7  AS bday      -- Mon..Fri → 0..4 inside the week
+    FROM   daily_activity
+    WHERE  EXTRACT(isodow FROM activity_date) <= 5               -- drop Sat/Sun
+), r AS (SELECT *, ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY d) AS rn FROM d)
+SELECT user_id, MIN(d) AS start_d, MAX(d) AS end_d, COUNT(*) AS streak
+FROM r GROUP BY user_id, bday - rn;
+
+-- I) Merge OVERLAPPING ranges:  1-Jan→5-Jan, 3-Jan→8-Jan, 10-Jan→15-Jan  ⇒  1-Jan→8-Jan, 10-Jan→15-Jan
+WITH r AS (
+    SELECT start_date, end_date,
+           MAX(end_date) OVER (ORDER BY start_date, end_date
+                               ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING) AS prev_max_end
+    FROM   ranges
+), f AS (
+    SELECT *, CASE WHEN prev_max_end IS NULL OR start_date > prev_max_end THEN 1 ELSE 0 END AS new_island
+    FROM   r                              -- use  > prev_max_end + 1  to also merge back-to-back ranges
+), g AS (
+    SELECT *, SUM(new_island) OVER (ORDER BY start_date, end_date ROWS UNBOUNDED PRECEDING) AS grp FROM f
+)
+SELECT MIN(start_date) AS start_date, MAX(end_date) AS end_date FROM g GROUP BY grp ORDER BY 1;
+-- Why MAX of ALL earlier rows (not just LAG(end)): a long early range can swallow several later short ones.
+
+-- J) Islands that TOLERATE small holes (same island if the next login is ≤ 3 days later)
+SELECT user_id, MIN(d) AS start_d, MAX(d) AS end_d, COUNT(*) AS active_days
+FROM (SELECT user_id, d,
+             SUM(CASE WHEN d - LAG(d) OVER (PARTITION BY user_id ORDER BY d) <= 3 THEN 0 ELSE 1 END)
+                 OVER (PARTITION BY user_id ORDER BY d ROWS UNBOUNDED PRECEDING) AS grp
+      FROM (SELECT DISTINCT user_id, login_date AS d FROM logins) x) t
+GROUP BY user_id, grp;                    -- "d - LAG(d)" is NULL on the first row → falls to ELSE 1 ✔
+
+-- K) Gap size, and every missing date as its own row
+WITH g AS (SELECT user_id, d, LAG(d) OVER (PARTITION BY user_id ORDER BY d) AS prev_d
+           FROM (SELECT DISTINCT user_id, txn_date AS d FROM transactions) x)
+SELECT user_id, prev_d + 1 AS gap_start, d - 1 AS gap_end, d - prev_d - 1 AS gap_len,     -- len = start − prev_end − 1
+       generate_series(prev_d + 1, d - 1, interval '1 day')::date AS missing_date
+FROM   g WHERE d - prev_d > 1;
+
+-- L) "Day N of the streak" and "current streak" (ends today or yesterday)
+WITH i AS (
+    SELECT user_id, d, d - (ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY d))::int AS grp
+    FROM   (SELECT DISTINCT user_id, login_date AS d FROM logins) x
+)
+SELECT user_id, d,
+       ROW_NUMBER() OVER (PARTITION BY user_id, grp ORDER BY d) AS day_of_streak,
+       MAX(d) OVER (PARTITION BY user_id, grp) >= current_date - 1 AS is_current_streak
+FROM   i;
+
+-- M) Same value N+ times in a row (Consecutive Numbers) — no grouping needed when N is small and fixed
+SELECT DISTINCT num
+FROM  (SELECT num, LEAD(num, 1) OVER (ORDER BY id) AS n1, LEAD(num, 2) OVER (ORDER BY id) AS n2
+       FROM logs) t
+WHERE num = n1 AND num = n2;              -- needs ids with no holes; otherwise use  id − ROW_NUMBER() OVER (PARTITION BY num ORDER BY id)
+```
+**Trap in pattern F:** if you write `WHERE is_increasing = 1` *before* computing `ROW_NUMBER() OVER (…) − ROW_NUMBER() OVER (PARTITION BY … is_increasing …)`, both counters run over the same filtered rows, the difference is always 0, and every "increase" lands in one big island. Compute both row numbers on the unfiltered rows and filter afterwards (as in pattern G and the stock-price example), or use the break-flag version above, which also keeps the base month in the streak.
+
 ### 5. Under the hood (optional at L4)
 Both methods are one sort plus a **Segment/Window Spool** pass and a final aggregate. Method A/B rely on the *density* of row numbers: row numbers increase by exactly 1, so any irregularity in the key shows up as a change in the difference. That is why you must dedupe first (two rows on the same day would let `rn` increase while `date` doesn't, and break the invariant). In method C, `ROW_NUMBER() OVER (PARTITION BY hot …)` restarts per status, and the difference of the two counters equals the number of rows of the *other* status seen so far — constant exactly while no other-status row intervenes. For intervals (start,end) rather than points, the islands are found by sorting by start and tracking a running `MAX(end)` of previous rows; a row starts a new island when `start > running_max_end`.
 
@@ -143,6 +244,8 @@ Both methods are one sort plus a **Segment/Window Spool** pass and a final aggre
 - `DATEDIFF(DAY…)` across time zones/midnight surprises → normalize to UTC dates.
 - Using `COUNT(*)` for streak length on non-deduped rows → inflated.
 - Running sum with default `RANGE` and ties → identical island ids across ties → `ROWS`.
+- Filtering to the 'good' rows *before* the two-row-number subtraction → difference collapses to 0 → number first, filter after.
+- Comparing with `LAG` across a missing period (a skipped month still looks like an 'increase') → also check the periods are adjacent.
 
 ### 10. 🎯 Interview kit
 **30-second answer:** "I turn runs into groups by computing something constant per run — date minus row number, or a running sum of 'new run starts' flags from `LAG` — then `GROUP BY` that key and take `MIN`, `MAX` and `COUNT` as the island's start, end and length."
@@ -179,11 +282,11 @@ Both methods are one sort plus a **Segment/Window Spool** pass and a final aggre
 ## Related concepts
 
 - [Time-based Windows](<../Window_Functions/Time-based_Windows.md>) *(Window Functions)*
-- [UDF Performance](<../SQL_Functions/UDF_Performance.md>) *(SQL Functions)*
-- [MySQL Optimizer Behavior](<../../../TOOLS/MySQL/MySQL_Platform/MySQL_Optimizer_Behavior.md>) *(MySQL Platform)*
-- [Classic SQL Query Problems](<../../Database_Internals/DBMS_Concepts/Classic_SQL_Query_Problems.md>) *(DBMS Concepts)*
 - [Distribution Change Alerts](<../../../02_Data_Engineering/Data_Quality/Data_Observability/Distribution_Change_Alerts.md>) *(Data Observability)*
 - [Database Health Signals](<../../Database_Operations/Monitoring/Database_Health_Signals.md>) *(Monitoring)*
+- [Classic SQL Query Problems](<../../Database_Internals/DBMS_Concepts/Classic_SQL_Query_Problems.md>) *(DBMS Concepts)*
+- [UDF Performance](<../SQL_Functions/UDF_Performance.md>) *(SQL Functions)*
+- [MySQL Optimizer Behavior](<../../../TOOLS/MySQL/MySQL_Platform/MySQL_Optimizer_Behavior.md>) *(MySQL Platform)*
 
 ## References
 

@@ -174,3 +174,19 @@ EXEC sys.sp_query_store_clear_hints @query_id = 550;
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 9: Execution Plans and Query Store › Query Store
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 9: Execution Plans and Query Store › Overview
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Monitor performance by using the Query Store](<monitoring_performance_by_using_the_query_sto/_index.md>) (7 sections)
+- [Query Store for readable secondary replicas (preview)](<query_store_for_secondary_replicas/_index.md>) (7 sections)
+- [How Query Store collects data](<how_query_store_collects_data.md>)
+- [Use the Query Store with In-Memory OLTP](<using_the_query_store_with_in_memory_oltp.md>)
+- [Optimized plan forcing with Query Store](<optimized_plan_forcing_query_store/_index.md>) (4 sections)
+- [Tuning Database Using Workload from Query Store with the Database Engine Tuning Advisor](<tuning_database_using_workload_from_query_sto.md>)
+- [Query Store hints](<query_store_hints/_index.md>) (7 sections)
+- [Query Store Usage Scenarios](<query_store_usage_scenarios/_index.md>) (5 sections)
+- [Best practices for managing the Query Store](<manage_the_query_store/_index.md>) (7 sections)
+- [Best practices for monitoring workloads with Query Store](<best_practice_with_the_query_store/_index.md>) (8 sections)
+- [Tune performance with the Query Store](<tune_performance_with_the_query_store.md>)
+- [Query Store hints best practices](<query_store_hints_best_practices/_index.md>) (2 sections)

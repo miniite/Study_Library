@@ -157,3 +157,14 @@ Reading the results:
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 12: Azure SQL and Synapse Integration › Resource Allocation (DTUs vs. vCores)
 - *SQL Server Integration Services Design Patterns* — Tim Mitchell et al. — SQL Server Integration Services Design Patterns › Contents
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [SQL Server internals and architecture guides](<sql_server_guides.md>)
+- [SQL Server I/O fundamentals](<sql_server_storage_guide/_index.md>) (10 sections)
+- [Security cache concepts](<security_cache/_index.md>) (5 sections)
+- [Thread and task architecture guide](<thread_and_task_architecture_guide/_index.md>) (11 sections)
+- [Memory management architecture guide](<memory_management_architecture_guide/_index.md>) (10 sections)
+- [Trace the network authentication process to the Database Engine](<database_engine_connection_open_network_trace.md>)
+- [Trace the network connection close sequence on the Database Engine](<database_engine_connection_close_network_trac.md>)

@@ -162,11 +162,11 @@ How to read: a ratio under ~0.7 or over ~1.5 flags a partial load or duplicate l
 
 ## Related concepts
 
-- [Verifying Live Migrations](<../../../07_Distributed_Systems_and_Design/Distributed_Systems/Distributed_Systems_Core/Mixed_Version_Fleets/Verifying_Live_Migrations.md>) *(Distributed Systems Core)*
-- [Exactly Once into Observability Lakes](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Observability_Data_Lake/Exactly_Once_into_Observability_Lakes.md>) *(Observability Data Lake)*
-- [Hot vs Cold Telemetry](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Observability_Data_Lake/Hot_vs_Cold_Telemetry.md>) *(Observability Data Lake)*
 - [Quality SLAs and Rule Testing](<../Quality_Frameworks_and_SLAs/Quality_SLAs_and_Rule_Testing.md>) *(Quality Frameworks and SLAs)*
 - [Mesh vs Central Observability Lake](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Observability_Data_Lake/Mesh_vs_Central_Observability_Lake.md>) *(Observability Data Lake)*
+- [Hot vs Cold Telemetry](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Observability_Data_Lake/Hot_vs_Cold_Telemetry.md>) *(Observability Data Lake)*
+- [Verifying Live Migrations](<../../../07_Distributed_Systems_and_Design/Distributed_Systems/Distributed_Systems_Core/Mixed_Version_Fleets/Verifying_Live_Migrations.md>) *(Distributed Systems Core)*
+- [Exactly Once into Observability Lakes](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Observability_Data_Lake/Exactly_Once_into_Observability_Lakes.md>) *(Observability Data Lake)*
 
 ## References
 

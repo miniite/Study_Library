@@ -1,0 +1,121 @@
+---
+id: "TOOLS/Databricks/MS_Learn/13_Develop_agents/cost_management"
+level: 4
+type: "note"
+topic: "TOOLS/Databricks/MS_Learn/13_Develop_agents"
+tools: ["Databricks"]
+source: "https://learn.microsoft.com/en-us/azure/databricks/ai-search/cost-management"
+license: "Microsoft Learn docs (learn.microsoft.com/azure/databricks (scraped, no public source repo)), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# AI Search cost management guide
+
+**Learn page** · `best-practice` · [↑ topic](<_index.md>) · [source](https://learn.microsoft.com/en-us/azure/databricks/ai-search/cost-management)
+
+<!-- explainer:start -->
+> **From Microsoft Learn** - Manage Databricks AI Search costs: understand endpoint and index pricing, monitor usage with system tables and dashboards, and optimize sync modes and workloads.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/azure/databricks/ai-search/cost-management](https://learn.microsoft.com/en-us/azure/databricks/ai-search/cost-management); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+AI Search bills for two resources: indexes that store your vectors for retrieval, and endpoints that serve queries. This page covers the following topics:
+
+- AI Search index and endpoint basics.
+- Billing and usage monitoring.
+- Sync modes.
+- Best practices to optimize costs.
+
+To find endpoints with indexes that receive no query traffic, see [Identify unused AI Search endpoints](<unused_endpoints.md>).
+
+Databricks AI Search includes the following:
+
+- AI Search indices: Indexes store your vectors for search and retrieval.
+- AI Search endpoints: Each endpoint hosts one or more indices for serving queries. You can have multiple indices served under a single endpoint, and one endpoint can serve up to 50 indices. In many cases, you can combine smaller workloads on a single endpoint to lower total costs.
+
+## How AI Search is priced
+
+Databricks offers two endpoint options:
+
+- Standard endpoints. One vector search unit covers up to 2 million vectors of dimension 768 (or the equivalent). For example, if you have 1 million vectors of dimension 1536, that also counts as one unit.
+- Storage-optimized endpoints. One vector search unit covers up to 64 million vectors of dimension 768 (or the equivalent).
+
+For both options, each endpoint has a base price and scales up automatically to match the total size of the indices it is serving. Endpoints scale down automatically when an index is deleted. The minimum size for an endpoint is one vector search unit.
+
+AI Search endpoints are charged only after an index has been created, and 24 hours after the last index is deleted from the endpoint, the endpoint no longer incurs any charges.
+
+## How to monitor usage and costs
+
+Databricks provides a billable usage table, usage dashboards, and usage policies to help you monitor the usage and costs for AI Search.
+
+### Billable usage table
+
+Here is an example query of the billable usage table:
+
+```sql
+WITH all_vector_search_usage AS (
+  SELECT *,
+         CASE WHEN usage_metadata.endpoint_name IS NULL THEN 'ingest'
+              WHEN usage_type = "STORAGE_SPACE" THEN 'storage'
+              ELSE 'serving'
+         END as workload_type
+    FROM system.billing.usage
+   WHERE billing_origin_product = 'VECTOR_SEARCH'
+),
+
+daily_dbus AS (
+  SELECT
+    workspace_id,
+    cloud,
+    usage_date,
+    workload_type,
+    usage_metadata.endpoint_name as vector_search_endpoint,
+    CASE WHEN workload_type = 'serving' THEN SUM(usage_quantity)
+         WHEN workload_type = 'ingest' THEN SUM(usage_quantity)
+         ELSE null
+         END as dbus,
+    CASE WHEN workload_type = 'storage' THEN SUM(usage_quantity)
+         ELSE null
+         END as dsus
+  FROM all_vector_search_usage
+  GROUP BY 1,2,3,4,5
+  ORDER BY 1,2,3,4,5 DESC
+)
+SELECT * FROM daily_dbus;
+```
+
+For more details on the billable usage table, see [Billable usage system table reference](<../25_Administration/billing/_index.md>).
+
+Additional queries are in the following example notebook.
+
+#### AI Search system tables queries notebook
+
+[Get notebook](https://docs.databricks.com/notebooks/source/generative-ai/vector-search-system-tables-queries.html)
+
+### Usage dashboards
+
+For information about usage dashboards that you can import to gain insights into cost drivers, including usage for AI Search, see [Usage dashboards](<../25_Administration/usage_533a61.md>).
+
+### Usage policies
+
+Usage policies enable administrators to group and filter billing records across all Azure Databricks serverless products, and provide a dedicated UI for tracking spending. To learn how to apply a usage policy to an AI Search endpoint, see [AI Search usage policies](<budget_policies.md>). For general information and details about how to create and manage usage policies, see [Attribute usage with serverless usage policies](<../25_Administration/budget_policies.md>).
+
+## How to manage index sync costs
+
+You can configure your index to update in two ways:
+
+- **Triggered Sync**: You call the API or Python SDK to trigger an index update. This is the most cost-effective option.
+- **Continuous Sync**: The index is automatically updated with changes from the source Delta table with near real-time latency. This costs more because a streaming cluster is provisioned to handle the sync.
+  If near real-time updates with seconds of latency are not critical, consider using Triggered Sync to reduce costs.
+
+## Best practices for cost management
+
+- **Combine workloads on a single endpoint**: If you anticipate low QPS across all indices, you can combine your indices under a single endpoint to avoid multiple base endpoint costs. See [AI Search performance guide](<best_practices/_index.md>) for more details.
+- **Monitor usage**: Use the system billing tables and built-in usage dashboards to track capacity, usage, and costs. Note that using [high QPS](<high_qps.md>) increases the cost of the endpoint.
+- **Choose the right sync mode**: Use Triggered Sync instead of Continuous Sync where possible, to reduce streaming costs.
+- **Identify unused endpoints**: Endpoints with indexes that receive no query traffic still incur serving costs. Use audit logs to find them. See [Identify unused AI Search endpoints](<unused_endpoints.md>).
+
+## Additional resources
+
+- [AI Search pricing](https://www.databricks.com/product/pricing/vector-search)
+- [Usage dashboards and instructions](<../25_Administration/usage_533a61.md>)
+- Contact your Databricks account team if you would like additional guidance on forecasting your usage or leveraging cost estimation tools specific to your workloads.

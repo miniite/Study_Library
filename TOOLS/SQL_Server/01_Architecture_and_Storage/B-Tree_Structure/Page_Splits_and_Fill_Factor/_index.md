@@ -177,3 +177,8 @@ GROUP BY [AllocUnitName];
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Delete Operations
 - *100 SQL Server Mistakes and How to Avoid Them* — Peter A. Carter — Indexes › 11.1 #67 Assuming internal fragmentation is always bad
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Specify fill factor for an index](<specify_fill_factor_for_an_index.md>)

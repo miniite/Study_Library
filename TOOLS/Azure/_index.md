@@ -18,6 +18,7 @@ type: "tool"
 - [Azure Data Factory](<Azure_Data_Factory/_index.md>)
 - [Azure Data Fundamentals](<Azure_Data_Fundamentals/_index.md>)
 - [Azure Platform](<Azure_Platform/_index.md>)
+- [Azure Services](<Azure_Services/_index.md>)
 - [Azure Storage](<Azure_Storage/_index.md>)
 
 ## Implements (concepts where this tool matters)
@@ -48,3 +49,10 @@ type: "tool"
 - [GPU Quota Management](<../../06_Cloud_Computing/Cloud_Foundations/Cloud_Fundamentals/GPU_Sharing/GPU_Quota_Management.md>) *(Cloud Fundamentals)*
 - [Shadow Mode for Cost Policies](<../../06_Cloud_Computing/Cloud_Cost/FinOps/Serverless_Cost_Visibility/Shadow_Mode_for_Cost_Policies.md>) *(FinOps)*
 
+## Azure Functions
+
+- [Azure Functions](<Azure_Functions/_index.md>) - Microsoft Learn docs (1899 notes)
+
+## AZ-900 Azure Fundamentals (moved to Certifications)
+
+- [AZ-900: Microsoft Azure Fundamentals](<../../Certifications/Azure_Certification/AZ_900/_index.md>) - cloud concepts, architecture and services, management and governance

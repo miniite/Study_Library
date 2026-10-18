@@ -197,9 +197,9 @@ Trigger vs materialized view for summary freshness: a trigger updates a summary 
 - [Trigger Types](<../../../TOOLS/Oracle/PL-SQL/Trigger_Types.md>) *(PL-SQL)*
 - [Dynamic SQL](<../../Database_Internals/DBMS_Concepts/Dynamic_SQL.md>) *(DBMS Concepts)*
 - [Lock Granularity](<../../Database_Internals/DBMS_Concepts/Lock_Granularity.md>) *(DBMS Concepts)*
-- [Database Access Control and Auditing](<../../Database_Operations/Security_and_Access/Column-level_Access/Database_Access_Control_and_Auditing.md>) *(Security and Access)*
-- [Stored Procedure Performance and Design](<../Stored_Procedures/Stored_Procedure_Performance_and_Design.md>) *(Stored Procedures)*
-- [PL-SQL in Production](<../../../TOOLS/Oracle/PL-SQL/PL-SQL_in_Production.md>) *(PL-SQL)*
+- [Large Batch Updates](<../../SQL_Language/SQL_Fundamentals/Large_Batch_Updates.md>) *(SQL Fundamentals)*
+- [Read Your Writes in MySQL](<../../../TOOLS/MySQL/MySQL_Platform/Read_Your_Writes_in_MySQL.md>) *(MySQL Platform)*
+- [Row Locks Two-phase Locking and Lock Footprint](<../../Transactions_and_Concurrency/Locking/Row_Locks_Two-phase_Locking_and_Lock_Footprint.md>) *(Locking)*
 
 ## References
 

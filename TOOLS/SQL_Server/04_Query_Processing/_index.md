@@ -173,3 +173,7 @@ What to read:
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 9: Execution Plans and Query Store › Introduction
 - *Expert T-SQL Window Functions in SQL Server* — Kathi Kellenberger, Clayton Groom, Ed Pollack — Using Execution Plans
 
+## Microsoft Learn sub-topics
+
+- [Database Engine Tuning Advisor](<Database_Engine_Tuning_Advisor/_index.md>) - 6 Microsoft Learn pages
+- [Plan Guides](<Plan_Guides/_index.md>) - 11 Microsoft Learn pages

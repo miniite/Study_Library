@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 428" width="1000" height="428" role="img" aria-label="Agent Bricks platform: your agent runs on Agent Runtime with durable execution and crash recovery. Unity Gateway connects it to frontier and open-weight models, Databricks Sandbox runs code in isolation, MCP servers provide tools, managed memory stores context, and MLflow provides tracing and evaluation.">
+  <defs>
+    <pattern id="ab-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#efebe6" stroke-width="1"/>
+    </pattern>
+    <filter id="ab-shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#2b3540" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .t { font-family: system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; }
+      .title { font-size: 18px; font-weight: 700; fill: #1f2a33; }
+      .sub { font-size: 13px; fill: #8b939b; }
+      .chip { font-size: 12.5px; fill: #1f2a33; }
+      .small { font-size: 10px; fill: #36424d; }
+      .label { font-size: 12px; font-weight: 700; fill: #36424d; letter-spacing: 1.8px; }
+      .caps { font-size: 10.5px; font-weight: 700; fill: #e8553f; letter-spacing: 2px; }
+      .card { fill: #ffffff; stroke: #ebe6e0; stroke-width: 1; }
+      .tile { fill: #f6f3ef; stroke: #ebe6e0; stroke-width: 1; }
+      .pill { fill: #ffffff; stroke: #e6e1db; stroke-width: 1; }
+      .wire { stroke: #8a96a0; stroke-width: 1.5; fill: none; }
+      .node { fill: #e8553f; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1000" height="428" rx="16" fill="#f8f6f3"/>
+  <rect width="1000" height="428" rx="16" fill="url(#ab-grid)"/>
+
+  <!-- Model chips feeding Unity Gateway -->
+  <rect x="24" y="18" width="140" height="30" rx="9" fill="#ffffff" stroke="#e8553f" stroke-width="1.5"/>
+  <circle cx="42" cy="33" r="4" class="node"/>
+  <text x="54" y="37.5" class="t chip">Frontier models</text>
+  <rect x="176" y="18" width="170" height="30" rx="9" fill="#ffffff" stroke="#e8553f" stroke-width="1.5"/>
+  <circle cx="194" cy="33" r="4" fill="#2f3e4b"/>
+  <text x="206" y="37.5" class="t chip">Open-weight models</text>
+  <line x1="94" y1="48" x2="94" y2="80" class="wire"/>
+  <circle cx="94" cy="64" r="3.5" class="node"/>
+  <line x1="261" y1="48" x2="261" y2="80" class="wire"/>
+  <circle cx="261" cy="64" r="3.5" class="node"/>
+
+  <!-- Unity Gateway -->
+  <rect x="54" y="80" width="232" height="72" rx="14" class="card" filter="url(#ab-shadow)"/>
+  <rect x="66" y="92" width="48" height="48" rx="10" class="tile"/>
+  <path d="M 80 126 L 80 117 A 10 10 0 0 1 100 117 L 100 126 Z" fill="#e8553f"/>
+  <rect x="76" y="126" width="28" height="4" rx="2" fill="#f2a093"/>
+  <line x1="90" y1="99" x2="90" y2="103" stroke="#f2a093" stroke-width="2" stroke-linecap="round"/>
+  <line x1="77" y1="105" x2="80" y2="108" stroke="#f2a093" stroke-width="2" stroke-linecap="round"/>
+  <line x1="103" y1="105" x2="100" y2="108" stroke="#f2a093" stroke-width="2" stroke-linecap="round"/>
+  <text x="126" y="113" class="t title">Unity Gateway</text>
+  <text x="126" y="135" class="t sub">One API · any model</text>
+  <line x1="286" y1="116" x2="318" y2="116" class="wire"/>
+  <circle cx="302" cy="116" r="3.5" class="node"/>
+
+  <!-- Sandbox -->
+  <rect x="84" y="222" width="202" height="72" rx="14" class="card" filter="url(#ab-shadow)"/>
+  <rect x="96" y="234" width="48" height="48" rx="10" class="tile"/>
+  <polygon points="120,243 134,251 120,259 106,251" fill="#8a96a0"/>
+  <polygon points="106,251 120,259 120,274 106,266" fill="#2f3e4b"/>
+  <polygon points="120,259 134,251 134,266 120,274" fill="#4b5966"/>
+  <circle cx="111" cy="262" r="1.6" fill="#e8553f"/>
+  <circle cx="115" cy="264" r="1.6" fill="#e8553f"/>
+  <text x="156" y="255" class="t title">Sandbox</text>
+  <text x="156" y="277" class="t sub">Isolated · secure</text>
+  <line x1="286" y1="258" x2="318" y2="258" class="wire"/>
+  <circle cx="302" cy="258" r="3.5" class="node"/>
+
+  <!-- Agent Runtime -->
+  <rect x="318" y="70" width="404" height="226" rx="16" fill="#f0eeeb" stroke="#36424d" stroke-width="2"/>
+  <text x="338" y="102" class="t label">AGENT RUNTIME</text>
+  <rect x="479" y="86" width="116" height="24" rx="12" class="pill"/>
+  <circle cx="491" cy="98" r="3" fill="#2f3e4b"/>
+  <text x="499" y="101.5" class="t small">Durable execution</text>
+  <rect x="601" y="86" width="104" height="24" rx="12" class="pill"/>
+  <circle cx="613" cy="98" r="3" fill="#2f3e4b"/>
+  <text x="621" y="101.5" class="t small">Crash recovery</text>
+
+  <!-- Your agent (stacked) -->
+  <rect x="412" y="120" width="240" height="72" rx="14" fill="#f8f7f5" stroke="#e6e1db" stroke-width="1"/>
+  <rect x="400" y="130" width="240" height="72" rx="14" class="card" filter="url(#ab-shadow)"/>
+  <rect x="412" y="142" width="48" height="48" rx="10" class="tile"/>
+  <text x="436" y="171" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="700" fill="#e8553f">&lt;/&gt;</text>
+  <rect x="429" y="177" width="14" height="2.5" rx="1.2" fill="#e8553f"/>
+  <text x="472" y="163" class="t title">Your agent</text>
+  <text x="472" y="185" class="t sub">Your code. Your choice.</text>
+
+  <!-- Choice chips -->
+  <rect x="350" y="232" width="104" height="28" rx="9" class="pill"/>
+  <circle cx="366" cy="246" r="4" class="node"/>
+  <text x="377" y="250.5" class="t chip">Any harness</text>
+  <rect x="462" y="232" width="120" height="28" rx="9" class="pill"/>
+  <circle cx="478" cy="246" r="4" class="node"/>
+  <text x="489" y="250.5" class="t chip">Any framework</text>
+  <rect x="590" y="232" width="100" height="28" rx="9" class="pill"/>
+  <circle cx="606" cy="246" r="4" class="node"/>
+  <text x="617" y="250.5" class="t chip">Any model</text>
+
+  <!-- MCP servers -->
+  <text x="776" y="48" class="t caps">MCP SERVERS</text>
+  <line x1="722" y1="150" x2="750" y2="150" class="wire"/>
+  <line x1="750" y1="72" x2="750" y2="208" class="wire"/>
+  <circle cx="736" cy="150" r="3.5" class="node"/>
+  <g>
+    <line x1="750" y1="72" x2="776" y2="72" class="wire"/>
+    <rect x="776" y="58" width="150" height="28" rx="9" class="pill"/>
+    <path d="M 792 64 L 794.5 69.5 L 800 72 L 794.5 74.5 L 792 80 L 789.5 74.5 L 784 72 L 789.5 69.5 Z" fill="#e8553f"/>
+    <text x="806" y="76.5" class="t chip">Genie</text>
+
+    <line x1="750" y1="106" x2="776" y2="106" class="wire"/>
+    <rect x="776" y="92" width="150" height="28" rx="9" class="pill"/>
+    <circle cx="792" cy="106" r="4" fill="#2f3e4b"/>
+    <text x="806" y="110.5" class="t chip">AI Search</text>
+
+    <line x1="750" y1="140" x2="776" y2="140" class="wire"/>
+    <rect x="776" y="126" width="150" height="28" rx="9" class="pill"/>
+    <circle cx="792" cy="140" r="4" fill="#2f3e4b"/>
+    <text x="806" y="144.5" class="t chip">UC functions</text>
+
+    <line x1="750" y1="174" x2="776" y2="174" class="wire"/>
+    <rect x="776" y="160" width="150" height="28" rx="9" class="pill"/>
+    <circle cx="792" cy="174" r="4" fill="#2f3e4b"/>
+    <text x="806" y="178.5" class="t chip">SQL</text>
+
+    <line x1="750" y1="208" x2="776" y2="208" class="wire"/>
+    <rect x="776" y="194" width="150" height="28" rx="9" class="pill"/>
+    <circle cx="792" cy="208" r="4" fill="#b8bfc6"/>
+    <text x="806" y="212.5" class="t chip">+ external MCP</text>
+  </g>
+
+  <!-- Managed memory -->
+  <line x1="722" y1="282" x2="730" y2="282" class="wire"/>
+  <circle cx="726" cy="282" r="3.5" class="node"/>
+  <rect x="730" y="246" width="260" height="72" rx="14" class="card" filter="url(#ab-shadow)"/>
+  <rect x="742" y="258" width="48" height="48" rx="10" class="tile"/>
+  <rect x="754" y="268" width="24" height="28" rx="2" fill="#2f3e4b"/>
+  <ellipse cx="766" cy="268" rx="12" ry="4.5" fill="#4b5966"/>
+  <ellipse cx="766" cy="296" rx="12" ry="4.5" fill="#2f3e4b"/>
+  <path d="M 754 277 A 12 4.5 0 0 0 778 277" fill="none" stroke="#6b7884" stroke-width="1.2"/>
+  <path d="M 754 286 A 12 4.5 0 0 0 778 286" fill="none" stroke="#6b7884" stroke-width="1.2"/>
+  <text x="802" y="277" class="t title">Managed memory</text>
+  <text x="802" y="299" class="t sub">Built on Lakebase</text>
+
+  <!-- Tracing and evaluation -->
+  <line x1="520" y1="296" x2="520" y2="336" class="wire"/>
+  <circle cx="520" cy="316" r="3.5" class="node"/>
+  <rect x="360" y="336" width="320" height="72" rx="14" class="card" filter="url(#ab-shadow)"/>
+  <rect x="382" y="348" width="48" height="48" rx="10" class="tile"/>
+  <rect x="391" y="358" width="24" height="4" rx="2" fill="#2f3e4b"/>
+  <rect x="395" y="366" width="18" height="4" rx="2" fill="#e8553f"/>
+  <rect x="401" y="374" width="16" height="4" rx="2" fill="#8a96a0"/>
+  <path d="M 405 385 L 409 389 L 417 381" fill="none" stroke="#e8553f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="442" y="367" class="t title">Tracing and evaluation</text>
+  <text x="442" y="389" class="t sub">MLflow</text>
+
+</svg>

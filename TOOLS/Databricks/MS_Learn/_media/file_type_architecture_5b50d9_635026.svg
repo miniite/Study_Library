@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" font-family="'DM Sans', Helvetica, Arial, sans-serif" role="img" aria-label="FILE type architecture diagram">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="7.5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1B3139"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="720" fill="#FFFFFF"/>
+
+  <!-- Tier 1: client interfaces -->
+  <text x="450" y="22" text-anchor="middle" font-size="13" fill="#618794">Client interfaces</text>
+  <g fill="#FFFFFF" stroke="#1B3139" stroke-width="1">
+    <rect x="111" y="34" width="150" height="44" rx="6"/>
+    <rect x="287" y="34" width="150" height="44" rx="6"/>
+    <rect x="463" y="34" width="150" height="44" rx="6"/>
+    <rect x="639" y="34" width="150" height="44" rx="6"/>
+  </g>
+  <g fill="#1B3139" font-size="16" text-anchor="middle">
+    <text x="186" y="62">Python</text>
+    <text x="362" y="62">SQL</text>
+    <text x="538" y="62">Scala</text>
+    <text x="714" y="62">UDFs</text>
+  </g>
+
+  <!-- rail + ticks -->
+  <g stroke="#618794" stroke-width="1">
+    <line x1="186" y1="78" x2="186" y2="92"/>
+    <line x1="362" y1="78" x2="362" y2="92"/>
+    <line x1="538" y1="78" x2="538" y2="92"/>
+    <line x1="714" y1="78" x2="714" y2="92"/>
+    <line x1="186" y1="92" x2="714" y2="92"/>
+  </g>
+  <line x1="450" y1="92" x2="450" y2="146" stroke="#1B3139" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="476" y="112" font-size="14" fill="#1B3139">From the engine's perspective, FILE is a single type.</text>
+  <text x="476" y="131" font-size="14" fill="#618794">Reads are lazy: metadata queries don't fetch file bytes.</text>
+
+  <!-- Tier 2: FILE type -->
+  <rect x="340" y="150" width="220" height="52" rx="8" fill="#1B3139"/>
+  <text x="450" y="183" text-anchor="middle" font-size="19" font-weight="bold" fill="#FFFFFF"><tspan font-family="'DM Mono', Consolas, monospace">FILE</tspan><tspan> type</tspan></text>
+
+  <!-- split to two flavors -->
+  <g stroke="#1B3139" stroke-width="1.5" fill="none">
+    <line x1="430" y1="204" x2="262" y2="264" marker-end="url(#arrow)"/>
+    <line x1="470" y1="204" x2="638" y2="264" marker-end="url(#arrow)"/>
+  </g>
+  <text x="450" y="232" text-anchor="middle" font-size="14" fill="#1B3139">Choose how the file</text>
+  <text x="450" y="251" text-anchor="middle" font-size="14" fill="#1B3139">lifecycle is managed</text>
+
+  <!-- Tier 3 left: FILE MANAGED (unified-lifecycle badge) -->
+  <rect x="70" y="270" width="370" height="100" rx="8" fill="#FFFFFF" stroke="#42BA91" stroke-width="2"/>
+  <rect x="272" y="258" width="156" height="24" rx="12" fill="#FFFFFF" stroke="#FF5F46" stroke-width="1.5"/>
+  <text x="350" y="274" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FF5F46">Unified lifecycle</text>
+  <text x="255" y="306" text-anchor="middle" font-size="17" font-weight="bold" fill="#1B3139" font-family="'DM Mono', Consolas, monospace">FILE MANAGED</text>
+  <text x="255" y="332" text-anchor="middle" font-size="13.5" fill="#618794">Unity Catalog manages the file lifecycle</text>
+  <text x="255" y="351" text-anchor="middle" font-size="13.5" fill="#618794">through the table.</text>
+
+  <!-- Tier 3 right: FILE EXTERNAL -->
+  <rect x="460" y="270" width="370" height="100" rx="8" fill="#FFFFFF" stroke="#618794" stroke-width="1.5"/>
+  <text x="645" y="306" text-anchor="middle" font-size="17" font-weight="bold" fill="#1B3139" font-family="'DM Mono', Consolas, monospace">FILE EXTERNAL</text>
+  <text x="645" y="332" text-anchor="middle" font-size="13.5" fill="#618794">You manage the file lifecycle in the file system.</text>
+  <text x="645" y="351" text-anchor="middle" font-size="13.5" fill="#618794">Files stay at their existing paths.</text>
+
+  <!-- arrows to storage -->
+  <g stroke="#1B3139" stroke-width="1.5">
+    <line x1="255" y1="370" x2="255" y2="442" marker-end="url(#arrow)"/>
+    <line x1="645" y1="370" x2="645" y2="442" marker-end="url(#arrow)"/>
+  </g>
+  <text x="450" y="410" text-anchor="middle" font-size="14" fill="#1B3139">In both cases, files are stored in customer object storage.</text>
+
+  <!-- Tier 4: cloud object storage -->
+  <rect x="50" y="448" width="800" height="244" rx="10" fill="#FFFFFF" stroke="#A0ACBE" stroke-width="1"/>
+  <text x="450" y="478" text-anchor="middle" font-size="16" font-weight="bold" fill="#1B3139">Cloud object storage</text>
+  <text x="450" y="497" text-anchor="middle" font-size="13" fill="#618794">S3 &#183; ADLS &#183; Google Cloud Storage</text>
+
+  <rect x="80" y="512" width="350" height="160" rx="8" fill="#FFFFFF" stroke="#42BA91" stroke-width="2"/>
+  <text x="255" y="542" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#1B3139">FileSpace (managed storage)</text>
+  <text x="255" y="568" text-anchor="middle" font-size="13.5" fill="#618794">Access is governed at the table level:</text>
+  <text x="255" y="587" text-anchor="middle" font-size="13.5" fill="#618794">FGAC policies on the table apply to the files.</text>
+  <text x="255" y="613" text-anchor="middle" font-size="13.5" fill="#618794">Deleting rows makes files eligible</text>
+  <text x="255" y="632" text-anchor="middle" font-size="13.5" fill="#618794">for garbage collection.</text>
+
+  <rect x="470" y="512" width="350" height="160" rx="8" fill="#FFFFFF" stroke="#618794" stroke-width="1.5"/>
+  <text x="645" y="542" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#1B3139">Unity Catalog volume</text>
+  <text x="645" y="568" text-anchor="middle" font-size="13.5" fill="#618794">Files stay at their existing volume paths.</text>
+  <text x="645" y="587" text-anchor="middle" font-size="13.5" fill="#618794">Access is governed by volume permissions.</text>
+  <text x="645" y="613" text-anchor="middle" font-size="13.5" fill="#618794">Lifecycle is managed at the</text>
+  <text x="645" y="632" text-anchor="middle" font-size="13.5" fill="#618794">file system level.</text>
+</svg>

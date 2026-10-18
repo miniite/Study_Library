@@ -1,0 +1,46 @@
+---
+id: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/05_Connectors_and_Data_Movement/connector_spark/06_Data_type_mapping_for_Spark"
+level: 4
+type: "note"
+topic: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/05_Connectors_and_Data_Movement"
+tools: ["Azure_Data_Factory"]
+source: "https://learn.microsoft.com/en-us/azure/data-factory/connector-spark"
+license: "Microsoft Learn docs (MicrosoftDocs/azure-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Copy data from Spark using Azure Data Factory or Synapse Analytics - Data type mapping for Spark
+
+[← Copy activity properties](<05_Copy_activity_properties.md>) · [Spark connector lifecycle and upgrade →](<07_Spark_connector_lifecycle_and_upgr.md>) · section 6/7 of [Copy data from Spark using Azure Data Factory or Synapse Analytics](<_index.md>)
+
+<!-- explainer:start -->
+> **From Microsoft Learn (part 6/7)** - Learn how to copy data from Spark to supported sink data stores using a copy activity in an Azure Data Factory or Synapse Analytics pipeline.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/azure/data-factory/connector-spark](https://learn.microsoft.com/en-us/azure/data-factory/connector-spark); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+When you copy data from and to Spark, the following interim data type mappings are used within the service. To learn about how the copy activity maps the source schema and data type to the sink, see [Schema and data type mappings](<../copy_activity_schema_and_type_mapping/_index.md>).
+
+| Spark data type | Interim service data type (for version 2.0) | Interim service data type (for version 1.0) | 
+|:--- |:--- |:--- |
+| BooleanType  | Boolean  | Boolean  | 
+| ByteType  | Sbyte  | Int16  | 
+| ShortType  | Int16  | Int16  | 
+| IntegerType  | Int32  | Int32  | 
+| LongType  | Int64  | Int64  | 
+| FloatType  | Single  | Single  | 
+| DoubleType  | Double  | Double  | 
+| DateType  | DateTime  | DateTime  | 
+| TimestampType  | DateTimeOffset  | DateTime  | 
+| StringType  | String  | String  | 
+| BinaryType  | Byte[]  | Byte[]  | 
+| DecimalType  | Decimal  | Decimal <br>String (precision > 28) | 
+| ArrayType  | String  | String  | 
+| StructType  | String  | String  | 
+| MapType  | String  | String  | 
+| TimestampNTZType  | DateTime  | DateTime  | 
+| YearMonthIntervalType  | String  | Not supported.  | 
+| DayTimeIntervalType  | String  | Not supported. |
+
+## Lookup activity properties
+
+To learn details about the properties, check [Lookup activity](<../../06_Control_Flow_Parameters_and_Triggers/control_flow_lookup_activity/_index.md>).

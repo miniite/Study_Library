@@ -12,6 +12,13 @@ type: "tool"
 > _Lesson pending._
 <!-- explainer:end -->
 
+## Curriculum (study in order)
+
+1. [Databricks Platform, Workspace and Compute](<01_Platform_and_Compute/_index.md>)
+2. [Data Engineering Pipelines on Databricks](<02_Data_Engineering_Pipelines/_index.md>)
+3. [Performance and Cost Optimization on Databricks](<03_Performance_and_Cost/_index.md>)
+4. [Databricks SQL and Machine Learning](<04_SQL_and_ML/_index.md>)
+
 ## Practice topics
 
 - [Databricks Platform](<Databricks_Platform/_index.md>)
@@ -45,3 +52,6 @@ type: "tool"
 - [Small Files and Compaction](<../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Data_Architecture/Tiered_Lake_Storage/Small_Files_and_Compaction.md>) *(Data Architecture)*
 - [Streaming-first Data Architecture](<../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Data_Architecture/Tiered_Lake_Storage/Streaming-first_Data_Architecture.md>) *(Data Architecture)*
 
+## Microsoft Learn documentation
+
+- [Microsoft Learn: Azure Databricks (7082 notes)](<MS_Learn/_index.md>) - scraped from learn.microsoft.com/azure/databricks: Unity Catalog, compute, Lakeflow, tables, Spark, administration, security (excludes API/SQL reference, release notes, CLI)

@@ -1,0 +1,29 @@
+---
+id: "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_azure_blob_storage"
+level: 4
+type: "note"
+topic: "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase"
+tools: ["SQL_Server"]
+source: "https://learn.microsoft.com/en-us/sql/relational-databases/polybase/polybase-configure-azure-blob-storage"
+license: "Microsoft Learn docs (MicrosoftDocs/sql-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Configure PolyBase to access external data in Azure Blob Storage
+
+**Learn page, split into 3 sections** · `how-to` · [↑ topic](<../_index.md>) · [source](https://learn.microsoft.com/en-us/sql/relational-databases/polybase/polybase-configure-azure-blob-storage)
+
+<!-- explainer:start -->
+> **From Microsoft Learn** - The article uses PolyBase on a SQL Server instance with Azure Blob Storage. PolyBase is suited for ad hoc queries of external tables and data import/export.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/sql/relational-databases/polybase/polybase-configure-azure-blob-storage](https://learn.microsoft.com/en-us/sql/relational-databases/polybase/polybase-configure-azure-blob-storage); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+**Applies to:** ![](<../../../_media/yes_icon_81c697.svg>) SQL Server 2016 (13.x) and later versions on Windows
+
+The article explains how to use PolyBase on a SQL Server instance to query external data in Azure Blob Storage.
+
+## Sections (read in order)
+
+1. [Prerequisites](<01_Prerequisites.md>)
+2. [Configure an external table](<02_Configure_an_external_table.md>)
+3. [PolyBase queries](<03_PolyBase_queries.md>)

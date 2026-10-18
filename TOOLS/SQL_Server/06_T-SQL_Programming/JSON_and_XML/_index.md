@@ -205,3 +205,9 @@ FOR XML PATH('customer'), ROOT('customers');
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Working with XML and JSON › Inserting JSON Data
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Working with XML and JSON › Shredding JSON Data
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Import JSON documents into SQL Server](<import_json_documents_into_sql_server.md>)
+- [FILEPROPERTYEX (Transact-SQL)](<filepropertyex_transact_sql.md>)

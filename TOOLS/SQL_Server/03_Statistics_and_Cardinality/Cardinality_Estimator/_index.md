@@ -171,3 +171,10 @@ WITH (TRACK_CAUSALITY = ON);
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 9: Execution Plans and Query Store › Common Pitfalls in Estimated Plans
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Population
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Persisted statistics for readable secondary replicas](<persisted_stats_secondary_replicas.md>)
+- [Cardinality Estimation (SQL Server)](<cardinality_estimation_sql_server/_index.md>) (8 sections)
+- [Cardinality estimation (CE) feedback](<intelligent_query_processing_cardinality_esti/_index.md>) (5 sections)

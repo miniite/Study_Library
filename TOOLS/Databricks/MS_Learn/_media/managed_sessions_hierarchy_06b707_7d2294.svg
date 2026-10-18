@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="A session store named support-agent-sessions contains many sessions. One example session has actor_id customer-123 and session_id case-456, and contains many ordered session items. One example item is a user message: 'My cluster won't start.'">
+  <style>
+    .title{font-size:17px;font-weight:600;fill:#0f2942}
+    .sub{font-size:12.5px;fill:#8a6f66}
+    .ct{font-size:15px;font-weight:600;fill:#0f2942}
+    .k{font-size:12.5px;fill:#5b6b7b}
+    .v{font-size:12.5px;fill:#0f2942;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .item{font-size:12.5px;fill:#0f2942;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .many{font-size:11px;fill:#94a3b8}
+    .cap{font-size:12px;fill:#64748b}
+  </style>
+
+  <!-- Session store (outer container) -->
+  <rect x="20" y="16" width="680" height="380" rx="12" fill="#fff9f7" stroke="#ff5f46" stroke-width="2"/>
+  <text x="40" y="50" class="title">Session store</text>
+  <text x="40" y="72" class="sub">support-agent-sessions</text>
+  <text x="684" y="50" text-anchor="end" class="many">many sessions per store</text>
+
+  <!-- Session deck: two cards behind imply many -->
+  <rect x="98" y="120" width="540" height="250" rx="10" fill="#e6ebf1" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="86" y="108" width="540" height="250" rx="10" fill="#eef2f7" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="74" y="96" width="540" height="250" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="94" y="126" class="ct">Session</text>
+  <text x="94" y="152"><tspan class="k">actor_id: </tspan><tspan class="v">customer-123</tspan><tspan class="k">   session_id: </tspan><tspan class="v">case-456</tspan></text>
+  <text x="600" y="126" text-anchor="end" class="many">many items per session</text>
+
+  <!-- Session-item deck: two cards behind imply many -->
+  <rect x="132" y="192" width="430" height="140" rx="8" fill="#e6ebf1" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="120" y="180" width="430" height="140" rx="8" fill="#eef2f7" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="108" y="168" width="430" height="140" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="128" y="196" class="ct">Session item</text>
+  <text x="128" y="222" class="item">{ "role": "user",</text>
+  <text x="128" y="244" class="item">&#160;&#160;"content": "My cluster won't start." }</text>
+  <text x="128" y="276" class="k">item_id and create_time are assigned by Databricks</text>
+
+  <!-- caption (two lines, kept within the canvas) -->
+  <text x="20" y="422" class="cap">Example: a support agent — each session is one conversation.</text>
+  <text x="20" y="442" class="cap">actor_id is the customer, session_id is the case, and each item is one message or tool call.</text>
+</svg>

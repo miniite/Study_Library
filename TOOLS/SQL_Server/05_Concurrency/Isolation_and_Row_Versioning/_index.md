@@ -168,3 +168,8 @@ FROM sys.databases;
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Managing Transactions › Thinking About Performance
 - *100 SQL Server Mistakes and How to Avoid Them* — Peter A. Carter — Optimization › 10.12 #65 Not considering optimistic isolation levels
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Transaction locking and row versioning guide](<sql_server_transaction_locking_and_row_versio/_index.md>) (32 sections)

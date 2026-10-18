@@ -21,10 +21,10 @@ tools: []
 
 ## Related concepts
 
-- [Conditional Aggregation](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Conditional_Aggregation.md>) *(SQL Fundamentals)*
-- [Parsing Semi-structured Logs](<../../../11_AI_and_ML/ML_Foundations/Data_Preprocessing/Parsing_Semi-structured_Logs.md>) *(Data Preprocessing)*
-- [Gaps and Islands](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Gaps_and_Islands.md>) *(SQL Fundamentals)*
 - [Cleaning Text and Numeric Fields](<../../../11_AI_and_ML/ML_Foundations/Data_Preprocessing/Cleaning_Text_and_Numeric_Fields.md>) *(Data Preprocessing)*
 - [String Immutability and Performance](<../../../TOOLS/Python/Python_Language/String_Immutability_and_Performance.md>) *(Python Language)*
 - [Validating Loads and Deduplication](<../../../02_Data_Engineering/Data_Quality/Validation/Validating_Loads_and_Deduplication.md>) *(Validation)*
+- [Conditional Aggregation](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Conditional_Aggregation.md>) *(SQL Fundamentals)*
+- [Parsing Semi-structured Logs](<../../../11_AI_and_ML/ML_Foundations/Data_Preprocessing/Parsing_Semi-structured_Logs.md>) *(Data Preprocessing)*
+- [Gaps and Islands](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Gaps_and_Islands.md>) *(SQL Fundamentals)*
 

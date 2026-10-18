@@ -178,3 +178,10 @@ WHERE i.name = 'IX_SOH_Customer_Covering';
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Advanced WHERE Clauses › Using NOT with Parentheses
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — 13. Implementing Logic in the Database › Adding a Primary Key to a Table
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Clustered and nonclustered indexes](<clustered_and_nonclustered_indexes_described.md>)
+- [Create nonclustered indexes](<create_nonclustered_indexes.md>)
+- [Create a unique index](<create_unique_indexes.md>)

@@ -146,9 +146,9 @@ The final query is a one-row seek on the view's index instead of an aggregate ov
 ## Related concepts
 
 - [Filtered Indexes and Plan Cache](<../T-SQL/Filtered_Indexes_and_Plan_Cache.md>) *(T-SQL)*
+- [Large Batch Updates](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Large_Batch_Updates.md>) *(SQL Fundamentals)*
 - [Stored Procedure Performance and Design](<../../../01_Databases_and_SQL/Database_Objects/Stored_Procedures/Stored_Procedure_Performance_and_Design.md>) *(Stored Procedures)*
 - [Index Access Paths](<../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Index_Access_Paths.md>) *(DBMS Concepts)*
-- [Large Batch Updates](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Large_Batch_Updates.md>) *(SQL Fundamentals)*
 
 ## References
 

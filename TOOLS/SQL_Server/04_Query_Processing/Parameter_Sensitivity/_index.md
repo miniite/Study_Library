@@ -169,3 +169,9 @@ EXEC sys.sp_query_store_force_plan @query_id = 42, @plan_id = 7;
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 8: Query Optimization and Performance Tuning › Parameter Sniffing
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 8: Query Optimization and Performance Tuning › Statistics and Parameter Sniffing
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Optional parameter plan optimization (OPPO)](<optional_parameter_optimization/_index.md>) (5 sections)
+- [Parameter Sensitive Plan optimization](<parameter_sensitive_plan_optimization/_index.md>) (5 sections)

@@ -180,3 +180,6 @@ CREATE NONCLUSTERED COLUMNSTORE INDEX NCCI_Orders ON dbo.Orders (Status, Amount)
 - *SQL Server 2025 Query Performance Tuning (7th ed.)* — Grant Fritchey — FULL_BOOK_NEEDS_MANUAL_SPLIT (cont.) › Chapter 9 Index Architecture
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Clustered Index › Nonclustered Index
 
+## Microsoft Learn sub-topics
+
+- [Index DDL Reference](<Index_DDL_Reference/_index.md>) - 4 Microsoft Learn pages

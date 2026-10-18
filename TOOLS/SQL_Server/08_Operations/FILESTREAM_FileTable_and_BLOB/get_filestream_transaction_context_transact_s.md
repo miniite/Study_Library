@@ -1,0 +1,286 @@
+---
+id: "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/get_filestream_transaction_context_transact_s"
+level: 4
+type: "note"
+topic: "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB"
+tools: ["SQL_Server"]
+source: "https://learn.microsoft.com/en-us/sql/t-sql/functions/get-filestream-transaction-context-transact-sql"
+license: "Microsoft Learn docs (MicrosoftDocs/sql-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# GET_FILESTREAM_TRANSACTION_CONTEXT (Transact-SQL)
+
+**Learn page** · `reference` · [↑ topic](<_index.md>) · [source](https://learn.microsoft.com/en-us/sql/t-sql/functions/get-filestream-transaction-context-transact-sql)
+
+<!-- explainer:start -->
+> **From Microsoft Learn** - GET_FILESTREAM_TRANSACTION_CONTEXT returns a token that represents the current transaction context of a session.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/sql/t-sql/functions/get-filestream-transaction-context-transact-sql](https://learn.microsoft.com/en-us/sql/t-sql/functions/get-filestream-transaction-context-transact-sql); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+**Applies to:** ![](<../../_media/yes_icon_81c697.svg>) [SQL Server](https://learn.microsoft.com/en-us/sql/sql-server/sql-docs-navigation-guide#applies-to)
+
+Returns a token that represents the current transaction context of a session. The token is used by an application to bind FILESTREAM file-system streaming operations to the transaction. For a list of FILESTREAM articles, see [Binary Large Object (Blob) Data (SQL Server)](<binary_large_object_blob_data_sql_server.md>).
+
+![](<../../_media/topic_link_icon_370444.svg>) [Transact-SQL syntax conventions](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/transact-sql-syntax-conventions-transact-sql)
+
+## Syntax
+
+```syntaxsql
+GET_FILESTREAM_TRANSACTION_CONTEXT()
+```
+
+## Return types
+
+**varbinary(max)**
+
+## Return value
+
+`NULL` is returned if the transaction hasn't been started, or has been canceled or committed.
+
+## Remarks
+
+The transaction must be explicit. Use `BEGIN TRANSACTION` followed by `COMMIT TRANSACTION` or `ROLLBACK TRANSACTION`.
+
+When you call `GET_FILESTREAM_TRANSACTION_CONTEXT`, the caller is granted file system access to the transaction for the duration of the transaction. To allow another user access to the transaction through the file system, use `EXECUTE AS` to run `GET_FILESTREAM_TRANSACTION_CONTEXT` as the other user.
+
+## Examples
+
+The following example uses `GET_FILESTREAM_TRANSACTION_CONTEXT` in a Transact-SQL transaction to obtain the transaction context.
+
+> **Note**
+> The C# and Visual Basic examples require the **Microsoft.Data.SqlClient** NuGet package. In Visual Studio, right-click your project in **Solution Explorer**, select **Manage NuGet Packages**, and search for `Microsoft.Data.SqlClient`.
+
+**C#**
+
+```csharp
+using System;
+using Microsoft.Data.SqlClient;
+using System.Data;
+
+namespace ConsoleApplication
+{
+    /// <summary>
+    /// This class is a wrapper that contains methods for:
+    ///
+    ///     GetTransactionContext() - Returns the current transaction context.
+    ///     BeginTransaction() - Begins a transaction.
+    ///     CommitTransaction() - Commits the current transaction.
+    ///
+    /// </summary>
+
+    class SqlAccessWrapper
+    {
+        /// <summary>
+        /// Returns a byte array that contains the current transaction
+        /// context.
+        /// </summary>
+        /// <param name="sqlConnection">
+        /// SqlConnection object that represents the instance of SQL Server
+        /// from which to obtain the transaction context.
+        /// </param>
+        /// <returns>
+        /// If there is a current transaction context, the return
+        /// value is an Object that represents the context.
+        /// If there is not a current transaction context, the
+        /// value returned is DBNull.Value.
+        /// </returns>
+
+        public Object GetTransactionContext(SqlConnection sqlConnection)
+        {
+            SqlCommand cmd = new SqlCommand();
+            cmd.CommandText = "SELECT GET_FILESTREAM_TRANSACTION_CONTEXT()";
+            cmd.CommandType = CommandType.Text;
+            cmd.Connection = sqlConnection;
+
+            return cmd.ExecuteScalar();
+
+        }
+
+        /// <summary>
+        /// Begins the transaction.
+        /// </summary>
+        /// <param name="sqlConnection">
+        /// SqlConnection object that represents the server
+        /// on which to run the BEGIN TRANSACTION statement.
+        /// </param>
+
+        public void BeginTransaction(SqlConnection sqlConnection)
+        {
+            SqlCommand cmd = new SqlCommand();
+
+            cmd.CommandText = "BEGIN TRANSACTION";
+            cmd.CommandType = CommandType.Text;
+            cmd.Connection = sqlConnection;
+
+            cmd.ExecuteNonQuery();
+        }
+
+        /// <summary>
+        /// Commits the transaction.
+        /// </summary>
+        /// <param name="sqlConnection">
+        /// SqlConnection object that represents the instance of SQL Server
+        /// on which to run the COMMIT statement.
+        /// </param>
+
+        public void CommitTransaction(SqlConnection sqlConnection)
+        {
+            SqlCommand cmd = new SqlCommand();
+
+            cmd.CommandText = "COMMIT TRANSACTION";
+            cmd.CommandType = CommandType.Text;
+            cmd.Connection = sqlConnection;
+
+            cmd.ExecuteNonQuery();
+        }
+    }
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            //Open a connection to the local instance of SQL Server.
+
+            SqlConnection sqlConnection = new SqlConnection("Integrated Security=true;server=(local)");
+            sqlConnection.Open();
+
+            SqlAccessWrapper sql = new SqlAccessWrapper();
+
+            //Create a transaction so that sql.GetTransactionContext() will succeed.
+            sql.BeginTransaction(sqlConnection);
+
+            //The transaction context will be stored in this array.
+            Byte[] transactionToken;
+
+            Object txObj = sql.GetTransactionContext(sqlConnection);
+            if (DBNull.Value != txObj)
+            {
+                transactionToken = (byte[])txObj;
+                Console.WriteLine("Transaction context obtained.\n");
+            }
+
+            sql.CommitTransaction(sqlConnection);
+        }
+    }
+}
+```
+
+**Visual Basic .NET**
+
+```vb
+Imports System
+Imports Microsoft.Data.SqlClient
+Imports System.Data
+
+Namespace ConsoleApplication
+    ''' <summary>
+    ''' This class is a wrapper that contains methods for:
+    '''
+    ''' GetTransactionContext() - Returns the current transaction context.
+    ''' BeginTransaction() - Begins a transaction.
+    ''' CommitTransaction() - Commits the current transaction.
+    '''
+    ''' </summary>
+
+    Class SqlAccessWrapper
+        ''' <summary>
+        ''' Returns a byte array that contains the current transaction
+        ''' context.
+        ''' </summary>
+        ''' <param name="sqlConnection">
+        ''' SqlConnection object that represents the instance of SQL Server
+        ''' from which to obtain the transaction context.
+        ''' </param>
+        ''' <returns>
+        ''' If there is a current transaction context, the return
+        ''' value is an Object that represents the context.
+        ''' If there is not a current transaction context, the
+        ''' value returned is DBNull.Value.
+        ''' </returns>
+
+        Public Function GetTransactionContext(ByVal sqlConnection As SqlConnection) As Object
+            Dim cmd As New SqlCommand()
+            cmd.CommandText = "SELECT GET_FILESTREAM_TRANSACTION_CONTEXT()"
+            cmd.CommandType = CommandType.Text
+            cmd.Connection = sqlConnection
+
+            Return cmd.ExecuteScalar()
+
+        End Function
+
+        ''' <summary>
+        ''' Begins the transaction.
+        ''' </summary>
+        ''' <param name="sqlConnection">
+        ''' SqlConnection object that represents the server
+        ''' on which to run the BEGIN TRANSACTION statement.
+        ''' </param>
+
+        Public Sub BeginTransaction(ByVal sqlConnection As SqlConnection)
+            Dim cmd As New SqlCommand()
+
+            cmd.CommandText = "BEGIN TRANSACTION"
+            cmd.CommandType = CommandType.Text
+            cmd.Connection = sqlConnection
+
+            cmd.ExecuteNonQuery()
+        End Sub
+
+        ''' <summary>
+        ''' Commits the transaction.
+        ''' </summary>
+        ''' <param name="sqlConnection">
+        ''' SqlConnection object that represents the instance of SQL Server
+        ''' on which to run the COMMIT statement.
+        ''' </param>
+
+        Public Sub CommitTransaction(ByVal sqlConnection As SqlConnection)
+            Dim cmd As New SqlCommand()
+
+            cmd.CommandText = "COMMIT TRANSACTION"
+            cmd.CommandType = CommandType.Text
+            cmd.Connection = sqlConnection
+
+            cmd.ExecuteNonQuery()
+        End Sub
+    End Class
+
+    Class Program
+        Shared Sub Main()
+            '''Open a connection to the local instance of SQL Server.
+
+            Dim sqlConnection As New SqlConnection("Integrated Security=true;server=(local)")
+            sqlConnection.Open()
+
+            Dim sql As New SqlAccessWrapper()
+
+            '''Create a transaction so that sql.GetTransactionContext() will succeed.
+            sql.BeginTransaction(sqlConnection)
+
+            '''The transaction context will be stored in this array.
+            Dim transactionToken As Byte()
+
+            Dim txObj As Object = sql.GetTransactionContext(sqlConnection)
+
+            '''If the returned object is not NULL, there is a valid transaction
+            '''token, and it must be converted into a format that is usable within
+            '''the application.
+
+            If Not txObj.Equals(DBNull.Value) Then
+                transactionToken = DirectCast(txObj, Byte())
+                Console.WriteLine("Transaction context obtained." & Chr(10) & "")
+            End If
+
+            sql.CommitTransaction(sqlConnection)
+        End Sub
+    End Class
+End Namespace
+```
+
+---
+
+## Related content
+
+- [PathName (Transact-SQL)](<../../07_Monitoring_and_Troubleshooting/System_Objects_Reference/pathname_transact_sql.md>)
+- [Binary Large Object (Blob) Data (SQL Server)](<binary_large_object_blob_data_sql_server.md>)

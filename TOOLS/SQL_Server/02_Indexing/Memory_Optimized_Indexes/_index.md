@@ -167,3 +167,9 @@ Reading `sys.dm_db_xtp_hash_index_stats`:
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Full-Text Search Index Catalog Views and Properties › Range Indexes
 - *Practical Graph Structures in SQL Server and Azure SQL* — Louis Davidson — Tree Structures, Algorithms, and Performance › Kimball Helper Table
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Indexes on Memory-Optimized Tables](<indexes_for_memory_optimized_tables/_index.md>) (4 sections)
+- [Troubleshooting Hash Indexes for Memory-Optimized Tables](<hash_indexes_for_memory_optimized_tables/_index.md>) (3 sections)

@@ -1,0 +1,3189 @@
+{
+ "new_folders": [
+  "08_Operations/Azure_and_Hybrid",
+  "08_Operations/FILESTREAM_FileTable_and_BLOB",
+  "08_Operations/Native_Client_Drivers",
+  "08_Operations/Data_Virtualization_PolyBase",
+  "08_Operations/Bulk_Load_and_Import_Export",
+  "07_Monitoring_and_Troubleshooting/Performance_Monitoring",
+  "04_Query_Processing/Database_Engine_Tuning_Advisor",
+  "01_Architecture_and_Storage/In-Memory_OLTP",
+  "04_Query_Processing/Plan_Guides",
+  "08_Operations/Resource_Governor",
+  "07_Monitoring_and_Troubleshooting/System_Objects_Reference",
+  "02_Indexing/Index_DDL_Reference"
+ ],
+ "folders": {
+  "08_Operations/Backup_and_Restore": [
+   {
+    "title": "Back up and restore SQL Server databases",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/back_up_and_restore_of_sql_server_databases/_index.md",
+    "type": "concept-article",
+    "parts": 11
+   },
+   {
+    "title": "SQL Server backup and restore with Azure Blob Storage",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_backup_and_restore_with_microsoft.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "SQL Server backup to URL for Azure Blob Storage",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_backup_to_url/_index.md",
+    "type": "concept-article",
+    "parts": 8
+   },
+   {
+    "title": "Restoring From Backups Stored in Microsoft Azure",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/restoring_from_backups_stored_in_microsoft_az.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "SQL Server back up to URL for S3-compatible object storage",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_backup_to_url_s3_compatible_object/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "SQL Server managed backup to Microsoft Azure",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_managed_backup_to_microsoft_azure/_index.md",
+    "type": "concept-article",
+    "parts": 6
+   },
+   {
+    "title": "File-snapshot backups for database files in Azure",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/file_snapshot_backups_for_database_files_in_a/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Copy-only backups",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/copy_only_backups_sql_server.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Backup Devices (SQL Server)",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/backup_devices_sql_server/_index.md",
+    "type": "concept-article",
+    "parts": 9
+   },
+   {
+    "title": "Quickstart: SQL backup and restore to Azure Blob Storage",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/tutorial_sql_server_backup_and_restore_to_azu/_index.md",
+    "type": "quickstart",
+    "parts": 7
+   },
+   {
+    "title": "Back up Multiple Databases to Azure Blob Storage - PowerShell",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/back_up_multiple_databases_to_azure_blob_stor.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Delete backup blob files with active leases",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/deleting_backup_blob_files_with_active_leases.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Enable SQL Server managed backup to Azure",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/enable_sql_server_managed_backup_to_microsoft/_index.md",
+    "type": "how-to",
+    "parts": 2
+   },
+   {
+    "title": "SQL Server back up to URL for S3-compatible object storage best practices and troubleshooting",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_backup_to_url_s3_compatible_2ecf27/_index.md",
+    "type": "best-practice",
+    "parts": 4
+   },
+   {
+    "title": "Create a full database backup",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/create_a_full_database_backup_sql_server/_index.md",
+    "type": "how-to",
+    "parts": 6
+   },
+   {
+    "title": "Restore a Database Backup Using SSMS",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/restore_a_database_backup_using_ssms/_index.md",
+    "type": "how-to",
+    "parts": 9
+   },
+   {
+    "title": "SQL Server backup to URL for Microsoft Azure Blob Storage best practices and troubleshooting",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_backup_to_url_best_practices_and_t/_index.md",
+    "type": "best-practice",
+    "parts": 4
+   },
+   {
+    "title": "Back up and restore SQL Server databases on Linux",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/database_backup_restore.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Back up to URL with managed identity - SQL Server enabled by Azure Arc",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/backup_to_url.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "BACKUP (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/backup_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 23
+   },
+   {
+    "title": "RESTORE Statements (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/restore_statements_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 16
+   }
+  ],
+  "08_Operations/High_Availability": [
+   {
+    "title": "Use Remote Blob Store (RBS) with Always On availability groups",
+    "path": "TOOLS/SQL_Server/08_Operations/High_Availability/remote_blob_store_rbs_and_always_on_availabil.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Use FILESTREAM and FileTable with Always On availability groups",
+    "path": "TOOLS/SQL_Server/08_Operations/High_Availability/filestream_and_filetable_with_always_on_avail.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "08_Operations/Azure_and_Hybrid": [
+   {
+    "title": "SQL Server data files in Microsoft Azure",
+    "path": "TOOLS/SQL_Server/08_Operations/Azure_and_Hybrid/sql_server_data_files_in_microsoft_azure/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Tutorial: Use Azure Blob Storage with SQL Server",
+    "path": "TOOLS/SQL_Server/08_Operations/Azure_and_Hybrid/tutorial_use_azure_blob_storage_service_with/_index.md",
+    "type": "tutorial",
+    "parts": 11
+   },
+   {
+    "title": "Automate the transition to pay-as-you-go SQL licensing at scale",
+    "path": "TOOLS/SQL_Server/08_Operations/Azure_and_Hybrid/manage_license_type_at_scale/_index.md",
+    "type": "how-to",
+    "parts": 12
+   },
+   {
+    "title": "Prepare environment for LRS migration - SQL Server migration in Azure Arc",
+    "path": "TOOLS/SQL_Server/08_Operations/Azure_and_Hybrid/migration_sql_mi_prepare_log_replay_service/_index.md",
+    "type": "how-to",
+    "parts": 6
+   },
+   {
+    "title": "Troubleshoot issues when migrating to Azure SQL Managed Instance",
+    "path": "TOOLS/SQL_Server/08_Operations/Azure_and_Hybrid/migrate_to_azure_sql_managed_instance_trouble/_index.md",
+    "type": "how-to",
+    "parts": 7
+   },
+   {
+    "title": "Prepare environment for a SQL VM migration - SQL Server migration in Azure Arc",
+    "path": "TOOLS/SQL_Server/08_Operations/Azure_and_Hybrid/migration_sql_vm_prepare/_index.md",
+    "type": "how-to",
+    "parts": 8
+   }
+  ],
+  "08_Operations/FILESTREAM_FileTable_and_BLOB": [
+   {
+    "title": "Binary Large Object (Blob) Data (SQL Server)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/binary_large_object_blob_data_sql_server.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "FILESTREAM (SQL Server)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_sql_server/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "FileTables (SQL Server)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filetables_sql_server.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Compare Options for Storing Blobs (SQL Server)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/compare_options_for_storing_blobs_sql_server.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Remote Blob Store (RBS) (SQL Server)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/remote_blob_store_rbs_sql_server/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Access FILESTREAM data with Transact-SQL",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/access_filestream_data_with_transact_sql.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Create Client Applications for FILESTREAM Data",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/create_client_applications_for_filestream_dat.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Access FILESTREAM Data with OpenSqlFilestream",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/access_filestream_data_with_opensqlfilestream.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Make Partial Updates to FILESTREAM Data",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/make_partial_updates_to_filestream_data.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "FILESTREAM compatibility with other SQL Server features",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_compatibility_with_other_sql_serve/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "FILESTREAM, functions, stored procedures, and views",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_ddl_functions_stored_procedures_an.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Create, alter, or drop a FileTable",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/create_alter_and_drop_filetables/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "Access FileTables with Transact-SQL",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/access_filetables_with_transact_sql.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "FileTable Schema",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filetable_schema.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "FileTable compatibility with other SQL Server features",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filetable_compatibility_with_other_sql_server/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "FileTable DDL, functions, stored procedures, and views",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filetable_ddl_functions_stored_procedures_and.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Enable and configure FILESTREAM",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/enable_and_configure_filestream.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Create a FILESTREAM-Enabled Database",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/create_a_filestream_enabled_database.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Create a Table for Storing FILESTREAM Data",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/create_a_table_for_storing_filestream_data.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Avoid conflicts with database operations in FILESTREAM applications",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/avoid_conflicts_with_database_operations_in_f.md",
+    "type": "troubleshooting",
+    "parts": 1
+   },
+   {
+    "title": "Move a FILESTREAM-enabled database",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/move_a_filestream_enabled_database.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Set Up FILESTREAM on a Failover Cluster",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/set_up_filestream_on_a_failover_cluster.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Configure a Firewall for FILESTREAM Access",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/configure_a_firewall_for_filestream_access.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Enable the prerequisites for FileTable",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/enable_the_prerequisites_for_filetable/_index.md",
+    "type": "how-to",
+    "parts": 3
+   },
+   {
+    "title": "Load files into FileTables",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/load_files_into_filetables.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Work with directories and paths in FileTables",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/work_with_directories_and_paths_in_filetables.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Access FileTables with File Input-Output APIs",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/access_filetables_with_file_input_output_apis.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Manage FileTables",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/manage_filetables/_index.md",
+    "type": "how-to",
+    "parts": 6
+   },
+   {
+    "title": "Server configuration: filestream access level",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_access_level_server_configuration.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "SQL Server Properties (FILESTREAM tab)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/sql_server_properties_filestream_tab.md",
+    "type": "ui-reference",
+    "parts": 1
+   },
+   {
+    "title": "FILESTREAM Support",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_support.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "FILESTREAM Support (OLE DB)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_support_ole_db.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "BLOBs and OLE Objects in SQL Server Native Client",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/blobs_and_ole_objects.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Setting Large Data in SQL Server Native Client",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/setting_large_data/_index.md",
+    "type": "reference",
+    "parts": 3
+   },
+   {
+    "title": "Streaming Support for BLOB Output Parameters in SQL Server Native Client",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/streaming_support_for_blob_output_parameters.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Filestream and OLE DB (Native Client OLE DB Provider)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_and_ole_db.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Read a FILESTREAM Column to File Using IBCPSession in SQL Server Native Client (OLE DB)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/read_a_filestream_column_to_file_using_ibcpse.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Retrieve Data from a FILESTREAM Column Using ISequentialStream in SQL Server Native Client (OLE DB)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/retrieve_data_from_a_filestream_column_using.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Send Data to a FILESTREAM Column Using IRowsetFastUpload SQL Server Native Client (OLE DB)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/send_data_to_a_filestream_column_using_irowse.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Send Data to FILESTREAM in SQL Server Native Client - ISequentialStream Bound to ICommandText",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/send_data_to_filestream_isequentialstream_bou.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "FILESTREAM Support (ODBC)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_support_odbc.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Send and Receive Data Incrementally with FILESTREAM (ODBC)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/send_and_receive_data_incrementally_with_file.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "GET_FILESTREAM_TRANSACTION_CONTEXT (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/get_filestream_transaction_context_transact_s.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "02_Indexing/Index_Design_Methodology": [
+   {
+    "title": "Indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/indexes.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Indexes on computed columns",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/indexes_on_computed_columns.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Index architecture and design guide",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/sql_server_index_design_guide/_index.md",
+    "type": "concept-article",
+    "parts": 16
+   },
+   {
+    "title": "Tune nonclustered indexes with missing index suggestions",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/tune_nonclustered_missing_index_suggestions/_index.md",
+    "type": "how-to",
+    "parts": 4
+   },
+   {
+    "title": "Index Properties F1 Help",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/index_properties_f1_help/_index.md",
+    "type": "reference",
+    "parts": 4
+   }
+  ],
+  "01_Architecture_and_Storage/Heaps_and_Forwarded_Records": [
+   {
+    "title": "Heaps (tables without clustered indexes)",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Heaps_and_Forwarded_Records/heaps_tables_without_clustered_indexes/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   }
+  ],
+  "02_Indexing/Nonclustered_Indexes": [
+   {
+    "title": "Clustered and nonclustered indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/clustered_and_nonclustered_indexes_described.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Create nonclustered indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/create_nonclustered_indexes.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Create a unique index",
+    "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/create_unique_indexes.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "02_Indexing/Clustered_Indexes": [
+   {
+    "title": "Create a clustered index",
+    "path": "TOOLS/SQL_Server/02_Indexing/Clustered_Indexes/create_clustered_indexes.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "02_Indexing/Nonclustered_Indexes/Filtered_Indexes": [
+   {
+    "title": "Create filtered indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/Filtered_Indexes/create_filtered_indexes/_index.md",
+    "type": "how-to",
+    "parts": 4
+   }
+  ],
+  "02_Indexing/Nonclustered_Indexes/Covering_and_Included_Columns": [
+   {
+    "title": "Create indexes with included columns",
+    "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/Covering_and_Included_Columns/create_indexes_with_included_columns.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "02_Indexing/Index_Maintenance": [
+   {
+    "title": "SORT_IN_TEMPDB Option For Indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/sort_in_tempdb_option_for_indexes/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "Disk space requirements for index DDL operations",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/disk_space_requirements_for_index_ddl_operati.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Automatic index compaction",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/automatic_index_compaction/_index.md",
+    "type": "concept-article",
+    "parts": 8
+   },
+   {
+    "title": "How online index operations work",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/how_online_index_operations_work/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "Delete an index",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/delete_an_index.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Modify an Index",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/modify_an_index.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Move an existing index to a different filegroup",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/move_an_existing_index_to_a_different_filegro.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Disable indexes and constraints",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/disable_indexes_and_constraints.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Enable indexes and constraints",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/enable_indexes_and_constraints.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Rename Indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/rename_indexes.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Set Index Options",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/set_index_options.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Transaction log disk space for index operations",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/transaction_log_disk_space_for_index_operatio.md",
+    "type": "best-practice",
+    "parts": 1
+   },
+   {
+    "title": "Index disk space example",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/index_disk_space_example.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Optimize index maintenance to improve query performance and reduce resource consumption",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/reorganize_and_rebuild_indexes/_index.md",
+    "type": "how-to",
+    "parts": 13
+   },
+   {
+    "title": "Perform index operations online",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/perform_index_operations_online.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Guidelines for online index operations",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/guidelines_for_online_index_operations/_index.md",
+    "type": "best-practice",
+    "parts": 5
+   },
+   {
+    "title": "Configure parallel index operations",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/configure_parallel_index_operations.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "01_Architecture_and_Storage/B-Tree_Structure/Page_Splits_and_Fill_Factor": [
+   {
+    "title": "Specify fill factor for an index",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/B-Tree_Structure/Page_Splits_and_Fill_Factor/specify_fill_factor_for_an_index.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "02_Indexing/Columnstore/Columnstore_Architecture": [
+   {
+    "title": "Columnstore indexes: overview",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/columnstore_indexes_overview/_index.md",
+    "type": "concept-article",
+    "parts": 7
+   },
+   {
+    "title": "Columnstore indexes in data warehousing",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/columnstore_indexes_data_warehouse.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Performance tuning with ordered columnstore indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/ordered_columnstore_indexes/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Get started with columnstore indexes for real-time operational analytics",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/get_started_with_columnstore_for_real_time_op/_index.md",
+    "type": "quickstart",
+    "parts": 6
+   },
+   {
+    "title": "What's new in columnstore indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/columnstore_indexes_what_s_new/_index.md",
+    "type": "whats-new",
+    "parts": 7
+   },
+   {
+    "title": "Columnstore indexes - design guidance",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/columnstore_indexes_design_guidance/_index.md",
+    "type": "best-practice",
+    "parts": 9
+   },
+   {
+    "title": "CREATE COLUMNSTORE INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/create_columnstore_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 12
+   }
+  ],
+  "02_Indexing/Columnstore/Loading_Updates_and_Maintenance": [
+   {
+    "title": "Columnstore indexes - data loading guidance",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Loading_Updates_and_Maintenance/columnstore_indexes_data_loading_guidance/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   }
+  ],
+  "02_Indexing/Columnstore/Batch_Mode_Execution": [
+   {
+    "title": "Columnstore indexes - query performance",
+    "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Batch_Mode_Execution/columnstore_indexes_query_performance/_index.md",
+    "type": "best-practice",
+    "parts": 4
+   }
+  ],
+  "07_Monitoring_and_Troubleshooting/Dynamic_Management_Views": [
+   {
+    "title": "Use DMVs to Determine Usage Statistics and Performance of Views",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Dynamic_Management_Views/use_dmvs_determine_usage_performance_views.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "FILESTREAM and FileTable dynamic management views (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Dynamic_Management_Views/filestream_and_filetable_dynamic_management_v.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.dm_filestream_file_io_handles (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Dynamic_Management_Views/sys_dm_filestream_file_io_handles_transact_sq.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.dm_filestream_file_io_requests (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Dynamic_Management_Views/sys_dm_filestream_file_io_requests_transact_s.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.dm_filestream_non_transacted_handles (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Dynamic_Management_Views/sys_dm_filestream_non_transacted_handles_tran.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "06_T-SQL_Programming/JSON_and_XML": [
+   {
+    "title": "Import JSON documents into SQL Server",
+    "path": "TOOLS/SQL_Server/06_T-SQL_Programming/JSON_and_XML/import_json_documents_into_sql_server.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "FILEPROPERTYEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/06_T-SQL_Programming/JSON_and_XML/filepropertyex_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "08_Operations/Native_Client_Drivers": [
+   {
+    "title": "Send BLOB Data to SQL SERVER Using IROWSETFASTLOAD and ISEQUENTIALSTREAM in (Native Client OLE DB)",
+    "path": "TOOLS/SQL_Server/08_Operations/Native_Client_Drivers/send_blob_data_to_sql_server_using_irowsetfas.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Set Large Data (Native Client OLE DB provider)",
+    "path": "TOOLS/SQL_Server/08_Operations/Native_Client_Drivers/set_large_data_ole_db.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "01_Architecture_and_Storage/Engine_Architecture": [
+   {
+    "title": "SQL Server internals and architecture guides",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/sql_server_guides.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "SQL Server I/O fundamentals",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/sql_server_storage_guide/_index.md",
+    "type": "concept-article",
+    "parts": 10
+   },
+   {
+    "title": "Security cache concepts",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/security_cache/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Thread and task architecture guide",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/thread_and_task_architecture_guide/_index.md",
+    "type": "concept-article",
+    "parts": 11
+   },
+   {
+    "title": "Memory management architecture guide",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/memory_management_architecture_guide/_index.md",
+    "type": "concept-article",
+    "parts": 10
+   },
+   {
+    "title": "Trace the network authentication process to the Database Engine",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/database_engine_connection_open_network_trace.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Trace the network connection close sequence on the Database Engine",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/database_engine_connection_close_network_trac.md",
+    "type": "concept-article",
+    "parts": 1
+   }
+  ],
+  "01_Architecture_and_Storage/Pages_and_Extents": [
+   {
+    "title": "Ghost cleanup process guide",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Pages_and_Extents/ghost_row_cleanup_process_guide.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Page and extent architecture guide",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Pages_and_Extents/pages_and_extents_architecture_guide/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Read data pages in the Database Engine",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Pages_and_Extents/reading_pages.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Write pages in the Database Engine",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Pages_and_Extents/writing_pages.md",
+    "type": "concept-article",
+    "parts": 1
+   }
+  ],
+  "04_Query_Processing/Tuning_Methodology": [
+   {
+    "title": "Post-migration validation and optimization guide",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Tuning_Methodology/post_migration_validation_and_optimization_gu/_index.md",
+    "type": "concept-article",
+    "parts": 6
+   },
+   {
+    "title": "Considerations for Using Test Servers",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Tuning_Methodology/considerations_for_using_test_servers.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Establish a Performance Baseline",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Tuning_Methodology/establish_a_performance_baseline.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Identify Bottlenecks",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Tuning_Methodology/identify_bottlenecks.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Isolate Performance Problems",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Tuning_Methodology/isolate_performance_problems.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Upgrade databases using the Query Tuning Assistant",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Tuning_Methodology/upgrade_dbcompat_using_qta/_index.md",
+    "type": "upgrade-and-migration-article",
+    "parts": 4
+   }
+  ],
+  "04_Query_Processing/Query_Optimizer": [
+   {
+    "title": "Query processing architecture guide",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Optimizer/query_processing_architecture_guide/_index.md",
+    "type": "concept-article",
+    "parts": 37
+   }
+  ],
+  "01_Architecture_and_Storage/Transaction_Log_and_Recovery": [
+   {
+    "title": "SQL Server transaction log architecture and management guide",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Transaction_Log_and_Recovery/sql_server_transaction_log_architecture_and_m/_index.md",
+    "type": "concept-article",
+    "parts": 10
+   }
+  ],
+  "05_Concurrency/Isolation_and_Row_Versioning": [
+   {
+    "title": "Transaction locking and row versioning guide",
+    "path": "TOOLS/SQL_Server/05_Concurrency/Isolation_and_Row_Versioning/sql_server_transaction_locking_and_row_versio/_index.md",
+    "type": "concept-article",
+    "parts": 32
+   }
+  ],
+  "05_Concurrency/Optimized_Locking": [
+   {
+    "title": "Optimized locking",
+    "path": "TOOLS/SQL_Server/05_Concurrency/Optimized_Locking/optimized_locking/_index.md",
+    "type": "concept-article",
+    "parts": 9
+   }
+  ],
+  "05_Concurrency/Deadlocks": [
+   {
+    "title": "Deadlocks guide",
+    "path": "TOOLS/SQL_Server/05_Concurrency/Deadlocks/sql_server_deadlocks_guide/_index.md",
+    "type": "concept-article",
+    "parts": 12
+   },
+   {
+    "title": "Save deadlock graphs (SQL Server Profiler)",
+    "path": "TOOLS/SQL_Server/05_Concurrency/Deadlocks/save_deadlock_graphs_sql_server_profiler.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Open, view, and print a deadlock file in SQL Server Management Studio (SSMS)",
+    "path": "TOOLS/SQL_Server/05_Concurrency/Deadlocks/open_view_and_print_a_deadlock_file_sql_serve.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "05_Concurrency/Latches": [
+   {
+    "title": "Diagnose and resolve latch contention on SQL Server",
+    "path": "TOOLS/SQL_Server/05_Concurrency/Latches/diagnose_resolve_latch_contention/_index.md",
+    "type": "troubleshooting",
+    "parts": 16
+   },
+   {
+    "title": "Diagnose and resolve spinlock contention on SQL Server",
+    "path": "TOOLS/SQL_Server/05_Concurrency/Latches/diagnose_resolve_spinlock_contention/_index.md",
+    "type": "troubleshooting",
+    "parts": 10
+   }
+  ],
+  "08_Operations/Data_Virtualization_PolyBase": [
+   {
+    "title": "PolyBase overview",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/overview/_index.md",
+    "type": "overview",
+    "parts": 4
+   },
+   {
+    "title": "Connect, query, and export data with PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/data_virtualization_guide/_index.md",
+    "type": "concept-article",
+    "parts": 13
+   },
+   {
+    "title": "PolyBase query scenarios",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_queries.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Performance considerations in PolyBase for SQL Server",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_performance.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Pushdown computations in PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_pushdown_computation/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "PolyBase scale-out groups",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_scale_out_groups.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "PolyBase features and limitations",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_versioned_feature_summary.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "PolyBase configuration and security for Hadoop",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configuration.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Connect to Azure Storage with managed identity from PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/managed_identity.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Type mapping with PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_type_mapping.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Get started with PolyBase in SQL Server 2022",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_get_started/_index.md",
+    "type": "tutorial",
+    "parts": 9
+   },
+   {
+    "title": "Virtualize CSV file with PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/virtualize_csv.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "Virtualize delta table with PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/virtualize_delta.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "Configure PolyBase scale-out groups on Windows",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/configure_scale_out_groups_windows.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "PolyBase Transact-SQL reference",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_t_sql_objects.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "How to tell if external pushdown occurred",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_how_to_tell_pushdown_computation/_index.md",
+    "type": "how-to",
+    "parts": 3
+   },
+   {
+    "title": "Install PolyBase on Windows",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_installation/_index.md",
+    "type": "install-set-up-deploy",
+    "parts": 5
+   },
+   {
+    "title": "Install PolyBase on Linux",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_linux_setup/_index.md",
+    "type": "install-set-up-deploy",
+    "parts": 4
+   },
+   {
+    "title": "Configure PolyBase to access external data in Hadoop",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_hadoop/_index.md",
+    "type": "how-to",
+    "parts": 4
+   },
+   {
+    "title": "Configure PolyBase to access external data in Azure Blob Storage",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_azure_blob_storage/_index.md",
+    "type": "how-to",
+    "parts": 3
+   },
+   {
+    "title": "Configure PolyBase to access external data in SQL Server",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_sql_server.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Configure PolyBase to access external data in Oracle",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_oracle.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Configure PolyBase to access external data in Teradata",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_teradata.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Configure PolyBase to access external data in MongoDB",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_mongodb.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Configure PolyBase to access external data in S3-compatible object storage",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_s3_compatible/_index.md",
+    "type": "how-to",
+    "parts": 4
+   },
+   {
+    "title": "Virtualize parquet file in a S3-compatible object storage with PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_virtualize_parquet_file.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Configure PolyBase to access external data with ODBC generic types",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_odbc_generic/_index.md",
+    "type": "how-to",
+    "parts": 3
+   },
+   {
+    "title": "Change the SQL Server driver version for PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_change_odbc_driver.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Use the External Table Wizard with ODBC data sources",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/data_virtualization.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Monitor and troubleshoot PolyBase",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_troubleshooting/_index.md",
+    "type": "troubleshooting-general",
+    "parts": 5
+   },
+   {
+    "title": "Troubleshoot PolyBase Kerberos connectivity",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_troubleshoot_connectivity/_index.md",
+    "type": "troubleshooting",
+    "parts": 8
+   },
+   {
+    "title": "PolyBase errors and possible solutions",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_errors_and_possible_solutions.md",
+    "type": "troubleshooting-general",
+    "parts": 1
+   },
+   {
+    "title": "PolyBase connectivity configuration (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_connectivity_configuration_transact.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "ALTER EXTERNAL DATA SOURCE (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/alter_external_data_source_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "CREATE EXTERNAL DATA SOURCE (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/create_external_data_source_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 45
+   },
+   {
+    "title": "CREATE EXTERNAL TABLE (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/create_external_table_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 33
+   },
+   {
+    "title": "CREATE EXTERNAL TABLE AS SELECT (CETAS) (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/create_external_table_as_select_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 12
+   }
+  ],
+  "08_Operations/Bulk_Load_and_Import_Export": [
+   {
+    "title": "Use BULK INSERT or OPENROWSET(BULK...) to import data to SQL Server",
+    "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/import_bulk_data_by_using_bulk_insert_or_open/_index.md",
+    "type": "concept-article",
+    "parts": 6
+   },
+   {
+    "title": "SqlPackage with data in Parquet files (preview)",
+    "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/sqlpackage_with_data_in_parquet_files/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "SqlPackage for Azure Synapse Analytics",
+    "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/sqlpackage_for_azure_synapse_analytics.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Examples of bulk import and export of XML documents (SQL Server)",
+    "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/examples_of_bulk_import_and_export_of_xml_doc.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Examples of bulk access to data in Azure Blob Storage",
+    "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/examples_of_bulk_access_to_data_in_azure_blob.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "OPENROWSET BULK (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/openrowset_bulk_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 33
+   },
+   {
+    "title": "BULK INSERT (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/bulk_insert_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 8
+   },
+   {
+    "title": "COPY INTO (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/copy_into_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 12
+   }
+  ],
+  "04_Query_Processing/Query_Store": [
+   {
+    "title": "Monitor performance by using the Query Store",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/monitoring_performance_by_using_the_query_sto/_index.md",
+    "type": "concept-article",
+    "parts": 7
+   },
+   {
+    "title": "Query Store for readable secondary replicas (preview)",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/query_store_for_secondary_replicas/_index.md",
+    "type": "concept-article",
+    "parts": 7
+   },
+   {
+    "title": "How Query Store collects data",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/how_query_store_collects_data.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Use the Query Store with In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/using_the_query_store_with_in_memory_oltp.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Optimized plan forcing with Query Store",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/optimized_plan_forcing_query_store/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Tuning Database Using Workload from Query Store with the Database Engine Tuning Advisor",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/tuning_database_using_workload_from_query_sto.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Query Store hints",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/query_store_hints/_index.md",
+    "type": "concept-article",
+    "parts": 7
+   },
+   {
+    "title": "Query Store Usage Scenarios",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/query_store_usage_scenarios/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Best practices for managing the Query Store",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/manage_the_query_store/_index.md",
+    "type": "best-practice",
+    "parts": 7
+   },
+   {
+    "title": "Best practices for monitoring workloads with Query Store",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/best_practice_with_the_query_store/_index.md",
+    "type": "best-practice",
+    "parts": 8
+   },
+   {
+    "title": "Tune performance with the Query Store",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/tune_performance_with_the_query_store.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Query Store hints best practices",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/query_store_hints_best_practices/_index.md",
+    "type": "best-practice",
+    "parts": 2
+   }
+  ],
+  "07_Monitoring_and_Troubleshooting/Performance_Monitoring": [
+   {
+    "title": "Monitor and Tune for Performance",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/monitor_and_tune_for_performance.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Performance Dashboard",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/performance_dashboard.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Performance monitoring and tuning tools",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/performance_monitoring_and_tuning_tools/_index.md",
+    "type": "concept-article",
+    "parts": 2
+   },
+   {
+    "title": "Activity Monitor",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/activity_monitor.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Server Performance and Activity Monitoring",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/server_performance_and_activity_monitoring/_index.md",
+    "type": "concept-article",
+    "parts": 2
+   },
+   {
+    "title": "Performance Center for SQL Server Database Engine and Azure SQL Database",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/performance_center_for_sql_server_database_en/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "Monitor SQL Server Components",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/monitor_sql_server_components/_index.md",
+    "type": "how-to",
+    "parts": 2
+   },
+   {
+    "title": "Open Activity Monitor in SQL Server Management Studio (SSMS)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/open_activity_monitor_sql_server_management_s.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Start Performance Monitor (Windows)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/start_system_monitor_windows.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Set up a SQL Server database alert (Windows)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/set_up_a_sql_server_database_alert_windows.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "View the Windows application log",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/view_the_windows_application_log_windows_10.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "View the SQL Server error log in SQL Server Management Studio (SSMS)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/view_the_sql_server_error_log_sql_server_mana.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Configuring Storage Spaces with a NVDIMM-N write-back cache",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/configuring_storage_spaces_with_a_nvdimm_n_wr.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "SQL Server, FileTable object",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/sql_server_filetable_object.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "04_Query_Processing/Execution_Plans": [
+   {
+    "title": "Execution plan overview",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/execution_plans.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Query Profiling Infrastructure",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/query_profiling_infrastructure/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Logical and physical showplan operator reference",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/showplan_logical_and_physical_operators_refer/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "Compare and Analyze Execution Plans",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/compare_and_analyze_execution_plans.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Joins (SQL Server)",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/joins/_index.md",
+    "type": "concept-article",
+    "parts": 6
+   },
+   {
+    "title": "Live query statistics",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/live_query_statistics.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Save Showplan XML events separately (SQL Server Profiler)",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/save_showplan_xml_events_separately_sql_serve.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Save Showplan XML Statistics Profile events separately (SQL Server Profiler)",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/save_showplan_xml_statistics_profile_events_s.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Display and save execution plans",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/display_and_save_execution_plans.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Display the Estimated Execution Plan",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/display_the_estimated_execution_plan.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Display an actual execution plan",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/display_an_actual_execution_plan.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Save an Execution Plan in XML Format",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/save_an_execution_plan_in_xml_format.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Compare execution plans",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/compare_execution_plans.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Analyze an actual execution plan",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/analyze_an_actual_execution_plan.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "07_Monitoring_and_Troubleshooting/Extended_Events": [
+   {
+    "title": "Extended Events overview",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/extended_events/_index.md",
+    "type": "overview",
+    "parts": 8
+   },
+   {
+    "title": "Extended Events packages",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/sql_server_extended_events_packages.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Extended Events targets",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/targets_for_extended_events_in_sql_server/_index.md",
+    "type": "concept-article",
+    "parts": 10
+   },
+   {
+    "title": "Event Tracing for Windows target",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/event_tracing_for_windows_target.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Extended Events engine",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/sql_server_extended_events_engine.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Extended Events sessions",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/sql_server_extended_events_sessions.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "View the Extended Events Equivalents to SQL Trace Event Classes",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/view_the_extended_events_equivalents_to_sql_t.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Extended Events Tools",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/extended_events_tools.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Quickstart: Extended Events",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/quick_start_extended_events_in_sql_server/_index.md",
+    "type": "quickstart",
+    "parts": 8
+   },
+   {
+    "title": "View event data in SQL Server Management Studio",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/advanced_viewing_of_target_data_from_extended/_index.md",
+    "type": "tutorial",
+    "parts": 2
+   },
+   {
+    "title": "Convert an Existing SQL Trace Script to an Extended Events Session",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/convert_an_existing_sql_trace_script_to_an_ex/_index.md",
+    "type": "tutorial",
+    "parts": 4
+   },
+   {
+    "title": "Manage Event Sessions in the Object Explorer",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/manage_event_sessions_in_the_object_explorer.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "Alter an Extended Events Session",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/alter_an_extended_events_session.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "SELECTs and JOINs From System Views for Extended Events",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/selects_and_joins_from_system_views_for_exten/_index.md",
+    "type": "tutorial",
+    "parts": 9
+   },
+   {
+    "title": "Determine Which Queries Are Holding Locks",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/determine_which_queries_are_holding_locks.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "Find the Objects That Have the Most Locks Taken on Them",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/find_the_objects_that_have_the_most_locks_tak.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "Monitor System Activity Using Extended Events",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/monitor_system_activity_using_extended_events.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "Use the SSMS XEvent Profiler",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/use_the_ssms_xe_profiler.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "Use the system_health session",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/use_the_system_health_session.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "Use the PowerShell Provider for Extended Events",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/use_the_powershell_provider_for_extended_even.md",
+    "type": "tutorial",
+    "parts": 1
+   },
+   {
+    "title": "System objects that support Extended Events",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/xevents_references_system_objects.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "03_Statistics_and_Cardinality/Cardinality_Estimator": [
+   {
+    "title": "Persisted statistics for readable secondary replicas",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Cardinality_Estimator/persisted_stats_secondary_replicas.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Cardinality Estimation (SQL Server)",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Cardinality_Estimator/cardinality_estimation_sql_server/_index.md",
+    "type": "concept-article",
+    "parts": 8
+   },
+   {
+    "title": "Cardinality estimation (CE) feedback",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Cardinality_Estimator/intelligent_query_processing_cardinality_esti/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   }
+  ],
+  "04_Query_Processing/Automatic_Tuning": [
+   {
+    "title": "Automatic tuning",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Automatic_Tuning/automatic_tuning/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   }
+  ],
+  "04_Query_Processing/Intelligent_Query_Processing": [
+   {
+    "title": "Intelligent query processing in SQL databases",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/intelligent_query_processing/_index.md",
+    "type": "concept-article",
+    "parts": 7
+   },
+   {
+    "title": "Intelligent query processing features in detail",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/intelligent_query_processing_details/_index.md",
+    "type": "concept-article",
+    "parts": 8
+   },
+   {
+    "title": "Memory grant feedback",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/intelligent_query_processing_memory_grant_fee/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Degree of parallelism (DOP) feedback",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/intelligent_query_processing_degree_paralleli.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Cardinality estimation (CE) feedback for expressions",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/intelligent_query_processing_ce_feedback_for/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   }
+  ],
+  "04_Query_Processing/Parameter_Sensitivity": [
+   {
+    "title": "Optional parameter plan optimization (OPPO)",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Parameter_Sensitivity/optional_parameter_optimization/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Parameter Sensitive Plan optimization",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Parameter_Sensitivity/parameter_sensitive_plan_optimization/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   }
+  ],
+  "04_Query_Processing/Database_Engine_Tuning_Advisor": [
+   {
+    "title": "Database Engine Tuning Advisor",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Database_Engine_Tuning_Advisor/database_engine_tuning_advisor/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Start and use the Database Engine Tuning Advisor",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Database_Engine_Tuning_Advisor/start_and_use_the_database_engine_tuning_advi/_index.md",
+    "type": "quickstart",
+    "parts": 7
+   },
+   {
+    "title": "Reduce the Production Server Tuning Load",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Database_Engine_Tuning_Advisor/reduce_the_production_server_tuning_load.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Performance Improvements using Database Engine Tuning Advisor (DTA) recommendations",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Database_Engine_Tuning_Advisor/performance_improvements_using_dta_recommenda.md",
+    "type": "best-practice",
+    "parts": 1
+   },
+   {
+    "title": "View and Work with the Output from the Database Engine Tuning Advisor (DTA)",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Database_Engine_Tuning_Advisor/view_and_work_with_the_output_from_the_databa/_index.md",
+    "type": "how-to",
+    "parts": 5
+   },
+   {
+    "title": "Columnstore index recommendations in Database Engine Tuning Advisor (DTA)",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Database_Engine_Tuning_Advisor/columnstore_index_recommendations_in_database.md",
+    "type": "best-practice",
+    "parts": 1
+   }
+  ],
+  "01_Architecture_and_Storage/In-Memory_OLTP": [
+   {
+    "title": "In-Memory OLTP overview and usage scenarios",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/overview_and_usage_scenarios/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Introduction to Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/introduction_to_memory_optimized_tables/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "Hardware considerations for In-Memory OLTP in SQL Server",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/blog_hardware_in_memory_oltp.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Comparing Disk-Based Table Storage to Memory-Optimized Table Storage",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/comparing_disk_based_table_storage_to_memory.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Memory Optimization Advisor",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/memory_optimization_advisor.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Native Compilation Advisor",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/native_compilation_advisor.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Configuring Storage for Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/configuring_storage_for_memory_optimized_tabl.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Migrating Triggers",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/migrating_triggers.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Natively Compiled Stored Procedures and Execution Set Options",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/natively_compiled_stored_procedures_and_execu.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Native compilation of tables and stored procedures",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/native_compilation_of_tables_and_stored_proce/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Atomic Blocks in Native Procedures",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/atomic_blocks_in_native_procedures.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Scalar User-Defined Functions for In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/scalar_user_defined_functions_for_in_memory_o.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Accessing Memory-Optimized Tables Using Interpreted Transact-SQL",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/accessing_memory_optimized_tables_using_inter.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "The memory-optimized filegroup",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/the_memory_optimized_filegroup.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Memory-optimized container and filegroup removal",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/memory_optimized_container_filegroup_removal.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Backing Up a Database with Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/backing_up_a_database_with_memory_optimized_t.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Checkpoint Operation for Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/checkpoint_operation_for_memory_optimized_tab.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "High Availability Support for In-Memory OLTP databases",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/high_availability_support_for_in_memory_oltp.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Scalability",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/scalability.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Implementing IDENTITY in a Memory-Optimized Table",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/implementing_identity_in_a_memory_optimized_t.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "SQL Server In-Memory OLTP internals",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/sql_server_in_memory_oltp_internals_download.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Create and manage storage for memory-optimized objects",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/creating_and_managing_storage_for_memory_opti.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Durability for memory-optimized tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/durability_for_memory_optimized_tables/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "In-Memory OLTP Garbage Collection",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/in_memory_oltp_garbage_collection.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Transact-SQL Support for In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/transact_sql_support_for_in_memory_oltp.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Supported Features for Natively Compiled T-SQL Modules",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/supported_features_for_natively_compiled_t_sq/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Supported DDL for Natively Compiled T-SQL modules",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/supported_ddl_for_natively_compiled_t_sql_mod.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Defining Durability for Memory-Optimized Objects",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/defining_durability_for_memory_optimized_obje.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "SQL Server Integration Services Support for In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/sql_server_integration_services_support_for_i.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Application-Level Partitioning",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/application_level_partitioning.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Calling Natively Compiled Stored Procedures from Data Access Applications",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/calling_natively_compiled_stored_procedures_f/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Application pattern for partitioning memory-optimized tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/application_pattern_for_partitioning_memory_o/_index.md",
+    "type": "concept-article",
+    "parts": 2
+   },
+   {
+    "title": "Creating Natively Compiled Stored Procedures",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/creating_natively_compiled_stored_procedures.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Create and Access Tables in TempDB from Stored Procedures",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/create_and_access_tables_in_tempdb_from_store.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Cross-Database Queries",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/cross_database_queries.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Simulate an IF-WHILE EXISTS statement in a natively compiled module",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/simulating_an_if_while_exists_statement_in_a.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Implementing SQL_VARIANT in a Memory-Optimized Table",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/implementing_sql_variant_in_a_memory_optimize.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Transactions with memory-optimized tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/transactions_with_memory_optimized_tables/_index.md",
+    "type": "concept-article",
+    "parts": 6
+   },
+   {
+    "title": "Piecemeal Restore of Databases With Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/piecemeal_restore_of_databases_with_memory_op.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Statistics for Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/statistics_for_memory_optimized_tables.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Faster temp table and table variable by using memory optimization",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/faster_temp_table_and_table_variable_by_using/_index.md",
+    "type": "concept-article",
+    "parts": 7
+   },
+   {
+    "title": "SQL Server Management Studio Support for In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/sql_server_management_studio_support_for_in_m/_index.md",
+    "type": "concept-article",
+    "parts": 2
+   },
+   {
+    "title": "Monitor and troubleshoot memory usage with in-memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/monitor_and_troubleshoot_memory_usage/_index.md",
+    "type": "tutorial",
+    "parts": 3
+   },
+   {
+    "title": "Survey of Initial Areas in In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/survey_of_initial_areas_in_in_memory_oltp/_index.md",
+    "type": "how-to",
+    "parts": 11
+   },
+   {
+    "title": "Plan your adoption of In-Memory OLTP Features in SQL Server",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/plan_your_adoption_of_in_memory_oltp_features/_index.md",
+    "type": "how-to",
+    "parts": 6
+   },
+   {
+    "title": "Requirements for using memory-optimized tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/requirements_for_using_memory_optimized_table.md",
+    "type": "checklist",
+    "parts": 1
+   },
+   {
+    "title": "Determine if a table or stored procedure should be ported to In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/determining_if_a_table_or_stored_procedure_sh/_index.md",
+    "type": "how-to",
+    "parts": 2
+   },
+   {
+    "title": "Table and row size in memory-optimized tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/table_and_row_size_in_memory_optimized_tables/_index.md",
+    "type": "how-to",
+    "parts": 3
+   },
+   {
+    "title": "Estimate Memory Requirements for Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/estimate_memory_requirements_for_memory_optim/_index.md",
+    "type": "how-to",
+    "parts": 3
+   },
+   {
+    "title": "Best Practices for Calling Natively Compiled Stored Procedures",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/best_practices_for_calling_natively_compiled.md",
+    "type": "best-practice",
+    "parts": 1
+   },
+   {
+    "title": "Restore and recovery of memory-optimized tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/restore_and_recovery_of_memory_optimized_tabl.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "A Guide to Query Processing for Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/a_guide_to_query_processing_for_memory_optimi/_index.md",
+    "type": "how-to",
+    "parts": 5
+   },
+   {
+    "title": "Transact-SQL Constructs Not Supported by In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/transact_sql_constructs_not_supported_by_in_m/_index.md",
+    "type": "error-reference",
+    "parts": 5
+   },
+   {
+    "title": "Creating a Memory-Optimized Table and a Natively Compiled Stored Procedure",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/creating_a_memory_optimized_table_and_a_nativ/_index.md",
+    "type": "sample",
+    "parts": 2
+   },
+   {
+    "title": "Demonstration: Performance Improvement of In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/demonstration_performance_improvement_of_in_m.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Sample database for in-memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/sample_database_for_in_memory_oltp/_index.md",
+    "type": "how-to",
+    "parts": 9
+   },
+   {
+    "title": "Implementing MERGE Functionality in a Natively Compiled Stored Procedure",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/implementing_merge_functionality_in_a_nativel.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Altering Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/altering_memory_optimized_tables.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Altering Natively Compiled T-SQL Modules",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/altering_natively_compiled_t_sql_modules.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Implementing a CASE Expression in a Natively Compiled Stored Procedure",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/implementing_a_case_expression_in_a_natively.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Resolve Out Of Memory issues",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/resolve_out_of_memory_issues/_index.md",
+    "type": "how-to",
+    "parts": 5
+   },
+   {
+    "title": "How to create In-Memory OLTP App Control and managed installer policies",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/create_in_memory_oltp_app_control_managed_ins/_index.md",
+    "type": "how-to",
+    "parts": 8
+   },
+   {
+    "title": "Bind a Database with Memory-Optimized Tables to a Resource Pool",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/bind_a_database_with_memory_optimized_tables/_index.md",
+    "type": "how-to",
+    "parts": 5
+   },
+   {
+    "title": "Restore a Database and Bind it to a Resource Pool",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/restore_a_database_and_bind_it_to_a_resource.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Monitoring Performance of Natively Compiled Stored Procedures",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/monitoring_performance_of_natively_compiled_s.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "PowerShell Cmdlet for Migration Evaluation",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/powershell_cmdlet_for_migration_evaluation.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Unsupported SQL Server Features for In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/unsupported_sql_server_features_for_in_memory.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "Supported data types for In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/supported_data_types_for_in_memory_oltp.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "SQL Server Management Objects Support for In-Memory OLTP",
+    "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/sql_server_management_objects_support_for_in.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "02_Indexing/Memory_Optimized_Indexes": [
+   {
+    "title": "Indexes on Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/02_Indexing/Memory_Optimized_Indexes/indexes_for_memory_optimized_tables/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Troubleshooting Hash Indexes for Memory-Optimized Tables",
+    "path": "TOOLS/SQL_Server/02_Indexing/Memory_Optimized_Indexes/hash_indexes_for_memory_optimized_tables/_index.md",
+    "type": "troubleshooting-general",
+    "parts": 3
+   }
+  ],
+  "04_Query_Processing/Query_Design": [
+   {
+    "title": "Implementing UPDATE with FROM or Subqueries",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Design/implementing_update_with_from_or_subqueries.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Subqueries (SQL Server)",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Design/subqueries/_index.md",
+    "type": "concept-article",
+    "parts": 16
+   }
+  ],
+  "02_Indexing/Partitioned_Indexes": [
+   {
+    "title": "Partitioned tables and indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/partitioned_tables_and_indexes/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Create partitioned tables and indexes",
+    "path": "TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/create_partitioned_tables_and_indexes/_index.md",
+    "type": "how-to",
+    "parts": 6
+   },
+   {
+    "title": "Modify a partition function",
+    "path": "TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/modify_a_partition_function.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Modify a partition scheme",
+    "path": "TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/modify_a_partition_scheme.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Manage Partition Wizard",
+    "path": "TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/manage_partition_wizard_f1_help/_index.md",
+    "type": "reference",
+    "parts": 7
+   }
+  ],
+  "04_Query_Processing/Plan_Guides": [
+   {
+    "title": "Plan Guides",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/plan_guides/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "Apply a Fixed Query Plan to a Plan Guide",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/apply_a_fixed_query_plan_to_a_plan_guide.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Attach Query Hints to a Plan Guide",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/attach_query_hints_to_a_plan_guide.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Create a New Plan Guide",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/create_a_new_plan_guide.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Create a Plan Guide for Parameterized Queries",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/create_a_plan_guide_for_parameterized_queries.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Specify query parameterization behavior by using plan guides",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/specify_query_parameterization_behavior_by_us.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Delete a Plan Guide",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/delete_a_plan_guide.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Enable or Disable a Plan Guide",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/enable_or_disable_a_plan_guide.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "View Plan Guide Properties",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/view_plan_guide_properties.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Use SQL Server Profiler to create and test plan guides",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/use_sql_server_profiler_to_create_and_test_pl.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Validate plan guides after upgrade",
+    "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/validate_plan_guides_after_upgrade.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "08_Operations/Resource_Governor": [
+   {
+    "title": "Resource governor",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor/_index.md",
+    "type": "concept-article",
+    "parts": 4
+   },
+   {
+    "title": "Resource governor resource pool",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor_resource_pool/_index.md",
+    "type": "concept-article",
+    "parts": 3
+   },
+   {
+    "title": "Resource governor workload group",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor_workload_group.md",
+    "type": "concept-article",
+    "parts": 1
+   },
+   {
+    "title": "Resource governor classifier function",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor_classifier_function/_index.md",
+    "type": "concept-article",
+    "parts": 2
+   },
+   {
+    "title": "Tempdb space resource governance",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/tempdb_space_resource_governance/_index.md",
+    "type": "concept-article",
+    "parts": 5
+   },
+   {
+    "title": "Tutorial: Resource governor configuration examples and best practices",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor_walkthrough/_index.md",
+    "type": "tutorial",
+    "parts": 6
+   },
+   {
+    "title": "Tutorial: Examples to configure tempdb space resource governance",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/tempdb_space_resource_governance_walkthrough/_index.md",
+    "type": "tutorial",
+    "parts": 4
+   },
+   {
+    "title": "Enable resource governor",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/enable_resource_governor.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Disable resource governor",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/disable_resource_governor.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Configure resource governor using a template",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/configure_resource_governor_using_a_template.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "View and modify resource governor properties",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/view_resource_governor_properties.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Create a resource pool",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/create_a_resource_pool.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Change resource pool settings",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/change_resource_pool_settings.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Delete a resource pool",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/delete_a_resource_pool.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Create a workload group",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/create_a_workload_group.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Change workload group settings",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/change_workload_group_settings.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Move a workload group",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/move_a_workload_group.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Delete a workload group",
+    "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/delete_a_workload_group.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "03_Statistics_and_Cardinality/Statistics_Objects": [
+   {
+    "title": "Statistics",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Statistics_Objects/statistics/_index.md",
+    "type": "concept-article",
+    "parts": 11
+   },
+   {
+    "title": "Create statistics",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Statistics_Objects/create_statistics.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "View Statistics Properties",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Statistics_Objects/view_statistics_properties/_index.md",
+    "type": "how-to",
+    "parts": 2
+   }
+  ],
+  "03_Statistics_and_Cardinality/Statistics_Maintenance": [
+   {
+    "title": "Modify Statistics",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Statistics_Maintenance/modify_statistics.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Delete Statistics",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Statistics_Maintenance/delete_statistics.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Rename Statistics",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Statistics_Maintenance/rename_statistics.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Update statistics",
+    "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Statistics_Maintenance/update_statistics.md",
+    "type": "how-to",
+    "parts": 1
+   }
+  ],
+  "08_Operations/Security": [
+   {
+    "title": "Enable automatic digest storage",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/ledger_how_to_enable_automatic_digest_storage.md",
+    "type": "how-to",
+    "parts": 1
+   },
+   {
+    "title": "Digest management",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/ledger_digest_management/_index.md",
+    "type": "how-to",
+    "parts": 2
+   },
+   {
+    "title": "BACKUP MASTER KEY (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/backup_master_key_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "BACKUP SYMMETRIC KEY (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/backup_symmetric_key_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "RESTORE MASTER KEY (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/restore_master_key_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "RESTORE SYMMETRIC KEY (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/restore_symmetric_key_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "CREATE CREDENTIAL (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/create_credential_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 4
+   },
+   {
+    "title": "CREATE DATABASE SCOPED CREDENTIAL (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/create_database_scoped_credential_transact_sq/_index.md",
+    "type": "reference",
+    "parts": 3
+   },
+   {
+    "title": "ADD SIGNATURE (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/08_Operations/Security/add_signature_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 4
+   }
+  ],
+  "08_Operations/Installation_and_Configuration": [
+   {
+    "title": "Database operations",
+    "path": "TOOLS/SQL_Server/08_Operations/Installation_and_Configuration/mssql_database_operations/_index.md",
+    "type": "overview",
+    "parts": 6
+   },
+   {
+    "title": "CREATE DATABASE",
+    "path": "TOOLS/SQL_Server/08_Operations/Installation_and_Configuration/create_database_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 20
+   }
+  ],
+  "07_Monitoring_and_Troubleshooting/System_Objects_Reference": [
+   {
+    "title": "FILESTREAM and FileTable catalog views (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/filestream_and_filetable_catalog_views_transa.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.database_filestream_options (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sys_database_filestream_options_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.filetable_system_defined_objects (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sys_filetable_system_defined_objects_transact.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.filetables (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sys_filetables_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "FILESTREAM and FileTable Functions (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/filestream_and_filetable_functions_transact_s.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "FileTableRootPath (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/filetablerootpath_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "PathName (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/pathname_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.fn_xe_file_target_read_file (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sys_fn_xe_file_target_read_file_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 5
+   },
+   {
+    "title": "sys.fn_db_backup_file_snapshots (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sys_fn_db_backup_file_snapshots_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.fn_get_audit_file (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sys_fn_get_audit_file_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 7
+   },
+   {
+    "title": "sys.fn_get_audit_file_v2 (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sys_fn_get_audit_file_v2_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 7
+   },
+   {
+    "title": "sys.sp_invoke_external_rest_endpoint (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_invoke_external_rest_endpoint_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 11
+   },
+   {
+    "title": "sys.sp_tableoption (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_tableoption_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 3
+   },
+   {
+    "title": "FILESTREAM and FileTable system stored procedures (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/filestream_and_filetable_system_stored_proced.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.sp_filestream_force_garbage_collection (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/filestream_and_filetable_sp_filestream_force.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.sp_kill_filestream_non_transacted_handles (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/filestream_and_filetable_sp_kill_filestream_n.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "managed_backup.sp_backup_config_basic (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/managed_backup_sp_backup_config_basic_transac.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "sys.sp_addmergearticle (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_addmergearticle_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 5
+   },
+   {
+    "title": "sp_delete_backup_file_snapshot (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/snapshot_backup_sp_delete_backup_file_snapsho.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "02_Indexing/Special_Indexes": [
+   {
+    "title": "CREATE JSON INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_json_index_transact_sql/_index.md",
+    "type": "language-reference",
+    "parts": 4
+   },
+   {
+    "title": "ALTER FULLTEXT INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/alter_fulltext_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 5
+   },
+   {
+    "title": "ALTER INDEX (Selective XML Indexes)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/alter_index_selective_xml_indexes.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "CREATE FULLTEXT INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_fulltext_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 4
+   },
+   {
+    "title": "CREATE SELECTIVE XML INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_selective_xml_index_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "CREATE SPATIAL INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_spatial_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 5
+   },
+   {
+    "title": "CREATE VECTOR INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_vector_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 8
+   },
+   {
+    "title": "CREATE XML INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_xml_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 4
+   },
+   {
+    "title": "CREATE XML INDEX (Selective XML Indexes)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_xml_index_selective_xml_indexes.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "DROP FULLTEXT INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/drop_fulltext_index_transact_sql.md",
+    "type": "reference",
+    "parts": 1
+   },
+   {
+    "title": "DROP INDEX (Selective XML Indexes)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Special_Indexes/drop_index_selective_xml_indexes.md",
+    "type": "reference",
+    "parts": 1
+   }
+  ],
+  "02_Indexing/Index_DDL_Reference": [
+   {
+    "title": "ALTER INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_DDL_Reference/alter_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 13
+   },
+   {
+    "title": "ALTER TABLE index_option (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_DDL_Reference/alter_table_index_option_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 3
+   },
+   {
+    "title": "CREATE INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_DDL_Reference/create_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 16
+   },
+   {
+    "title": "DROP INDEX (Transact-SQL)",
+    "path": "TOOLS/SQL_Server/02_Indexing/Index_DDL_Reference/drop_index_transact_sql/_index.md",
+    "type": "reference",
+    "parts": 6
+   }
+  ]
+ },
+ "clusters": {
+  "Architecture": {
+   "title": "Architecture & internals",
+   "total": 20,
+   "core": [
+    {
+     "title": "SQL Server internals and architecture guides",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/sql_server_guides.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Ghost cleanup process guide",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Pages_and_Extents/ghost_row_cleanup_process_guide.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Index architecture and design guide",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/sql_server_index_design_guide/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Page and extent architecture guide",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Pages_and_Extents/pages_and_extents_architecture_guide/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Read data pages in the Database Engine",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Pages_and_Extents/reading_pages.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Write pages in the Database Engine",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Pages_and_Extents/writing_pages.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Post-migration validation and optimization guide",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Tuning_Methodology/post_migration_validation_and_optimization_gu/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Query processing architecture guide",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Optimizer/query_processing_architecture_guide/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "SQL Server I/O fundamentals",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/sql_server_storage_guide/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Security cache concepts",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/security_cache/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Thread and task architecture guide",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/thread_and_task_architecture_guide/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "SQL Server transaction log architecture and management guide",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Transaction_Log_and_Recovery/sql_server_transaction_log_architecture_and_m/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Transaction locking and row versioning guide",
+     "path": "TOOLS/SQL_Server/05_Concurrency/Isolation_and_Row_Versioning/sql_server_transaction_locking_and_row_versio/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Optimized locking",
+     "path": "TOOLS/SQL_Server/05_Concurrency/Optimized_Locking/optimized_locking/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Deadlocks guide",
+     "path": "TOOLS/SQL_Server/05_Concurrency/Deadlocks/sql_server_deadlocks_guide/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Memory management architecture guide",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/memory_management_architecture_guide/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Trace the network authentication process to the Database Engine",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/database_engine_connection_open_network_trace.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Trace the network connection close sequence on the Database Engine",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Engine_Architecture/database_engine_connection_close_network_trac.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Diagnose and resolve latch contention on SQL Server",
+     "path": "TOOLS/SQL_Server/05_Concurrency/Latches/diagnose_resolve_latch_contention/_index.md",
+     "type": "troubleshooting"
+    },
+    {
+     "title": "Diagnose and resolve spinlock contention on SQL Server",
+     "path": "TOOLS/SQL_Server/05_Concurrency/Latches/diagnose_resolve_spinlock_contention/_index.md",
+     "type": "troubleshooting"
+    }
+   ]
+  },
+  "Indexes": {
+   "title": "Indexes",
+   "total": 53,
+   "core": [
+    {
+     "title": "Indexes",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/indexes.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Heaps (tables without clustered indexes)",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/Heaps_and_Forwarded_Records/heaps_tables_without_clustered_indexes/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Clustered and nonclustered indexes",
+     "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/clustered_and_nonclustered_indexes_described.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Indexes on computed columns",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/indexes_on_computed_columns.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "SORT_IN_TEMPDB Option For Indexes",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/sort_in_tempdb_option_for_indexes/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Disk space requirements for index DDL operations",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/disk_space_requirements_for_index_ddl_operati.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Automatic index compaction",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/automatic_index_compaction/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "How online index operations work",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/how_online_index_operations_work/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Columnstore indexes: overview",
+     "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/columnstore_indexes_overview/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Columnstore indexes - data loading guidance",
+     "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Loading_Updates_and_Maintenance/columnstore_indexes_data_loading_guidance/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Columnstore indexes in data warehousing",
+     "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/columnstore_indexes_data_warehouse.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Performance tuning with ordered columnstore indexes",
+     "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/ordered_columnstore_indexes/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Get started with columnstore indexes for real-time operational analytics",
+     "path": "TOOLS/SQL_Server/02_Indexing/Columnstore/Columnstore_Architecture/get_started_with_columnstore_for_real_time_op/_index.md",
+     "type": "quickstart"
+    },
+    {
+     "title": "Create a clustered index",
+     "path": "TOOLS/SQL_Server/02_Indexing/Clustered_Indexes/create_clustered_indexes.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Create nonclustered indexes",
+     "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/create_nonclustered_indexes.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Create filtered indexes",
+     "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/Filtered_Indexes/create_filtered_indexes/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Create indexes with included columns",
+     "path": "TOOLS/SQL_Server/02_Indexing/Nonclustered_Indexes/Covering_and_Included_Columns/create_indexes_with_included_columns.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Disable indexes and constraints",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/disable_indexes_and_constraints.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Enable indexes and constraints",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/enable_indexes_and_constraints.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Set Index Options",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/set_index_options.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Tune nonclustered indexes with missing index suggestions",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/tune_nonclustered_missing_index_suggestions/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Optimize index maintenance to improve query performance and reduce resource consumption",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/reorganize_and_rebuild_indexes/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Specify fill factor for an index",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/B-Tree_Structure/Page_Splits_and_Fill_Factor/specify_fill_factor_for_an_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Perform index operations online",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/perform_index_operations_online.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Configure parallel index operations",
+     "path": "TOOLS/SQL_Server/02_Indexing/Index_Maintenance/configure_parallel_index_operations.md",
+     "type": "how-to"
+    }
+   ]
+  },
+  "Query_Performance": {
+   "title": "Query performance & tuning",
+   "total": 199,
+   "core": [
+    {
+     "title": "Extended Events overview",
+     "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/extended_events/_index.md",
+     "type": "overview"
+    },
+    {
+     "title": "Monitor and Tune for Performance",
+     "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/monitor_and_tune_for_performance.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Performance monitoring and tuning tools",
+     "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Performance_Monitoring/performance_monitoring_and_tuning_tools/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Monitor performance by using the Query Store",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/monitoring_performance_by_using_the_query_sto/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Query Store for readable secondary replicas (preview)",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/query_store_for_secondary_replicas/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Cardinality Estimation (SQL Server)",
+     "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Cardinality_Estimator/cardinality_estimation_sql_server/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Intelligent query processing in SQL databases",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/intelligent_query_processing/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Intelligent query processing features in detail",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/intelligent_query_processing_details/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Database Engine Tuning Advisor",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Database_Engine_Tuning_Advisor/database_engine_tuning_advisor/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Logical and physical showplan operator reference",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/showplan_logical_and_physical_operators_refer/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "In-Memory OLTP overview and usage scenarios",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/overview_and_usage_scenarios/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Introduction to Memory-Optimized Tables",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/introduction_to_memory_optimized_tables/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Partitioned tables and indexes",
+     "path": "TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/partitioned_tables_and_indexes/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Plan Guides",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Plan_Guides/plan_guides/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Query Store hints",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Query_Store/query_store_hints/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Resource governor",
+     "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Resource governor resource pool",
+     "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor_resource_pool/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Resource governor workload group",
+     "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor_workload_group.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Statistics",
+     "path": "TOOLS/SQL_Server/03_Statistics_and_Cardinality/Statistics_Objects/statistics/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Joins (SQL Server)",
+     "path": "TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/joins/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Quickstart: Extended Events",
+     "path": "TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Extended_Events/quick_start_extended_events_in_sql_server/_index.md",
+     "type": "quickstart"
+    },
+    {
+     "title": "Tutorial: Resource governor configuration examples and best practices",
+     "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/resource_governor_walkthrough/_index.md",
+     "type": "tutorial"
+    },
+    {
+     "title": "A Guide to Query Processing for Memory-Optimized Tables",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/a_guide_to_query_processing_for_memory_optimi/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Sample database for in-memory OLTP",
+     "path": "TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/sample_database_for_in_memory_oltp/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Enable resource governor",
+     "path": "TOOLS/SQL_Server/08_Operations/Resource_Governor/enable_resource_governor.md",
+     "type": "how-to"
+    }
+   ]
+  },
+  "Blob_Storage": {
+   "title": "Azure Blob & BLOB storage with SQL Server",
+   "total": 156,
+   "core": [
+    {
+     "title": "PolyBase overview",
+     "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/overview/_index.md",
+     "type": "overview"
+    },
+    {
+     "title": "Back up and restore SQL Server databases",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/back_up_and_restore_of_sql_server_databases/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "SQL Server backup and restore with Azure Blob Storage",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_backup_and_restore_with_microsoft.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "SQL Server backup to URL for Azure Blob Storage",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_backup_to_url/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "SQL Server back up to URL for S3-compatible object storage",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_backup_to_url_s3_compatible_object/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "SQL Server managed backup to Microsoft Azure",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/sql_server_managed_backup_to_microsoft_azure/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "File-snapshot backups for database files in Azure",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/file_snapshot_backups_for_database_files_in_a/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Copy-only backups",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/copy_only_backups_sql_server.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Backup Devices (SQL Server)",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/backup_devices_sql_server/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Binary Large Object (Blob) Data (SQL Server)",
+     "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/binary_large_object_blob_data_sql_server.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "FILESTREAM (SQL Server)",
+     "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filestream_sql_server/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "FileTables (SQL Server)",
+     "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/filetables_sql_server.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Access FILESTREAM Data with OpenSqlFilestream",
+     "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/access_filestream_data_with_opensqlfilestream.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "Use BULK INSERT or OPENROWSET(BULK...) to import data to SQL Server",
+     "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/import_bulk_data_by_using_bulk_insert_or_open/_index.md",
+     "type": "concept-article"
+    },
+    {
+     "title": "PolyBase Transact-SQL reference",
+     "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_t_sql_objects.md",
+     "type": "tutorial"
+    },
+    {
+     "title": "Tutorial: Use Azure Blob Storage with SQL Server",
+     "path": "TOOLS/SQL_Server/08_Operations/Azure_and_Hybrid/tutorial_use_azure_blob_storage_service_with/_index.md",
+     "type": "tutorial"
+    },
+    {
+     "title": "Create a full database backup",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/create_a_full_database_backup_sql_server/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Restore a Database Backup Using SSMS",
+     "path": "TOOLS/SQL_Server/08_Operations/Backup_and_Restore/restore_a_database_backup_using_ssms/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Enable and configure FILESTREAM",
+     "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/enable_and_configure_filestream.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Create a FILESTREAM-Enabled Database",
+     "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/create_a_filestream_enabled_database.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Work with directories and paths in FileTables",
+     "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/work_with_directories_and_paths_in_filetables.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Manage FileTables",
+     "path": "TOOLS/SQL_Server/08_Operations/FILESTREAM_FileTable_and_BLOB/manage_filetables/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Examples of bulk import and export of XML documents (SQL Server)",
+     "path": "TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/examples_of_bulk_import_and_export_of_xml_doc.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Configure PolyBase to access external data in Hadoop",
+     "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_hadoop/_index.md",
+     "type": "how-to"
+    },
+    {
+     "title": "Configure PolyBase to access external data in S3-compatible object storage",
+     "path": "TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/polybase_configure_s3_compatible/_index.md",
+     "type": "how-to"
+    }
+   ]
+  }
+ }
+}

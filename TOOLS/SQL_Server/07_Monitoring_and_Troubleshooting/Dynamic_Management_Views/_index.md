@@ -212,3 +212,12 @@ ORDER BY avg_read_ms DESC;
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Where to Go Next › Launching SQL Server Management Studio
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Views › Creating Views
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Use DMVs to Determine Usage Statistics and Performance of Views](<use_dmvs_determine_usage_performance_views.md>)
+- [FILESTREAM and FileTable dynamic management views (Transact-SQL)](<filestream_and_filetable_dynamic_management_v.md>)
+- [sys.dm_filestream_file_io_handles (Transact-SQL)](<sys_dm_filestream_file_io_handles_transact_sq.md>)
+- [sys.dm_filestream_file_io_requests (Transact-SQL)](<sys_dm_filestream_file_io_requests_transact_s.md>)
+- [sys.dm_filestream_non_transacted_handles (Transact-SQL)](<sys_dm_filestream_non_transacted_handles_tran.md>)

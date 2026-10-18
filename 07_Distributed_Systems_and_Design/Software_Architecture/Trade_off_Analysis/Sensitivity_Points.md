@@ -27,9 +27,9 @@ tools: []
 
 ## Related concepts
 
-- [Org-wide Lineage and PII Tracking](<../../System_Design/System_Design_Core/Read-through_and_Write-behind_Caching/Org-wide_Lineage_and_PII_Tracking.md>) *(System Design Core)*
-- [Design Pattern Governance](<../../System_Design/Low_Level_Design/Over-engineering_vs_Simplicity/Design_Pattern_Governance.md>) *(Low Level Design)*
 - [Backpressure and Load Shedding](<../../System_Design/High_Level_Design/Backpressure_and_Load_Shedding.md>) *(High Level Design)*
 - [Fan-out Trade-offs](<../../System_Design/High_Level_Design/Fan-out_Trade-offs.md>) *(High Level Design)*
 - [Graceful Degradation in Streaming](<../../../03_Big_Data_and_Streaming/Streaming_and_Messaging/Streaming_Architecture/Provisional_and_Final_Results/Graceful_Degradation_in_Streaming.md>) *(Streaming Architecture)*
+- [Org-wide Lineage and PII Tracking](<../../System_Design/System_Design_Core/Read-through_and_Write-behind_Caching/Org-wide_Lineage_and_PII_Tracking.md>) *(System Design Core)*
+- [Design Pattern Governance](<../../System_Design/Low_Level_Design/Over-engineering_vs_Simplicity/Design_Pattern_Governance.md>) *(Low Level Design)*
 

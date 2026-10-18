@@ -171,3 +171,8 @@ FROM sys.indexes WHERE object_id = OBJECT_ID('dbo.C_GuidPK_IdCl');
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Syntax › Key Indexes
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Surrogate Key
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Create a clustered index](<create_clustered_indexes.md>)

@@ -161,3 +161,8 @@ How to read it:
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Identify Heaps
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Myth 8 Deleting Form Heaps Results in Unrecoverable Space › Myth 8: Deleting Form Heaps Results in Unrecoverable Space
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Heaps (tables without clustered indexes)](<heaps_tables_without_clustered_indexes/_index.md>) (4 sections)

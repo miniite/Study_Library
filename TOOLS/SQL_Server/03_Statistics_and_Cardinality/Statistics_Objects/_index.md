@@ -183,3 +183,10 @@ WHERE s.object_id = OBJECT_ID('Production.Product');
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Index Operational Stats Summary › Header Columns
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Row Statistics
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Statistics](<statistics/_index.md>) (11 sections)
+- [Create statistics](<create_statistics.md>)
+- [View Statistics Properties](<view_statistics_properties/_index.md>) (2 sections)

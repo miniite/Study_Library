@@ -188,9 +188,9 @@ SET GLOBAL innodb_print_all_deadlocks = ON;  -- log every deadlock to the error 
 
 ## Related concepts
 
+- [Unique Constraints for Dedup](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Unique_Constraints_for_Dedup.md>) *(SQL Fundamentals)*
 - [Lock Granularity](<../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Lock_Granularity.md>) *(DBMS Concepts)*
+- [Deadlocks and Lock Ordering](<../../PostgreSQL/PostgreSQL_Platform/Deadlocks_and_Lock_Ordering.md>) *(PostgreSQL Platform)*
 - [SKIP LOCKED Job Queues](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/SKIP_LOCKED_Job_Queues.md>) *(SQL Fundamentals)*
 - [Row Locks Two-phase Locking and Lock Footprint](<../../../01_Databases_and_SQL/Transactions_and_Concurrency/Locking/Row_Locks_Two-phase_Locking_and_Lock_Footprint.md>) *(Locking)*
-- [Unique Constraints for Dedup](<../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Unique_Constraints_for_Dedup.md>) *(SQL Fundamentals)*
-- [Deadlocks and Lock Ordering](<../../PostgreSQL/PostgreSQL_Platform/Deadlocks_and_Lock_Ordering.md>) *(PostgreSQL Platform)*
 

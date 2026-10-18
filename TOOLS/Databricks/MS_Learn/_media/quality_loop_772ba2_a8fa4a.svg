@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1192 166" width="1192" height="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" role="img">
+<defs>
+<marker id="aslate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+<marker id="aindigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6366F1"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="1191" height="165" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="16" y="16" width="140" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="12.5" fill="#0F172A"><tspan x="86.0" y="41.0">Trace</tspan><tspan x="86.0" y="57.0">your agent</tspan></text>
+<rect x="186" y="16" width="140" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="12.5" fill="#0F172A"><tspan x="256.0" y="41.0">Find</tspan><tspan x="256.0" y="57.0">an issue</tspan></text>
+<rect x="356" y="16" width="140" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="12.5" fill="#0F172A"><tspan x="426.0" y="41.0">Collect feedback</tspan><tspan x="426.0" y="57.0">&amp; curate a dataset</tspan></text>
+<rect x="526" y="16" width="140" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="12.5" fill="#0F172A"><tspan x="596.0" y="41.0">Write</tspan><tspan x="596.0" y="57.0">a scorer</tspan></text>
+<rect x="696" y="16" width="140" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="12.5" fill="#0F172A"><tspan x="766.0" y="41.0">Fix</tspan><tspan x="766.0" y="57.0">the agent</tspan></text>
+<rect x="866" y="16" width="140" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="12.5" fill="#0F172A"><tspan x="936.0" y="41.0">Evaluate</tspan><tspan x="936.0" y="57.0">the fix</tspan></text>
+<rect x="1036" y="16" width="140" height="58" rx="9" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="12.5" fill="#0F172A"><tspan x="1106.0" y="41.0">Monitor</tspan><tspan x="1106.0" y="57.0">production</tspan></text>
+<line x1="159" y1="45.0" x2="183" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+<line x1="329" y1="45.0" x2="353" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+<line x1="499" y1="45.0" x2="523" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+<line x1="669" y1="45.0" x2="693" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+<line x1="839" y1="45.0" x2="863" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+<line x1="1009" y1="45.0" x2="1033" y2="45.0" stroke="#475569" stroke-width="1.5" marker-end="url(#aslate)"/>
+<path d="M1106.0,74 V112 Q1106.0,120 1096.0,120 H266.0 Q256.0,120 256.0,112 V77" fill="none" stroke="#6366F1" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#aindigo)"/>
+<rect x="601.4" y="111" width="159.2" height="18" rx="4" fill="#F8FAFC"/>
+<text x="681.0" y="124" text-anchor="middle" font-size="11.5" fill="#6366F1">surfaces the next issue</text>
+</svg>

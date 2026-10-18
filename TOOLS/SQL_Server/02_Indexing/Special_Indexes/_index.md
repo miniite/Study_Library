@@ -161,3 +161,18 @@ What to check: plans for full-text show a *Remote Scan / Table Valued Function [
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Spatial Indexes
 - *Expert Performance Indexing in SQL Server* — Jason Strate, Grant Fritchey — Page Compression › LIKE Comparison
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [CREATE JSON INDEX (Transact-SQL)](<create_json_index_transact_sql/_index.md>) (4 sections)
+- [ALTER FULLTEXT INDEX (Transact-SQL)](<alter_fulltext_index_transact_sql/_index.md>) (5 sections)
+- [ALTER INDEX (Selective XML Indexes)](<alter_index_selective_xml_indexes.md>)
+- [CREATE FULLTEXT INDEX (Transact-SQL)](<create_fulltext_index_transact_sql/_index.md>) (4 sections)
+- [CREATE SELECTIVE XML INDEX (Transact-SQL)](<create_selective_xml_index_transact_sql.md>)
+- [CREATE SPATIAL INDEX (Transact-SQL)](<create_spatial_index_transact_sql/_index.md>) (5 sections)
+- [CREATE VECTOR INDEX (Transact-SQL)](<create_vector_index_transact_sql/_index.md>) (8 sections)
+- [CREATE XML INDEX (Transact-SQL)](<create_xml_index_transact_sql/_index.md>) (4 sections)
+- [CREATE XML INDEX (Selective XML Indexes)](<create_xml_index_selective_xml_indexes.md>)
+- [DROP FULLTEXT INDEX (Transact-SQL)](<drop_fulltext_index_transact_sql.md>)
+- [DROP INDEX (Selective XML Indexes)](<drop_index_selective_xml_indexes.md>)

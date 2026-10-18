@@ -161,3 +161,8 @@ Walkthrough: note that `SalesOrderID`, the clustering key, didn't need to be inc
 - *Beginning T-SQL* — Kathi Kellenberger, Lee Everest — Advanced WHERE Clauses › Using CONTAINS
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 8: Query Optimization and Performance Tuning › Identifying Expensive Operators
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Create indexes with included columns](<create_indexes_with_included_columns.md>)

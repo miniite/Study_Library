@@ -193,3 +193,9 @@ The first resource ensures the instance exists (does nothing if present). `Depen
 - *100 SQL Server Mistakes and How to Avoid Them* — Peter A. Carter — SQL Server installation › 8.9 #41 Thinking configuration management doesn't apply to SQL Server
 - *100 SQL Server Mistakes and How to Avoid Them* — Peter A. Carter — Availability › 13.2 #90 Failing to architect for the requirements
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Database operations](<mssql_database_operations/_index.md>) (6 sections)
+- [CREATE DATABASE](<create_database_transact_sql/_index.md>) (20 sections)

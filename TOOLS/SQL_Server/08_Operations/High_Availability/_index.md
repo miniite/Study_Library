@@ -152,3 +152,9 @@ Growing `log_send_queue_size` means potential data loss on failover (async) or s
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 12: Azure SQL and Synapse Integration › High Availability (HA) Architecture
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 12: Azure SQL and Synapse Integration › Business Continuity in Elastic Pools
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Use Remote Blob Store (RBS) with Always On availability groups](<remote_blob_store_rbs_and_always_on_availabil.md>)
+- [Use FILESTREAM and FileTable with Always On availability groups](<filestream_and_filetable_with_always_on_avail.md>)

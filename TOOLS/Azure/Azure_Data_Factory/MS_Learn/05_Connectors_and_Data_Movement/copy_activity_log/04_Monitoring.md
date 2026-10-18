@@ -1,0 +1,117 @@
+---
+id: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/05_Connectors_and_Data_Movement/copy_activity_log/04_Monitoring"
+level: 4
+type: "note"
+topic: "TOOLS/Azure/Azure_Data_Factory/MS_Learn/05_Connectors_and_Data_Movement"
+tools: ["Azure_Data_Factory"]
+source: "https://learn.microsoft.com/en-us/azure/data-factory/copy-activity-log"
+license: "Microsoft Learn docs (MicrosoftDocs/azure-docs), text CC BY 4.0; images (c) Microsoft - local personal study copy, rework before any sharing"
+---
+
+# Session log in a Copy activity - Monitoring
+
+[← Configuration with JSON](<03_Configuration_with_JSON.md>) · [overview ↑](<_index.md>) · section 4/4 of [Session log in a Copy activity](<_index.md>)
+
+<!-- explainer:start -->
+> **From Microsoft Learn (part 4/4)** - Learn how to enable session log in a Copy activity in Azure Data Factory.
+>
+> Imported 2026-10-17 from [https://learn.microsoft.com/en-us/azure/data-factory/copy-activity-log](https://learn.microsoft.com/en-us/azure/data-factory/copy-activity-log); content is Microsoft's text, restructured for study (includes expanded, long pages split, links re-pointed). Not rewritten - verify against the source before relying on it.
+<!-- explainer:end -->
+
+### Output from a Copy activity
+After the copy activity runs completely, you can see the path of log files from the output of each Copy activity run. You can find the log files from the path: `https://[your-blob-account].blob.core.windows.net/[logFilePath]/copyactivity-logs/[copy-activity-name]/[copy-activity-run-id]/[auto-generated-GUID].txt`.  The log files generated have the .txt extension and their data is in CSV format.
+
+```json
+"output": {
+            "dataRead": 695,
+            "dataWritten": 186,
+            "filesRead": 3,  
+            "filesWritten": 1, 
+            "filesSkipped": 2, 
+            "throughput": 297,
+            "logFilePath": "myfolder/a84bf8d4-233f-4216-8cb5-45962831cd1b/",
+            "dataConsistencyVerification": 
+           { 
+                "VerificationResult": "Verified", 
+                "InconsistentData": "Skipped" 
+           } 
+        }
+
+```
+
+> **Note**
+> When the `enableCopyActivityLog` property is set to `Enabled`, the log file names are system generated.
+
+### The schema of the log file
+
+The following table shows the schema of a log file.
+
+Column | Description 
+-------- | -----------  
+Timestamp | The timestamp when ADF reads, writes, or skips the object.
+Level | The log level of this item. It can be 'Warning' or "Info".
+OperationName | ADF Copy activity operational behavior on each object. It can be 'FileRead',' FileWrite', 'FileSkip', or 'TabularRowSkip'.
+OperationItem | The file names or skipped rows.
+Message | More information to show if the file has been read from source store, or written to the destination store. It can also be why the file or rows has being skipped.
+
+Here’s an example of a log file:
+```
+Timestamp, Level, OperationName, OperationItem, Message
+2020-10-19 08:39:13.6688152,Info,FileRead,"sample1.csv","Start to read file: {""Path"":""sample1.csv"",""ItemType"":""File"",""Size"":104857620,""LastModified"":""2020-10-19T08:22:31Z"",""ETag"":""\""0x8D874081F80C01A\"""",""ContentMD5"":""dGKVP8BVIy6AoTtKnt+aYQ=="",""ObjectName"":null}"
+2020-10-19 08:39:56.3190846, Warning, FileSkip, "sample1.csv", "File is skipped after read 548000000 bytes: ErrorCode=DataConsistencySourceDataChanged,'Type=Microsoft.DataTransfer.Common.Shared.HybridDeliveryException,Message=Source file 'sample1.csv' is changed by other clients during the copy activity run.,Source=,'." 
+2020-10-19 08:40:13.6688152,Info,FileRead,"sample2.csv","Start to read file: {""Path"":""sample2.csv"",""ItemType"":""File"",""Size"":104857620,""LastModified"":""2020-10-19T08:22:31Z"",""ETag"":""\""0x8D874081F80C01A\"""",""ContentMD5"":""dGKVP8BVIy6AoTtKnt+aYQ=="",""ObjectName"":null}"
+2020-10-19 08:40:13.9003981,Info,FileWrite,"sample2.csv","Start to write file from source file: sample2.csv."
+2020-10-19 08:45:17.6508407,Info,FileRead,"sample2.csv","Complete reading file successfully. "
+2020-10-19 08:45:28.7390083,Info,FileWrite,"sample2.csv","Complete writing file from source file: sample2.csv. File is successfully copied."
+```
+From the log file above, you can see sample1.csv has been skipped because it failed to be verified to be consistent between source and destination store. You can get more details about why sample1.csv becomes inconsistent is because it was being changed by other applications when ADF Copy activity is copying at the same time. You can also see sample2.csv has been successfully copied from source to destination store.
+
+You can use multiple analysis engines to further analyze the log files.  There are a few examples below to use SQL query to analyze the log file by importing csv log file to SQL database where the table name can be SessionLogDemo.  
+
+-   Give me the copied file list. 
+```sql
+select OperationItem from SessionLogDemo where Message like '%File is successfully copied%'
+```
+
+-   Give me the file list copied within a particular time range. 
+```sql
+select OperationItem from SessionLogDemo where TIMESTAMP >= '<start time>' and TIMESTAMP <= '<end time>' and Message like '%File is successfully copied%'
+```
+
+-   Give me a particular file with its copied time and metadata. 
+```sql
+select * from SessionLogDemo where OperationItem='<file name>'
+```
+
+-   Give me a list of files with their metadata copied within a time range. 
+```sql
+select * from SessionLogDemo where OperationName='FileRead' and Message like 'Start to read%' and OperationItem in (select OperationItem from SessionLogDemo where TIMESTAMP >= '<start time>' and TIMESTAMP <= '<end time>' and Message like '%File is successfully copied%')
+```
+
+-   Give me the skipped file list. 
+```sql
+select OperationItem from SessionLogDemo where OperationName='FileSkip'
+```
+
+-   Give me the reason why a particular file skipped. 
+```sql
+select TIMESTAMP, OperationItem, Message from SessionLogDemo where OperationName='FileSkip'
+```
+
+-   Give me the list of files skipped due to the same reason: "blob file doesn’t exist". 
+```sql
+select TIMESTAMP, OperationItem, Message from SessionLogDemo where OperationName='FileSkip' and Message like '%UserErrorSourceBlobNotExist%'
+```
+
+-   Give me the file name that requires the longest time to copy.
+```sql
+select top 1 OperationItem, CopyDuration=DATEDIFF(SECOND, min(TIMESTAMP), max(TIMESTAMP)) from SessionLogDemo group by OperationItem order by CopyDuration desc
+```
+
+## Related content
+
+See the other Copy Activity articles:
+
+- [Copy activity overview](<../copy_activity_overview/_index.md>)
+- [Copy activity fault tolerance](<../copy_activity_fault_tolerance/_index.md>)
+- [Copy activity data consistency](<../copy_activity_data_consistency/_index.md>)

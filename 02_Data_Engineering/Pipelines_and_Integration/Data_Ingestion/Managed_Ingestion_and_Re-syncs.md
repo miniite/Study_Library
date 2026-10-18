@@ -148,9 +148,9 @@ Truncate-and-load vs merge for a mid-size dimension changing ~5% daily: truncate
 
 - [End to End No Data Loss](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Data_Architecture/Tiered_Lake_Storage/End_to_End_No_Data_Loss.md>) *(Data Architecture)*
 - [Pipeline Design Patterns](<../Pipeline_Design/Pipeline_Design_Patterns.md>) *(Pipeline Design)*
+- [File and Table Formats for Features](<../Pipeline_Orchestration/File_and_Table_Formats_for_Features.md>) *(Pipeline Orchestration)*
 - [Orchestration vs Processing](<../Pipeline_Orchestration/Orchestration_vs_Processing/_index.md>) *(Pipeline Orchestration)*
 - [Airflow Architecture](<../../../TOOLS/Apache_Airflow/Airflow_Core/Airflow_Architecture.md>) *(Airflow Core)*
-- [File and Table Formats for Features](<../Pipeline_Orchestration/File_and_Table_Formats_for_Features.md>) *(Pipeline Orchestration)*
 
 ## References
 

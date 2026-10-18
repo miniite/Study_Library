@@ -156,3 +156,8 @@ Reading the result: an append-only table shows `pct_deleted` ≈ 0 and no small 
 - *Analytics Optimization with Columnstore Indexes in Microsoft SQL Server* — Edward Pollack — BatCh exeCution H XE UTION › CHAPTER 8
 - *Analytics Optimization with Columnstore Indexes in Microsoft SQL Server* — Edward Pollack — NoN-Clustered ColumNstore INdexes oN rowstore tables - LUSTERED COLUM STORE! DEXESO OWSTORE › Managing Hot, Warm, and Cold Transactional Data
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Columnstore indexes - data loading guidance](<columnstore_indexes_data_loading_guidance/_index.md>) (4 sections)

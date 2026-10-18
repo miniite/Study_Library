@@ -144,10 +144,10 @@ How to inspect: Spark UI → **Jobs** (three jobs), **Stages** (shuffle read/wri
 ## Related concepts
 
 - [Spark Executor Sizing](<../../../03_Big_Data_and_Streaming/Distributed_Processing/Big_Data_Processing/Spark_Executor_Sizing.md>) *(Big Data Processing)*
-- [Spark DataFrames and Lazy Evaluation](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Spark_DataFrames_and_Lazy_Evaluation.md>) *(Pipeline Orchestration)*
-- [Shuffle Partition Tuning](<../../../03_Big_Data_and_Streaming/Distributed_Processing/Big_Data_Processing/Shuffle_Partition_Tuning.md>) *(Big Data Processing)*
 - [Handling Poison Records](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Handling_Poison_Records.md>) *(Pipeline Orchestration)*
 - [Profiling Spark Stages](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Profiling_Spark_Stages.md>) *(Pipeline Orchestration)*
+- [Spark DataFrames and Lazy Evaluation](<../../../02_Data_Engineering/Pipelines_and_Integration/Pipeline_Orchestration/Spark_DataFrames_and_Lazy_Evaluation.md>) *(Pipeline Orchestration)*
+- [Shuffle Partition Tuning](<../../../03_Big_Data_and_Streaming/Distributed_Processing/Big_Data_Processing/Shuffle_Partition_Tuning.md>) *(Big Data Processing)*
 
 ## References
 

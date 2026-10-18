@@ -191,8 +191,8 @@ For Cosmos DB the same idea appears as 429 handling: clients must honor the retr
 
 ## Related concepts
 
-- [Cross-cloud Data Contracts](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Multi_Cloud_Data/Cross-cloud_Data_Contracts.md>) *(Multi Cloud Data)*
 - [Choosing a Database for the Workload](<../Database_Selection/Choosing_a_Database_for_the_Workload.md>) *(Database Selection)*
+- [Cross-cloud Data Contracts](<../../../04_Data_Architecture_and_Strategy/Architecture_Patterns/Multi_Cloud_Data/Cross-cloud_Data_Contracts.md>) *(Multi Cloud Data)*
 
 ## References
 

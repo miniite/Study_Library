@@ -209,8 +209,8 @@ FROM   mv_daily_sales s;
 
 - [Materialized View Refresh Correctness](<../Views/Materialized_View_Refresh_Correctness.md>) *(Views)*
 - [Materialized View Trade-offs](<../Views/Materialized_View_Trade-offs.md>) *(Views)*
-- [Index Strategy and Governance at Scale](<../../Query_Performance/Indexing/Index_Tuning_in_Practice/Index_Strategy_and_Governance_at_Scale.md>) *(Indexing)*
 - [Using Views Effectively](<../Views/Using_Views_Effectively.md>) *(Views)*
+- [Index Strategy and Governance at Scale](<../../Query_Performance/Indexing/Index_Tuning_in_Practice/Index_Strategy_and_Governance_at_Scale.md>) *(Indexing)*
 
 ## References
 

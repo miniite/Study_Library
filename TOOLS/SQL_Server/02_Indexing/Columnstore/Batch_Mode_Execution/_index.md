@@ -139,3 +139,8 @@ What to look at in the actual plans:
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 14: Unit Testing T-SQL with tSQLt › Running Multiple Tests and Test Suites
 - *Ultimate T-SQL for SQL Server* — Alula Mekonnen Kassa — Chapter 11: Automation with SSIS, SQL Agent, and PowerShell › Control Flow Tasks
 
+## Microsoft Learn pages in this topic
+
+Microsoft Learn documentation placed beside the lessons above (text restructured for study; verify against the source).
+
+- [Columnstore indexes - query performance](<columnstore_indexes_query_performance/_index.md>) (4 sections)

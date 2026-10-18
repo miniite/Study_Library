@@ -32,12 +32,12 @@ tools: ["AI_Coding_Assistants", "Python"]
 
 ## Related concepts
 
-- [Vector Normalization with NumPy](<../../../TOOLS/Python/Python_Language/Vector_Normalization_with_NumPy.md>) *(Python Language)*
-- [Data vs Model Improvements](<../../../11_AI_and_ML/Applied_ML/Computer_Vision/Data_vs_Model_Improvements.md>) *(Computer Vision)*
-- [Drift-triggered Retraining](<../../../TOOLS/Python/Python_Language/Python_Tail_Latency/Drift-triggered_Retraining.md>) *(Python Language)*
 - [Token Budgeting for RAG](<../../../TOOLS/Python/Python_Language/Token_Budgeting_for_RAG.md>) *(Python Language)*
 - [Offline Evaluation Harnesses](<../../../TOOLS/Python/Python_Language/Safe_User-authored_Configuration/Offline_Evaluation_Harnesses.md>) *(Python Language)*
 - [Streaming LLM Responses](<../../../TOOLS/Python/Python_Language/Streaming_LLM_Responses.md>) *(Python Language)*
+- [Performance Regression Gates](<../../../10_DevOps_and_Platform/Delivery/CI_CD/Performance_Regression_Gates.md>) *(CI CD)*
+- [Drift-triggered Retraining](<../../../TOOLS/Python/Python_Language/Python_Tail_Latency/Drift-triggered_Retraining.md>) *(Python Language)*
+- [Vector Normalization with NumPy](<../../../TOOLS/Python/Python_Language/Vector_Normalization_with_NumPy.md>) *(Python Language)*
 
 ## References
 
