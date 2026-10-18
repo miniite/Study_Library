@@ -82,6 +82,8 @@ Time travel works only while the needed data files still exist. `VACUUM` deletes
 - [ ] Recover from an accidental DELETE using history and restore.
 - [ ] Explain which settings bound time travel.
 - [ ] Say why it is not a backup.
+
+**Related note:** [Recovering a Delta Table After VACUUM](<../../03_Maintenance_and_Performance/VACUUM_and_Retention/Recovering_After_VACUUM.md>) — time travel fails once VACUUM has deleted the files.
 <!-- explainer:end -->
 
 ## References

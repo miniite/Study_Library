@@ -116,6 +116,8 @@ GDPR note: a logical `DELETE` does not erase data; the bytes remain in older fil
 - [ ] Set up a table to support 90-day time travel and name every property involved.
 - [ ] Describe what could go wrong with `RETAIN 0 HOURS` on a live table.
 - [ ] Read `DESCRIBE HISTORY` output and find how many files a vacuum deleted.
+
+**Related note:** [Recovering a Delta Table After VACUUM](<Recovering_After_VACUUM.md>) — what to do when time travel fails with `FileNotFoundException`.
 <!-- explainer:end -->
 
 ## References
