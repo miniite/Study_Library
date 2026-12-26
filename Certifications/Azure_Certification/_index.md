@@ -16,3 +16,4 @@ tools: ["Azure"]
 ## Exams
 
 - [AZ-900: Microsoft Azure Fundamentals](<AZ_900/_index.md>)
+- [DP-800: Developing AI-Enabled Database Solutions (SQL AI Developer)](<DP_800/_index.md>) - exam weights, skills measured, sample questions, exam-day guide, library cross-reference
