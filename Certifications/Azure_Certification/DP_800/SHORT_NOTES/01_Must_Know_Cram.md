@@ -102,3 +102,9 @@ What is the question asking for?
 ## 5. Exam facts
 
 ~60 questions, 100 minutes, pass 700/1000 (scaled), Microsoft Learn available with the timer running. Details: [exam overview](../01_Exam_Overview_Format_and_Scoring.md).
+
+## Three more pairs
+
+- `AI_GENERATE_EMBEDDINGS` makes embeddings; `PREDICT` scores a stored model.
+- Private endpoint adds a private path; disabling public access closes the public one.
+- Query Store hint changes the plan; no application change needed.

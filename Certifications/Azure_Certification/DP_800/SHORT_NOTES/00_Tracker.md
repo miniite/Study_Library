@@ -10,6 +10,8 @@
 | [Domain 3: AI capabilities](04_Domain3_AI.md) | 25-30 % |
 | [Self-test: missed questions](05_Self_Test_Missed.md) | answer first, then click to check |
 
+**Want the longer version?** [Detailed notes](../DETAILED_NOTES/00_Index.md)
+
 ## Map
 
 ```

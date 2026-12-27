@@ -274,3 +274,28 @@ SELECT JSON_VALUE(@response, '$.result.choices[0].message.content');
 | Endpoint call fails for a user | missing `EXECUTE ANY EXTERNAL ENDPOINT` |
 | Response too long or costly | fewer chunks, `max_tokens` |
 | Answers must respect row security | retrieve under the user's context so RLS applies |
+
+---
+
+## Extra points
+
+Fuller explanations: [models and embeddings](../DETAILED_NOTES/06_D3_Models_Embeddings.md) · [search and RAG](../DETAILED_NOTES/07_D3_Search_RAG.md)
+
+```
+AI_GENERATE_EMBEDDINGS ............ embeddings via external model
+sp_invoke_external_rest_endpoint .. chat completion / any REST API
+PREDICT ........................... score a model stored in the database
+```
+
+| Point | Remember |
+|---|---|
+| `text-embedding-3-small` / `large` | 1,536 / 3,072 default dimensions |
+| Change model or dimensions | re-embed everything |
+| `VECTOR_DISTANCE` in `ORDER BY` | exact, does not use the vector index |
+| Cosine distance 0 / 1 / 2 | same / unrelated / opposite |
+| REST `@timeout` | default 30 s, maximum 230 s |
+| REST return value | 0 success, else HTTP status |
+| 429 | rate limit: back off and retry |
+| Full-text `RANK` | ordering only, not a percentage |
+| RRF code | `1.0/(60+rank)`, not `1/…` |
+| Skip needless re-embedding | compare a hash of the source text |

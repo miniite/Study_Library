@@ -377,3 +377,32 @@ Copilot
 | Devices block local IDE | GitHub Codespaces |
 | Instruction to stop SQL injection | bind values as parameters |
 | Use one Fabric data agent only | Fabric MCP server, enable only that tool |
+
+---
+
+## Extra points
+
+Fuller explanations: [database objects](../DETAILED_NOTES/01_D1_Database_Objects.md) · [programmability and T-SQL](../DETAILED_NOTES/02_D1_Programmability_TSQL_AI_Tools.md)
+
+```
+Platform
+├── Azure SQL Database ........ PaaS, per database, serverless, Hyperscale
+├── Managed Instance .......... instance features (Agent, cross-database)
+├── SQL Server on VM .......... OS control
+└── Fabric SQL database ....... auto-mirrored to OneLake
+```
+
+| Point | Remember |
+|---|---|
+| `WITH NOCHECK` constraint | untrusted; fix with `WITH CHECK CHECK CONSTRAINT` |
+| `RANK` vs `DENSE_RANK` on 90, 90, 80 | 1,1,3 vs 1,1,2 |
+| Temporal `CONTAINED IN` | row opened **and** closed inside the range |
+| Recursive CTE limit | 100 by default; `MAXRECURSION 0` = none |
+| `NOT IN` with NULL | returns nothing; use `NOT EXISTS` |
+| Grouped indexed view | needs `COUNT_BIG(*)` |
+| Table-valued parameter | `READONLY` |
+| `XACT_STATE() = -1` | only rollback is possible |
+| `THROW;` | re-raises the original error |
+| Path missing: lax / strict | NULL / error |
+| `AS JSON` in `OPENJSON WITH` | needed to pass a nested array on |
+| Prompt injection | stored or user text must not act as instructions |

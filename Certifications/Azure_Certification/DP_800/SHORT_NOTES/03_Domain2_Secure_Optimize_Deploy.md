@@ -351,3 +351,35 @@ CDC is not available on Basic or S0-S2.
 | Before and after values, app unchanged | CDC |
 | Function fires on table changes | enable change tracking on database and table |
 | App Insights data in a workspace and exported | workspace-based App Insights + diagnostic setting |
+
+---
+
+## Extra points
+
+Fuller explanations: [security](../DETAILED_NOTES/03_D2_Security.md) · [performance](../DETAILED_NOTES/04_D2_Performance_Transactions.md) · [CI/CD, DAB, monitoring](../DETAILED_NOTES/05_D2_CICD_DAB_Change_Monitoring.md)
+
+### Secure endpoints (model, REST, GraphQL, MCP)
+
+```
+identity (managed identity) → stored credential → permission → private network → minimum exposure
+```
+
+| Endpoint | Key control |
+|---|---|
+| Model | managed identity + `EXECUTE` on external model |
+| REST / GraphQL | DAB roles, field exclude, row policy; introspection off |
+| MCP | least-privilege user, read-only tools, no secrets in config |
+
+| Point | Remember |
+|---|---|
+| Ownership chain | same owner: `EXECUTE` on the procedure is enough; dynamic SQL breaks it |
+| Rotate column master key | re-wraps the key; data is not re-encrypted |
+| Private endpoint | also disable public network access |
+| Query Store hint | change a plan without changing code |
+| `sys.dm_exec_requests` | who is blocking (`blocking_session_id`) |
+| `LCK_M_*` / `PAGEIOLATCH_*` | blocking / disk reads |
+| `PUT` / `PATCH` | replace item / change sent fields |
+| DAB stored procedure default | REST `POST`, GraphQL mutation |
+| `__$operation` | 1 delete, 2 insert, 3 before, 4 after |
+| `tSQLt.FakeTable` | test without real data or constraints |
+| Logs to Log Analytics | require a diagnostic setting |
