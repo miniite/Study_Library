@@ -19,6 +19,8 @@ Domain 2
 
 ## 1. Security
 
+> 📂 **SQL / T-SQL notes:** [SQL Server security](../../../../TOOLS/SQL_Server/08_Operations/Security/_index.md) · [TDE vs application encryption](../../../../01_Databases_and_SQL/Database_Operations/Security_and_Access/Column-level_Access/TDE_vs_Application_Encryption.md) · [Access control and auditing](../../../../01_Databases_and_SQL/Database_Operations/Security_and_Access/Column-level_Access/Database_Access_Control_and_Auditing.md)
+
 ```
 Who must not see what?
 ├── DBA / cloud operator must not read ........ Always Encrypted (encrypted in the client)
@@ -113,6 +115,8 @@ Defender for Databases = threat alerts (SQL injection, unusual access); Vulnerab
 
 ## 2. Identity and secrets
 
+> 📂 **SQL / T-SQL notes:** [Managed identity](../../../../TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/managed_identity.md) · [Database scoped credential](../../../../TOOLS/SQL_Server/08_Operations/Security/create_database_scoped_credential_transact_sq/_index.md)
+
 ```
 App or service → SQL / AI endpoint
 ├── Managed identity (best: no secret, auto-rotated)
@@ -139,6 +143,8 @@ Connection string: `Authentication=Active Directory Default` (or `…Managed Ide
 ---
 
 ## 3. Transactions, blocking, deadlocks
+
+> 📂 **SQL / T-SQL notes:** [Blocking](../../../../TOOLS/SQL_Server/05_Concurrency/Blocking_Analysis/_index.md) · [Deadlocks](../../../../TOOLS/SQL_Server/05_Concurrency/Deadlocks/_index.md) · [Isolation and row versioning](../../../../TOOLS/SQL_Server/05_Concurrency/Isolation_and_Row_Versioning/_index.md) · [Lock escalation](../../../../TOOLS/SQL_Server/05_Concurrency/Lock_Escalation/_index.md) · [Optimistic concurrency](../../../../01_Databases_and_SQL/Transactions_and_Concurrency/ACID_Transactions/Lock_Holding_and_Optimistic_Concurrency.md)
 
 | Isolation | Dirty | Non-repeatable | Phantom | Readers block writers? |
 |---|---|---|---|---|
@@ -178,6 +184,9 @@ an open transaction → commit / KILL
 
 ## 4. Performance and tiers
 
+> 📂 **SQL / T-SQL notes:** [Query Store](../../../../TOOLS/SQL_Server/04_Query_Processing/Query_Store/_index.md) · [Automatic tuning](../../../../TOOLS/SQL_Server/04_Query_Processing/Automatic_Tuning/_index.md) · [Seeks, scans, lookups](../../../../TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/Seeks_Scans_and_Lookups/_index.md) · [Reading execution plans](../../../../01_Databases_and_SQL/Query_Performance/Execution_Plans/Reading_Execution_Plans.md) · [DMVs](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Dynamic_Management_Views/_index.md) · [Wait statistics](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Wait_Statistics/_index.md) · [Index DMVs](../../../../TOOLS/SQL_Server/02_Indexing/Index_Analysis_DMVs/_index.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](../DETAILED_NOTES/09_Index_Walkthrough.md)
+
 ```
 Question about performance
 ├── happening NOW ............... DMVs (dm_exec_requests) · Fabric Performance Dashboard
@@ -216,6 +225,8 @@ Join types: nested loops (small + indexed), merge (both sorted), hash (large, un
 ---
 
 ## 5. CI/CD with SQL Database Projects
+
+> 📂 **SQL / T-SQL notes:** [sqlpackage](../../../../TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/sqlpackage_with_data_in_parquet_files/_index.md) · [Schema migration strategy](../../../../01_Databases_and_SQL/Database_Operations/Migrations/Concurrent_Index_Builds/Schema_Migration_Strategy.md) · [Development standards](../../../../TOOLS/SQL_Server/08_Operations/Development_Standards/_index.md)
 
 ```
 .sql files + .sqlproj (SDK style: Microsoft.Build.Sql)
@@ -280,6 +291,8 @@ git fetch origin && git merge origin/main
 
 ## 6. Data API builder (DAB)
 
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
+
 ```
 dab-config.json
 ├── data-source      database-type, connection-string: @env('X')
@@ -326,6 +339,8 @@ Azure API Management can also expose a synthetic GraphQL API with resolvers (one
 ---
 
 ## 7. Handling data changes and monitoring
+
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
 
 | Option | Gives | Old values? | Push or pull | Pick when |
 |---|---|---|---|---|

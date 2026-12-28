@@ -6,6 +6,8 @@
 
 ## 1. Layers
 
+> 📂 **SQL / T-SQL notes:** [SQL Server security](../../../../TOOLS/SQL_Server/08_Operations/Security/_index.md) · [TDE vs application encryption](../../../../01_Databases_and_SQL/Database_Operations/Security_and_Access/Column-level_Access/TDE_vs_Application_Encryption.md)
+
 ```
 Network (firewall, private endpoint, TLS)
 └── Identity (Entra ID, managed identity)
@@ -17,6 +19,8 @@ Network (firewall, private endpoint, TLS)
 ---
 
 ## 2. Network
+
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
 
 | Option | What it does | Use when |
 |---|---|---|
@@ -31,6 +35,8 @@ A private endpoint does **not** switch off the public endpoint: also set public 
 ---
 
 ## 3. Encryption and keys
+
+> 📂 **SQL / T-SQL notes:** [SQL Server security](../../../../TOOLS/SQL_Server/08_Operations/Security/_index.md) · [TDE vs application encryption](../../../../01_Databases_and_SQL/Database_Operations/Security_and_Access/Column-level_Access/TDE_vs_Application_Encryption.md)
 
 ```
 At rest      TDE: database key protected by a service-managed or customer-managed key (Key Vault)
@@ -54,6 +60,8 @@ Rotate on schedule, on suspected compromise, or when people with key access leav
 
 ## 4. Masking and row-level security
 
+> 📂 **SQL / T-SQL notes:** [SQL Server security](../../../../TOOLS/SQL_Server/08_Operations/Security/_index.md) · [Access control and auditing](../../../../01_Databases_and_SQL/Database_Operations/Security_and_Access/Column-level_Access/Database_Access_Control_and_Auditing.md)
+
 ```sql
 ALTER TABLE dbo.Customer
   ALTER COLUMN Email ADD MASKED WITH (FUNCTION = 'email()');
@@ -75,6 +83,8 @@ RLS tips:
 ---
 
 ## 5. Permissions
+
+> 📂 **SQL / T-SQL notes:** [Privileges and roles](../../../../01_Databases_and_SQL/SQL_Language/SQL_Command_Types/Privileges_and_Roles.md) · [SQL Server security](../../../../TOOLS/SQL_Server/08_Operations/Security/_index.md)
 
 ```
 GRANT   allow
@@ -110,6 +120,8 @@ Ad hoc: `EXECUTE AS USER = 'x'; ... REVERT;` is the quick way to test permission
 
 ## 6. Securing model, REST, GraphQL and MCP endpoints
 
+> 📂 **SQL / T-SQL notes:** [sp_invoke_external_rest_endpoint](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_invoke_external_rest_endpoint_transact_sql/_index.md) · [Managed identity](../../../../TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/managed_identity.md) · [Database scoped credential](../../../../TOOLS/SQL_Server/08_Operations/Security/create_database_scoped_credential_transact_sq/_index.md)
+
 ```
 Caller ──► endpoint
 ├── identity    managed identity, Entra token (no keys in code)
@@ -129,6 +141,8 @@ Caller ──► endpoint
 ---
 
 ## 7. Auditing
+
+> 📂 **SQL / T-SQL notes:** [Access control and auditing](../../../../01_Databases_and_SQL/Database_Operations/Security_and_Access/Column-level_Access/Database_Access_Control_and_Auditing.md) · [SQL Server security](../../../../TOOLS/SQL_Server/08_Operations/Security/_index.md)
 
 ```
 Azure SQL auditing
@@ -151,6 +165,8 @@ Retention that nobody can shorten: immutable blob storage with a time-based poli
 ---
 
 ## 8. Microsoft Defender for Databases
+
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
 
 | Part | Answers |
 |---|---|

@@ -6,6 +6,8 @@
 
 ## 1. SQL Database Project
 
+> 📂 **SQL / T-SQL notes:** [sqlpackage](../../../../TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/sqlpackage_with_data_in_parquet_files/_index.md) · [Schema migration strategy](../../../../01_Databases_and_SQL/Database_Operations/Migrations/Concurrent_Index_Builds/Schema_Migration_Strategy.md)
+
 ```xml
 <Project Sdk="Microsoft.Build.Sql/<version>">
   <PropertyGroup>
@@ -34,6 +36,8 @@ Deployment is state based: the dacpac describes the wanted schema and sqlpackage
 
 ## 2. Testing
 
+> 📂 **SQL / T-SQL notes:** [Development standards](../../../../TOOLS/SQL_Server/08_Operations/Development_Standards/_index.md)
+
 ```
 Unit          one object, fake dependencies      fast, every build
 Integration   real tables, deployed database     after publish
@@ -53,6 +57,8 @@ tSQLt needs CLR enabled. Reference data: idempotent `MERGE` in post-deploy; leav
 ---
 
 ## 3. Pipeline
+
+> 📂 **SQL / T-SQL notes:** [sqlpackage](../../../../TOOLS/SQL_Server/08_Operations/Bulk_Load_and_Import_Export/sqlpackage_with_data_in_parquet_files/_index.md) · [Schema migration strategy](../../../../01_Databases_and_SQL/Database_Operations/Migrations/Concurrent_Index_Builds/Schema_Migration_Strategy.md)
 
 ```
 PR ──► build + unit tests (required check) ──► review (CODEOWNERS / reviewers)
@@ -86,6 +92,8 @@ steps:
 ---
 
 ## 4. Data API builder in detail
+
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
 
 ```json
 {
@@ -131,6 +139,8 @@ steps:
 
 ## 5. Change handling
 
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
+
 | | Change Tracking | CDC |
 |---|---|---|
 | Records | which key changed, last operation | every change with column values |
@@ -150,6 +160,8 @@ Change Event Streaming (CES) pushes changes to Azure Event Hubs. It is newer and
 ---
 
 ## 6. Monitoring
+
+> 📂 **SQL / T-SQL notes:** [DMVs](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Dynamic_Management_Views/_index.md) · [Wait statistics](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Wait_Statistics/_index.md) · [Index DMVs](../../../../TOOLS/SQL_Server/02_Indexing/Index_Analysis_DMVs/_index.md)
 
 ```
 SQL database ──diagnostic settings──► Log Analytics ──KQL──► alerts, workbooks

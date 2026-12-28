@@ -6,6 +6,8 @@
 
 ## 1. Views
 
+> 📂 **SQL / T-SQL notes:** [Using views](../../../../01_Databases_and_SQL/Database_Objects/Views/Using_Views_Effectively.md) · [Indexed views](../../../../TOOLS/SQL_Server/SQL_Server_Platform/Clustered_Indexes_and_Indexed_Views.md)
+
 | Option | Effect |
 |---|---|
 | `SCHEMABINDING` | base objects cannot change in a way that breaks the view; two-part names required |
@@ -20,6 +22,8 @@ A view is updatable only when the change maps to one base table with no aggregat
 
 ## 2. Functions
 
+> 📂 **SQL / T-SQL notes:** [Scalar vs table-valued](../../../../01_Databases_and_SQL/SQL_Language/SQL_Functions/Scalar_vs_Table-valued_Functions.md) · [UDF performance](../../../../01_Databases_and_SQL/SQL_Language/SQL_Functions/UDF_Performance.md) · [CROSS / OUTER APPLY](../../../../TOOLS/SQL_Server/T-SQL/CROSS_APPLY_and_OUTER_APPLY.md)
+
 | Type | Optimizer sees inside? | Note |
 |---|---|---|
 | Inline TVF | yes, expanded like a view | best default |
@@ -33,6 +37,8 @@ A view is updatable only when the change maps to one base table with no aggregat
 ---
 
 ## 3. Stored procedures
+
+> 📂 **SQL / T-SQL notes:** [Stored procedures](../../../../01_Databases_and_SQL/Database_Objects/Stored_Procedures/Stored_Procedure_Fundamentals.md) · [Parameters](../../../../01_Databases_and_SQL/Database_Objects/Stored_Procedures/Procedure_Parameters.md) · [MERGE and error handling](../../../../TOOLS/SQL_Server/T-SQL/MERGE_Pitfalls_and_Error_Handling.md) · [Dynamic SQL](../../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Dynamic_SQL.md) · [Parameter sensitivity](../../../../TOOLS/SQL_Server/04_Query_Processing/Parameter_Sensitivity/_index.md)
 
 ```sql
 CREATE OR ALTER PROCEDURE dbo.AddOrder
@@ -92,6 +98,8 @@ Same procedure, sometimes slow (parameter sniffing)
 
 ## 4. Triggers
 
+> 📂 **SQL / T-SQL notes:** [DML vs DDL triggers](../../../../01_Databases_and_SQL/Database_Objects/Triggers/DML_vs_DDL_Triggers.md) · [Trigger behaviour](../../../../01_Databases_and_SQL/Database_Objects/Triggers/Triggers_Behavior_Performance_and_Alternatives.md)
+
 ```
 INSERT → inserted      DELETE → deleted      UPDATE → both
 ```
@@ -110,6 +118,8 @@ INSERT → inserted      DELETE → deleted      UPDATE → both
 ---
 
 ## 5. CTEs and window functions
+
+> 📂 **SQL / T-SQL notes:** [CTEs in SQL Server](../../../../TOOLS/SQL_Server/SQL_Server_Platform/CTEs_in_SQL_Server.md) · [Recursive CTEs](../../../../01_Databases_and_SQL/SQL_Language/CTEs_and_Recursive_Queries/Recursive_CTEs_and_Materialization.md) · [ROW_NUMBER, RANK, DENSE_RANK](../../../../01_Databases_and_SQL/SQL_Language/Window_Functions/ROW_NUMBER_RANK_and_DENSE_RANK.md) · [T-SQL window functions](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/Window_Functions/_index.md) · [EXISTS and semi-joins](../../../../01_Databases_and_SQL/SQL_Language/Joins_and_Subqueries/EXISTS_Semi-joins_and_Predicate_Placement.md) · [NULL handling](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/NULL_Handling.md)
 
 - A CTE is not stored: referencing it twice can run it twice. Use a `#temp` table to materialise.
 - Recursive CTE default limit is 100 levels; change with `OPTION (MAXRECURSION n)`, 0 = no limit.
@@ -133,6 +143,8 @@ INSERT → inserted      DELETE → deleted      UPDATE → both
 ---
 
 ## 6. JSON, regex, fuzzy
+
+> 📂 **SQL / T-SQL notes:** [JSON and XML (T-SQL)](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/JSON_and_XML/_index.md) · [Import JSON](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/JSON_and_XML/import_json_documents_into_sql_server.md) · [String functions](../../../../01_Databases_and_SQL/SQL_Language/SQL_Functions/String_Functions.md)
 
 ```
 lax (default)  missing path → NULL
@@ -166,6 +178,8 @@ Run a cheap indexed filter first, then fuzzy compare the survivors.
 ---
 
 ## 7. AI-assisted development
+
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
 
 ```
 Risk                         Example                              Control

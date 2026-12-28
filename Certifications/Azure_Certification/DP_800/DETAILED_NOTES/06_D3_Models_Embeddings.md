@@ -6,6 +6,8 @@
 
 ## 1. Three different "model" features
 
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
+
 ```
 CREATE EXTERNAL MODEL + AI_GENERATE_EMBEDDINGS   → embeddings from a model endpoint
 sp_invoke_external_rest_endpoint                 → any HTTPS REST API (chat completion, RAG)
@@ -16,6 +18,8 @@ Some third-party notes show `PREDICT` creating embeddings from an external model
 ---
 
 ## 2. External model object
+
+> 📂 **SQL / T-SQL notes:** [Database scoped credential](../../../../TOOLS/SQL_Server/08_Operations/Security/create_database_scoped_credential_transact_sq/_index.md)
 
 | Argument | Values / meaning |
 |---|---|
@@ -47,6 +51,8 @@ SELECT AI_GENERATE_EMBEDDINGS(N'trail shoe' USE MODEL EmbedModel
 ---
 
 ## 3. Chunking
+
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
 
 ```
 Document
@@ -83,6 +89,8 @@ CONCAT_WS(' | ', 'Name: ' + Name, 'Category: ' + Category, 'Details: ' + Descrip
 
 ## 4. Keeping embeddings current
 
+> 📂 **SQL / T-SQL notes:** [Vector index examples (shows AI_GENERATE_EMBEDDINGS)](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_vector_index_transact_sql/08_Examples.md) · [DML vs DDL triggers](../../../../01_Databases_and_SQL/Database_Objects/Triggers/DML_vs_DDL_Triggers.md) · [Trigger behaviour](../../../../01_Databases_and_SQL/Database_Objects/Triggers/Triggers_Behavior_Performance_and_Alternatives.md)
+
 ```
 Freshness needed?
 ├── same transaction ........ trigger (write waits for the model; endpoint outage hurts writes)
@@ -109,6 +117,8 @@ WHERE c.Embedding IS NULL;
 
 ## 5. Choosing a chat model
 
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
+
 | Need | Look for |
 |---|---|
 | Image and text input | multimodal |
@@ -123,6 +133,9 @@ Model names are retired over time; answer by capability rather than by name.
 ---
 
 ## 6. Vector storage maths
+
+> 📂 **SQL / T-SQL notes:** [CREATE VECTOR INDEX](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_vector_index_transact_sql/_index.md) · [Vector similarity in SQL](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Vector_Similarity_in_SQL.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](09_Index_Walkthrough.md#6-vector-index)
 
 ```
 float32:  4 bytes × 1536 ≈ 6 KB per vector  →  1 million rows ≈ 6 GB (before indexes)

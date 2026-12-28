@@ -6,6 +6,9 @@
 
 ## 1. Full-text search
 
+> 📂 **SQL / T-SQL notes:** [CREATE FULLTEXT INDEX](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_fulltext_index_transact_sql/_index.md) · [JSON and text-search indexes](../../../../01_Databases_and_SQL/Query_Performance/Indexing/JSON_and_Text_Search_Indexes.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](09_Index_Walkthrough.md#4-full-text-index)
+
 ```sql
 CREATE FULLTEXT CATALOG ftc AS DEFAULT;
 CREATE FULLTEXT INDEX ON dbo.Article (Title LANGUAGE 1033, Body LANGUAGE 1033)
@@ -34,6 +37,9 @@ CREATE FULLTEXT INDEX ON dbo.Article (Title LANGUAGE 1033, Body LANGUAGE 1033)
 
 ## 2. Exact and approximate vector search
 
+> 📂 **SQL / T-SQL notes:** [CREATE VECTOR INDEX](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_vector_index_transact_sql/_index.md) · [Vector similarity in SQL](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Vector_Similarity_in_SQL.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](09_Index_Walkthrough.md#6-vector-index)
+
 ```
 VECTOR_DISTANCE in ORDER BY → always exact (reads every candidate), even if an index exists
 VECTOR_SEARCH               → uses the DiskANN index (approximate)
@@ -57,6 +63,8 @@ VECTOR_SEARCH               → uses the DiskANN index (approximate)
 ---
 
 ## 3. Hybrid search with RRF
+
+> 📂 **SQL / T-SQL notes:** [Vector similarity in SQL](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Vector_Similarity_in_SQL.md) · [Search relevance](../../../../01_Databases_and_SQL/NoSQL_and_NewSQL/Search_Systems/Search_Index_Internals_and_Mappings/Search_Relevance.md)
 
 ```sql
 DECLARE @qv vector(1536) = AI_GENERATE_EMBEDDINGS(@q USE MODEL EmbedModel);
@@ -84,6 +92,8 @@ ORDER BY score DESC;
 
 ## 4. RAG pipeline
 
+> 📂 **SQL / T-SQL notes:** [sp_invoke_external_rest_endpoint](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_invoke_external_rest_endpoint_transact_sql/_index.md) · [RAG metrics in SQL](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/RAG_Metrics_in_SQL.md)
+
 ```
 INDEX TIME   source → clean → chunk → embed → store (text + vector + source id)
 QUERY TIME   question → embed → retrieve (with security filter) → rows as JSON
@@ -99,6 +109,8 @@ QUERY TIME   question → embed → retrieve (with security filter) → rows as 
 ---
 
 ## 5. Calling the endpoint
+
+> 📂 **SQL / T-SQL notes:** [sp_invoke_external_rest_endpoint](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_invoke_external_rest_endpoint_transact_sql/_index.md)
 
 | Parameter | Note |
 |---|---|
@@ -132,6 +144,8 @@ ELSE
 
 ## 6. Prompts and grounding
 
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
+
 ```
 system   role, rules, "use only the context", "say you do not know", output format
 context  retrieved rows as JSON, each with a source id
@@ -151,6 +165,8 @@ user     the question
 ---
 
 ## 7. Measuring
+
+> 📂 **SQL / T-SQL notes:** [sp_invoke_external_rest_endpoint](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_invoke_external_rest_endpoint_transact_sql/_index.md) · [RAG metrics in SQL](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/RAG_Metrics_in_SQL.md)
 
 | Stage | Measure |
 |---|---|

@@ -19,6 +19,8 @@
 
 ## 1. Models and credentials
 
+> 📂 **SQL / T-SQL notes:** [Database scoped credential](../../../../TOOLS/SQL_Server/08_Operations/Security/create_database_scoped_credential_transact_sq/_index.md) · [sp_invoke_external_rest_endpoint](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_invoke_external_rest_endpoint_transact_sql/_index.md)
+
 ```
 Choosing a model
 ├── input:    text only | multimodal (image + text)
@@ -63,6 +65,8 @@ CREATE EXTERNAL MODEL EmbedModel WITH (
 
 ## 2. Embeddings and chunking
 
+> 📂 **SQL / T-SQL notes:** [Vector index examples (shows AI_GENERATE_EMBEDDINGS)](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_vector_index_transact_sql/08_Examples.md)
+
 ```
 Which columns?
 ├── embed:        title, description, notes (meaning)
@@ -100,6 +104,9 @@ CROSS APPLY AI_GENERATE_CHUNKS(SOURCE = d.Body, CHUNK_TYPE = FIXED,
 ---
 
 ## 3. Vectors, indexes, vector search
+
+> 📂 **SQL / T-SQL notes:** [CREATE VECTOR INDEX](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_vector_index_transact_sql/_index.md) · [Vector similarity in SQL](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Vector_Similarity_in_SQL.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](../DETAILED_NOTES/09_Index_Walkthrough.md#6-vector-index)
 
 ```
 VECTOR(1536)              float32, 4 bytes each, max 1,998 dimensions
@@ -164,6 +171,9 @@ Index needs a clustered primary key and at least 100 rows. SQL Server 2025 needs
 
 ## 4. Full-text and hybrid search
 
+> 📂 **SQL / T-SQL notes:** [CREATE FULLTEXT INDEX](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_fulltext_index_transact_sql/_index.md) · [JSON and text-search indexes](../../../../01_Databases_and_SQL/Query_Performance/Indexing/JSON_and_Text_Search_Indexes.md) · [Vector similarity in SQL](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/Vector_Similarity_in_SQL.md) · [Search relevance](../../../../01_Databases_and_SQL/NoSQL_and_NewSQL/Search_Systems/Search_Index_Internals_and_Mappings/Search_Relevance.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](../DETAILED_NOTES/09_Index_Walkthrough.md#4-full-text-index)
+
 ```
 Search
 ├── full-text  words, phrases, codes      (BM25-style ranking)
@@ -216,6 +226,8 @@ vector list  ── rank ─┘
 ---
 
 ## 5. RAG
+
+> 📂 **SQL / T-SQL notes:** [sp_invoke_external_rest_endpoint](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/System_Objects_Reference/sp_invoke_external_rest_endpoint_transact_sql/_index.md) · [RAG metrics in SQL](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/RAG_Metrics_in_SQL.md)
 
 ```
 1 embed question → 2 retrieve → 3 rows to JSON → 4 build prompt → 5 call model → 6 read answer

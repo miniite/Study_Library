@@ -19,6 +19,8 @@ Domain 1
 
 ### Data types
 
+> 📂 **SQL / T-SQL notes:** [Row storage and data types](../../../../TOOLS/SQL_Server/01_Architecture_and_Storage/Row_Storage_and_Data_Types/_index.md) · [Date and time types](../../../../TOOLS/SQL_Server/SQL_Server_Platform/Date_and_Time_Types.md) · [Computed column indexes](../../../../TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/indexes_on_computed_columns.md) · [Data compression](../../../../TOOLS/SQL_Server/01_Architecture_and_Storage/Data_Compression/_index.md)
+
 ```
 Value
 ├── exact      int types (tinyint 1B · smallint 2B · int 4B · bigint 8B), decimal(p,s), money
@@ -29,6 +31,8 @@ Value
 ```
 
 ### Constraints
+
+> 📂 **SQL / T-SQL notes:** [Primary and unique keys](../../../../01_Databases_and_SQL/Database_Design/Constraints_and_Keys/Primary_and_Unique_Keys.md) · [Foreign keys](../../../../01_Databases_and_SQL/Database_Design/Constraints_and_Keys/Foreign_Keys.md) · [CHECK and NOT NULL](../../../../01_Databases_and_SQL/Database_Design/Constraints_and_Keys/Check_and_NOT_NULL_Constraints.md) · [Referential actions](../../../../01_Databases_and_SQL/Database_Design/Constraints_and_Keys/Referential_Actions.md) · [Integrity checks](../../../../01_Databases_and_SQL/Database_Design/Normalization/Referential_Integrity_Checks.md)
 
 | Constraint | Enforces | Remember |
 |---|---|---|
@@ -49,6 +53,8 @@ CREATE TABLE dbo.SalesOrderDetail (
 
 ### SEQUENCE vs IDENTITY
 
+> 📂 **SQL / T-SQL notes:** [Surrogate keys](../../../../01_Databases_and_SQL/Database_Design/Normalization/Surrogate_Keys_in_Normalization.md) · [T-SQL data modification](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/Data_Modification/_index.md)
+
 ```
 Auto number
 ├── IDENTITY  one column, one table, value only at INSERT
@@ -65,6 +71,9 @@ ALTER TABLE dbo.Orders ADD CONSTRAINT DF_OrderID DEFAULT (NEXT VALUE FOR dbo.Ord
 ```
 
 ### Indexes
+
+> 📂 **SQL / T-SQL notes:** [SQL Server indexing](../../../../TOOLS/SQL_Server/02_Indexing/_index.md) · [Columnstore](../../../../TOOLS/SQL_Server/02_Indexing/Columnstore/_index.md) · [Special indexes](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/_index.md) · [Filtered indexes (T-SQL)](../../../../TOOLS/SQL_Server/T-SQL/Filtered_Indexes_and_Plan_Cache.md) · [Sargability](../../../../01_Databases_and_SQL/Query_Performance/Execution_Plans/Statistics_and_Sargability.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](../DETAILED_NOTES/09_Index_Walkthrough.md)
 
 ```
 Index
@@ -93,6 +102,8 @@ WHERE CreateDate >= @Start AND CreateDate < DATEADD(day, 1, @Start)
 ```
 
 ### Partitioning
+
+> 📂 **SQL / T-SQL notes:** [Partitioned indexes](../../../../TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/_index.md) · [Modify a partition function](../../../../TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/modify_a_partition_function.md) · [Partition pruning](../../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Partitioning_and_Partition_Pruning.md)
 
 ```
 partition function (boundary values, LEFT | RIGHT)
@@ -124,6 +135,8 @@ partition function (boundary values, LEFT | RIGHT)
 ---
 
 ## 2. Specialized tables
+
+> 📂 **SQL / T-SQL notes:** [Temporal and graph](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/Temporal_and_Graph_Tables/_index.md) · [In-Memory OLTP](../../../../TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/_index.md) · [Memory-optimized indexes](../../../../TOOLS/SQL_Server/02_Indexing/Memory_Optimized_Indexes/_index.md) · [External tables (PolyBase)](../../../../TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/_index.md) · [Ledger digests](../../../../TOOLS/SQL_Server/08_Operations/Security/ledger_digest_management/_index.md)
 
 | Type | One line | Trigger words | Create with |
 |---|---|---|---|
@@ -163,6 +176,8 @@ Unknown number of hops → `SHORTEST_PATH` with a quantifier, plus `FOR PATH` al
 
 ## 3. Views, functions, procedures, triggers
 
+> 📂 **SQL / T-SQL notes:** [Programmable objects](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/Programmable_Objects/_index.md) · [Views](../../../../01_Databases_and_SQL/Database_Objects/Views/Using_Views_Effectively.md) · [Functions](../../../../01_Databases_and_SQL/SQL_Language/SQL_Functions/Scalar_vs_Table-valued_Functions.md) · [Stored procedures](../../../../01_Databases_and_SQL/Database_Objects/Stored_Procedures/Stored_Procedure_Fundamentals.md) · [Triggers](../../../../01_Databases_and_SQL/Database_Objects/Triggers/DML_vs_DDL_Triggers.md)
+
 ```
 Need reusable logic?
 ├── returns ONE value ........... scalar function
@@ -194,6 +209,8 @@ SELECT * FROM Sales.Customers c CROSS APPLY Sales.GetCustomerOrders(c.CustomerID
 
 ### Stored procedure with error handling
 
+> 📂 **SQL / T-SQL notes:** [Stored procedures](../../../../01_Databases_and_SQL/Database_Objects/Stored_Procedures/Stored_Procedure_Fundamentals.md) · [Parameters](../../../../01_Databases_and_SQL/Database_Objects/Stored_Procedures/Procedure_Parameters.md) · [MERGE and error handling](../../../../TOOLS/SQL_Server/T-SQL/MERGE_Pitfalls_and_Error_Handling.md) · [Dynamic SQL](../../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Dynamic_SQL.md) · [Parameter sensitivity](../../../../TOOLS/SQL_Server/04_Query_Processing/Parameter_Sensitivity/_index.md)
+
 ```sql
 BEGIN TRY
   BEGIN TRAN;
@@ -212,6 +229,8 @@ END CATCH
 "Return zero instead of empty" → aggregate without `GROUP BY` + `ISNULL`.
 
 ### Triggers
+
+> 📂 **SQL / T-SQL notes:** [DML vs DDL triggers](../../../../01_Databases_and_SQL/Database_Objects/Triggers/DML_vs_DDL_Triggers.md) · [Trigger behaviour](../../../../01_Databases_and_SQL/Database_Objects/Triggers/Triggers_Behavior_Performance_and_Alternatives.md)
 
 ```
 Trigger
@@ -246,6 +265,9 @@ Trigger
 
 ### JSON
 
+> 📂 **SQL / T-SQL notes:** [JSON and XML (T-SQL)](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/JSON_and_XML/_index.md) · [Import JSON](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/JSON_and_XML/import_json_documents_into_sql_server.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](../DETAILED_NOTES/09_Index_Walkthrough.md#5-json-index)
+
 ```
 JSON
 ├── build    JSON_OBJECT · JSON_ARRAY · JSON_ARRAYAGG · FOR JSON PATH/AUTO
@@ -270,6 +292,8 @@ CROSS APPLY OPENJSON(o.Items) WITH (ProductID int '$.ProductID', Qty int '$.Qty'
 
 ### Regular expressions
 
+> 📂 **SQL / T-SQL notes:** [String functions](../../../../01_Databases_and_SQL/SQL_Language/SQL_Functions/String_Functions.md)
+
 | Function | Returns | Use |
 |---|---|---|
 | `REGEXP_LIKE` | true/false | validate (needs compat level 170) |
@@ -288,6 +312,8 @@ Symbols: `^` start · `$` end · `\d` digit · `\D` non-digit · `?` 0-1 · `+` 
 
 ### Fuzzy matching
 
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
+
 | Function | Scale | Best for |
 |---|---|---|
 | `EDIT_DISTANCE` | number of edits, 0 = same | typos |
@@ -298,6 +324,8 @@ Symbols: `^` start · `$` end · `\d` digit · `\D` non-digit · `?` 0-1 · `+` 
 De-duplicate pairs: join on `a.id < b.id`, then filter on similarity.
 
 ### Window functions and CTEs
+
+> 📂 **SQL / T-SQL notes:** [CTEs in SQL Server](../../../../TOOLS/SQL_Server/SQL_Server_Platform/CTEs_in_SQL_Server.md) · [Recursive CTEs](../../../../01_Databases_and_SQL/SQL_Language/CTEs_and_Recursive_Queries/Recursive_CTEs_and_Materialization.md) · [ROW_NUMBER, RANK, DENSE_RANK](../../../../01_Databases_and_SQL/SQL_Language/Window_Functions/ROW_NUMBER_RANK_and_DENSE_RANK.md) · [T-SQL window functions](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/Window_Functions/_index.md)
 
 ```
 OVER ( PARTITION BY group   ORDER BY sequence   ROWS BETWEEN ... )
@@ -325,6 +353,8 @@ Recursive CTE = anchor `UNION ALL` recursive member (org hierarchy, `ManagerID I
 
 ### Correlated subquery
 
+> 📂 **SQL / T-SQL notes:** [EXISTS and semi-joins](../../../../01_Databases_and_SQL/SQL_Language/Joins_and_Subqueries/EXISTS_Semi-joins_and_Predicate_Placement.md) · [NULL handling](../../../../01_Databases_and_SQL/SQL_Language/SQL_Fundamentals/NULL_Handling.md)
+
 `WHERE EXISTS (SELECT 1 FROM Orders o WHERE o.CustomerID = c.CustomerID AND o.Total > 5000)`
 
 | Asked like this (Seen) | Answer |
@@ -348,6 +378,8 @@ Recursive CTE = anchor `UNION ALL` recursive member (org hierarchy, `ManagerID I
 ---
 
 ## 5. AI-assisted tools (Copilot and MCP)
+
+> 📂 **SQL / T-SQL notes:** not covered in the SQL / T-SQL folders.
 
 ```
 Copilot

@@ -6,6 +6,8 @@
 
 ## 1. Database configuration
 
+> 📂 **SQL / T-SQL notes:** [Row versioning](../../../../TOOLS/SQL_Server/05_Concurrency/Isolation_and_Row_Versioning/_index.md) · [Optimized locking](../../../../TOOLS/SQL_Server/05_Concurrency/Optimized_Locking/_index.md) · [Intelligent query processing](../../../../TOOLS/SQL_Server/04_Query_Processing/Intelligent_Query_Processing/_index.md)
+
 | Setting | Controls | Note |
 |---|---|---|
 | Compatibility level | optimizer and language behaviour | 170 = SQL Server 2025; raise with Query Store on |
@@ -27,6 +29,8 @@ Intelligent query processing (by compatibility level): memory grant feedback, ad
 
 ## 2. Query Store
 
+> 📂 **SQL / T-SQL notes:** [Query Store](../../../../TOOLS/SQL_Server/04_Query_Processing/Query_Store/_index.md) · [Automatic tuning](../../../../TOOLS/SQL_Server/04_Query_Processing/Automatic_Tuning/_index.md)
+
 ```
 captures: query text → plans → runtime stats and waits over time
 use it:   regressed queries → compare plans → force plan or add hint
@@ -47,6 +51,9 @@ EXEC sys.sp_query_store_set_hints    @query_id = 42, @query_hints = N'OPTION (MA
 
 ## 3. Reading execution plans
 
+> 📂 **SQL / T-SQL notes:** [Seeks, scans, lookups](../../../../TOOLS/SQL_Server/04_Query_Processing/Execution_Plans/Seeks_Scans_and_Lookups/_index.md) · [Reading execution plans](../../../../01_Databases_and_SQL/Query_Performance/Execution_Plans/Reading_Execution_Plans.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](09_Index_Walkthrough.md)
+
 | You see | Means | Do |
 |---|---|---|
 | Key lookup | index lacks some selected columns | `INCLUDE` them |
@@ -61,6 +68,8 @@ Estimated plan does not run the query; actual plan does and includes runtime row
 ---
 
 ## 4. DMVs to know
+
+> 📂 **SQL / T-SQL notes:** [DMVs](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Dynamic_Management_Views/_index.md) · [Wait statistics](../../../../TOOLS/SQL_Server/07_Monitoring_and_Troubleshooting/Wait_Statistics/_index.md) · [Index DMVs](../../../../TOOLS/SQL_Server/02_Indexing/Index_Analysis_DMVs/_index.md)
 
 | View | Shows |
 |---|---|
@@ -93,6 +102,8 @@ WHERE r.blocking_session_id <> 0;
 
 ## 5. Concurrency
 
+> 📂 **SQL / T-SQL notes:** [Blocking](../../../../TOOLS/SQL_Server/05_Concurrency/Blocking_Analysis/_index.md) · [Deadlocks](../../../../TOOLS/SQL_Server/05_Concurrency/Deadlocks/_index.md) · [Isolation and row versioning](../../../../TOOLS/SQL_Server/05_Concurrency/Isolation_and_Row_Versioning/_index.md) · [Lock escalation](../../../../TOOLS/SQL_Server/05_Concurrency/Lock_Escalation/_index.md) · [Optimistic concurrency](../../../../01_Databases_and_SQL/Transactions_and_Concurrency/ACID_Transactions/Lock_Holding_and_Optimistic_Concurrency.md)
+
 ```
 Pessimistic: lock first            Optimistic: check on write
 └── UPDLOCK, HOLDLOCK             └── rowversion, SNAPSHOT
@@ -122,6 +133,8 @@ Deadlock detail: the deadlock graph from Extended Events (`system_health` on SQL
 ---
 
 ## 6. Azure view
+
+> 📂 **SQL / T-SQL notes:** [Query Store](../../../../TOOLS/SQL_Server/04_Query_Processing/Query_Store/_index.md) · [Automatic tuning](../../../../TOOLS/SQL_Server/04_Query_Processing/Automatic_Tuning/_index.md)
 
 | Tool | For |
 |---|---|

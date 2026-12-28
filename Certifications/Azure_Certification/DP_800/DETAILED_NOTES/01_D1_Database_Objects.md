@@ -6,6 +6,8 @@
 
 ## 1. Where the database runs
 
+> 📂 **SQL / T-SQL notes:** [Azure and hybrid](../../../../TOOLS/SQL_Server/08_Operations/Azure_and_Hybrid/_index.md)
+
 ```
 How much do you want to manage?
 ├── nothing below the database ........ Azure SQL Database (PaaS)
@@ -24,6 +26,8 @@ How much do you want to manage?
 ---
 
 ## 2. Data types and row design
+
+> 📂 **SQL / T-SQL notes:** [Row storage and data types](../../../../TOOLS/SQL_Server/01_Architecture_and_Storage/Row_Storage_and_Data_Types/_index.md) · [Date and time types](../../../../TOOLS/SQL_Server/SQL_Server_Platform/Date_and_Time_Types.md) · [Computed column indexes](../../../../TOOLS/SQL_Server/02_Indexing/Index_Design_Methodology/indexes_on_computed_columns.md) · [Data compression](../../../../TOOLS/SQL_Server/01_Architecture_and_Storage/Data_Compression/_index.md)
 
 | Choose | Instead of | Why |
 |---|---|---|
@@ -57,6 +61,9 @@ Estimate first with `sp_estimate_data_compression_savings`. More compression cos
 
 ## 3. Indexes in depth
 
+> 📂 **SQL / T-SQL notes:** [SQL Server indexing](../../../../TOOLS/SQL_Server/02_Indexing/_index.md) · [Columnstore](../../../../TOOLS/SQL_Server/02_Indexing/Columnstore/_index.md) · [Special indexes](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/_index.md) · [Filtered indexes (T-SQL)](../../../../TOOLS/SQL_Server/T-SQL/Filtered_Indexes_and_Plan_Cache.md) · [Sargability](../../../../01_Databases_and_SQL/Query_Performance/Execution_Plans/Statistics_and_Sargability.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](09_Index_Walkthrough.md)
+
 ```
 Query shape                          Index
 ├── one row / small range ......... clustered or covering nonclustered
@@ -84,6 +91,8 @@ Query shape                          Index
 
 ## 4. Constraints: the fine print
 
+> 📂 **SQL / T-SQL notes:** [Primary and unique keys](../../../../01_Databases_and_SQL/Database_Design/Constraints_and_Keys/Primary_and_Unique_Keys.md) · [Foreign keys](../../../../01_Databases_and_SQL/Database_Design/Constraints_and_Keys/Foreign_Keys.md) · [CHECK and NOT NULL](../../../../01_Databases_and_SQL/Database_Design/Constraints_and_Keys/Check_and_NOT_NULL_Constraints.md) · [Referential actions](../../../../01_Databases_and_SQL/Database_Design/Constraints_and_Keys/Referential_Actions.md) · [Integrity checks](../../../../01_Databases_and_SQL/Database_Design/Normalization/Referential_Integrity_Checks.md) · [Surrogate keys](../../../../01_Databases_and_SQL/Database_Design/Normalization/Surrogate_Keys_in_Normalization.md) · [T-SQL data modification](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/Data_Modification/_index.md)
+
 | Point | Detail |
 |---|---|
 | `WITH NOCHECK` | existing rows not validated; constraint is **untrusted** (`is_not_trusted = 1`) and ignored for plan simplification |
@@ -96,6 +105,9 @@ Query shape                          Index
 ---
 
 ## 5. JSON columns and JSON indexes
+
+> 📂 **SQL / T-SQL notes:** [JSON and XML](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/JSON_and_XML/_index.md) · [CREATE JSON INDEX](../../../../TOOLS/SQL_Server/02_Indexing/Special_Indexes/create_json_index_transact_sql/_index.md)  
+> 🧭 **Code and when to use / skip:** [Index walkthrough](09_Index_Walkthrough.md#5-json-index)
 
 ```
 Attribute
@@ -121,6 +133,8 @@ The `json` type and JSON indexes are for SQL Server 2025, Azure SQL Database, Ma
 ---
 
 ## 6. Partitioning, step by step
+
+> 📂 **SQL / T-SQL notes:** [Partitioned indexes](../../../../TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/_index.md) · [Modify a partition function](../../../../TOOLS/SQL_Server/02_Indexing/Partitioned_Indexes/modify_a_partition_function.md) · [Partition pruning](../../../../01_Databases_and_SQL/Database_Internals/DBMS_Concepts/Partitioning_and_Partition_Pruning.md)
 
 ```sql
 CREATE PARTITION FUNCTION pfMonth (date)
@@ -155,6 +169,8 @@ Sliding window each month
 ---
 
 ## 7. Specialized tables in detail
+
+> 📂 **SQL / T-SQL notes:** [Temporal and graph](../../../../TOOLS/SQL_Server/06_T-SQL_Programming/Temporal_and_Graph_Tables/_index.md) · [In-Memory OLTP](../../../../TOOLS/SQL_Server/01_Architecture_and_Storage/In-Memory_OLTP/_index.md) · [Memory-optimized indexes](../../../../TOOLS/SQL_Server/02_Indexing/Memory_Optimized_Indexes/_index.md) · [External tables (PolyBase)](../../../../TOOLS/SQL_Server/08_Operations/Data_Virtualization_PolyBase/_index.md) · [Ledger digests](../../../../TOOLS/SQL_Server/08_Operations/Security/ledger_digest_management/_index.md)
 
 ### Temporal
 
